@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-28 21:03
+
+- **[Language Modeling Is Compression [pdf]](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf)** (Hacker News, 6/10) - A research paper demonstrates how training large language models is fundamentally equivalent to optimizing data compression algorithms. This perspective helps developers better understand how models store knowledge and why tokenization impacts efficiency.
+
 ## 2026-11-28 16:01
 
 - **[The Comprehensive Guide to Encrypted Inference with Tees](https://trynito.ai/blog/encrypted-inference-tees)** (Hacker News, 7/10) - A step‑by‑step guide was posted on Hacker News showing how to run AI inference inside secure hardware enclaves (Trusted Execution Environments) so the model and data stay private. This lets developers protect their AI assets and meet privacy rules while still using the model for predictions.
