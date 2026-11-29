@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-29 08:02
+
+- **[Voice Cursor](https://www.producthunt.com/products/voice-cursor)** (Product Hunt, 6/10) - Voice Cursor launched a tool that lets users issue spoken commands and automatically performs the associated actions on the computer. This can speed up coding workflows, testing, or any repetitive task by turning voice into executable steps.
+
 ## 2026-11-28 21:03
 
 - **[Language Modeling Is Compression [pdf]](https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf)** (Hacker News, 6/10) - A research paper demonstrates how training large language models is fundamentally equivalent to optimizing data compression algorithms. This perspective helps developers better understand how models store knowledge and why tokenization impacts efficiency.
