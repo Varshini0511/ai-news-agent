@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-29 12:31
+
+- **[T3 Code Nightly 0.1.14-nightly.20261129.5438 (7cb8305e3a99)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261129.5438)** (T3 Code releases, 6/10) - T3 Code released an update that allows developers to manage Model Context Protocol (MCP) credentials using environment variables instead of hardcoding them in settings files. This enhances security for API keys and makes it easier to configure context servers on a per-project basis.
+
 ## 2026-11-29 08:02
 
 - **[Voice Cursor](https://www.producthunt.com/products/voice-cursor)** (Product Hunt, 6/10) - Voice Cursor launched a tool that lets users issue spoken commands and automatically performs the associated actions on the computer. This can speed up coding workflows, testing, or any repetitive task by turning voice into executable steps.
