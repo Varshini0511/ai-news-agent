@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-29 19:29
+
+- **[Show HN: Flat fee inference limited by speed, not tokens](https://wideband.dev/app?promo=HACKERNEWS)** (Hacker News, 7/10) - A new flat‑fee inference plan was announced that charges based on processing speed instead of the number of tokens used. This lets developers predict costs more easily when they run large numbers of AI calls, making budgeting for AI services simpler.
+
 ## 2026-11-29 12:31
 
 - **[T3 Code Nightly 0.1.14-nightly.20261129.5438 (7cb8305e3a99)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261129.5438)** (T3 Code releases, 6/10) - T3 Code released an update that allows developers to manage Model Context Protocol (MCP) credentials using environment variables instead of hardcoding them in settings files. This enhances security for API keys and makes it easier to configure context servers on a per-project basis.
