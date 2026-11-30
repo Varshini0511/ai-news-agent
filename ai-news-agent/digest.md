@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 15:33
+
+- **[Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)** (Hugging Face, 8/10) - Hugging Face released Granite Docling V2, a compact vision‑language model that can read and convert documents (text, tables, images) in a single step. Builders can use the model to add fast document‑understanding capabilities to apps without needing large compute resources.
+
 ## 2026-11-30 15:01
 
 - **[Granite Embedding Vision R2: Fast, Flexible Visual Document Search](https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2)** (Hugging Face, 7/10) - Hugging Face released Granite Embedding Vision R2, a model that creates embeddings for visual documents to enable fast search. Developers can integrate it to add image‑based search to apps without building their own vision pipeline.
