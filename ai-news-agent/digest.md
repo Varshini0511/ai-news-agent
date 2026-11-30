@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 13:33
+
+- **[Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)** (The Verge AI, 8/10) - Amazon Web Services announced Quick Docs, Quick Sheets, and Quick Slides – AI‑powered office applications that generate and edit content using large language models. Builders can use the accompanying APIs to add generative text, tables, and design assistance to their own productivity tools.
+
 ## 2026-11-30 10:32
 
 - **[AWS Launches Quick Docs, Sheets and Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)** (Hacker News, 7/10) - Amazon Web Services (AWS) introduced Quick Docs, Quick Sheets, and Quick Slides, AI‑powered tools that generate text, tables and presentation decks from simple prompts. Developers can embed these services in their apps to let users create office‑style content automatically, saving time on formatting and data entry.
