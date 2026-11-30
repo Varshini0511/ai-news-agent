@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-11-30 19:03
+
+- **[DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)** (Hacker News, 7/10) - DoorDash announced it cut the cost of its internal search that uses a large language model by 98% while keeping accuracy by redesigning prompts and adding result caching. Engineers can apply the same techniques to lower their own AI service expenses without sacrificing performance.
+- **[v0.26.1](https://github.com/openai/openai-agents-python/releases/tag/v0.26.1)** (OpenAI Agents SDK, 7/10) - OpenAI released version 0.26.1 of its Agents SDK, fixing bugs and updating the HTTP client library used in real‑time examples. Updating to this version ensures developers have a stable toolkit for building conversational agents with OpenAI models.
+- **[Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)** (OpenAI Blog, 6/10) - OpenAI announced that Netomi launched the Agentic Digital Experience Studio, a platform that lets enterprises create interactive customer experiences using OpenAI’s latest models. This gives developers a ready example of how to embed AI agents into web flows for brand‑specific assistance.
+
 ## 2026-11-30 16:31
 
 - **[Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro)** (Hugging Face, 7/10) - Hugging Face released Olmicro, a family of tiny models that blend dense and sparse layers to run faster on limited hardware. Builders can use them to add on‑device language features without paying for large cloud APIs.
