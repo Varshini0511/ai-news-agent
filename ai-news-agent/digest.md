@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 03:31
+
+- **[Researchers make AI text generation up to 7.5x faster without changing output](https://arxiv.org/abs/2611.33896)** (Hacker News, 7/10) - Researchers developed a new decoding technique that accelerates text generation by up to 7.5 times while keeping the model's output mathematically identical. This approach can significantly reduce latency and server costs when hosting open-source AI models in production.
+
 ## 2026-11-30 01:31
 
 - **[T3 Code Nightly 0.1.14-nightly.20261130.5465 (4d01919e679c)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261130.5465)** (T3 Code releases, 6/10) - T3 Code published a nightly build (v0.1.14) that adds the ability for AI agents to tag pull requests, expands server‑side search to include older settled threads, and lets users start threads in regular folders. These features simplify automating code‑review tasks and make it easier for developers to retrieve past discussion context when building AI‑assisted coding tools.
