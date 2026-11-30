@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 16:31
+
+- **[Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro)** (Hugging Face, 7/10) - Hugging Face released Olmicro, a family of tiny models that blend dense and sparse layers to run faster on limited hardware. Builders can use them to add on‑device language features without paying for large cloud APIs.
+
 ## 2026-11-30 16:03
 
 - **[Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method](https://importai.substack.com/p/import-ai-483-googles-self-healing)** (Import AI, 6/10) - Google released a self‑healing data‑center system that uses AI to automatically spot and correct electrical faults. This demonstrates how AI can manage infrastructure reliability, giving developers ideas for building autonomous monitoring or maintenance tools for their own services.
