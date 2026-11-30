@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-11-30 08:03
+
+- **[Dekho UI Models](https://www.producthunt.com/products/dekho-ui-models)** (Product Hunt, 7/10) - Dekho released lightweight, on-device vision models designed specifically to detect desktop icons for computer-use agents. This helps developers build fast, privacy-focused GUI (graphical user interface) automation agents without relying on heavy cloud vision APIs.
+- **[Rystic](https://www.producthunt.com/products/rystic)** (Product Hunt, 7/10) - Rystic launched an API simulation platform specifically designed for testing how autonomous AI agents interact with external services. This allows developers to safely mock API behaviors and edge cases to evaluate agent tool-calling reliability before deploying to production.
+- **[Superserve](https://www.producthunt.com/products/superserve)** (Product Hunt, 7/10) - Superserve released a virtual machine hosting service optimized for executing long-running autonomous AI agents. This helps engineers deploy persistent, sandboxed agent workloads in the cloud without having to configure custom virtual machine infrastructure.
+- **[Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems](https://arxiv.org/abs/2611.35150)** (arXiv cs.AI, 6/10) - Trident proposes a three‑model architecture that checks an AI agent’s actions against a safety model and a verification model before execution. Builders of autonomous agents can adopt this pattern to reduce risky behaviour from their systems.
+- **[From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions](https://arxiv.org/abs/2611.35233)** (arXiv cs.AI, 6/10) - The authors show how an AI agent can automatically suggest helper statements to prove hardware designs, extending formal verification beyond fixed limits. Engineers working on chip verification can use this approach to speed up proof generation.
+- **[Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions](https://arxiv.org/abs/2611.35247)** (arXiv cs.AI, 6/10) - A small language model is trained to turn terse detector logs into plain‑English explanations of what went wrong in a system. This makes it easier for operators to understand alerts without digging into raw data.
+
 ## 2026-11-30 03:31
 
 - **[Researchers make AI text generation up to 7.5x faster without changing output](https://arxiv.org/abs/2611.33896)** (Hacker News, 7/10) - Researchers developed a new decoding technique that accelerates text generation by up to 7.5 times while keeping the model's output mathematically identical. This approach can significantly reduce latency and server costs when hosting open-source AI models in production.
