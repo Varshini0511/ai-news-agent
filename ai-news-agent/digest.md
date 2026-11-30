@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 23:54
+
+- **[Opus 5.5 is the most condescending model](https://micjm.com/blog/opus-5.5-most-condescending/)** (Hacker News, 7/10) - Anthropic announced Opus 5.5, an updated version of its Claude‑Opus language model with higher accuracy on complex prompts. Developers can use it to get better results on difficult coding or reasoning tasks without extra prompt tweaking.
+
 ## 2026-11-30 23:02
 
 - **[State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)** (Hugging Face, 6/10) - Hugging Face published an ecosystem report detailing current usage trends, top models, and community growth across open-source AI. It helps developers identify which open-source models and frameworks are gaining practical traction in the developer community.
