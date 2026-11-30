@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 21:31
+
+- **[rust-v0.174.0-alpha.10](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.174.0-alpha.10 of its Codex library for the Rust programming language. This update adds bug fixes and new language‑specific helpers, making it easier for Rust developers to integrate AI‑generated code suggestions into their own tools.
+
 ## 2026-11-30 20:33
 
 - **[CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)** (Hacker News, 6/10) - CrowdGPT is an open‑source language model that was trained collaboratively by a community of contributors and released on GitHub. Developers can download, fine‑tune, and run it themselves, giving them a free, vendor‑independent alternative for building AI‑powered features.
