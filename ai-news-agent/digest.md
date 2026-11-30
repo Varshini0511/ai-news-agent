@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 23:02
+
+- **[State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)** (Hugging Face, 6/10) - Hugging Face published an ecosystem report detailing current usage trends, top models, and community growth across open-source AI. It helps developers identify which open-source models and frameworks are gaining practical traction in the developer community.
+
 ## 2026-11-30 22:31
 
 - **[v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)** (Claude Code releases, 7/10) - Anthropic updated its Claude Code tool to version 2.1.333, adding support for custom repository code-review rules and finer control over running agents. This allows developers using AI CLI (command-line interface) tools to enforce team coding standards and manage multi-agent workflows better.
