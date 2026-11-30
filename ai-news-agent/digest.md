@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-11-30 15:01
+
+- **[Granite Embedding Vision R2: Fast, Flexible Visual Document Search](https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2)** (Hugging Face, 7/10) - Hugging Face released Granite Embedding Vision R2, a model that creates embeddings for visual documents to enable fast search. Developers can integrate it to add image‑based search to apps without building their own vision pipeline.
+- **[T3 Code Nightly 0.1.14-nightly.20261130.5492 (801da69aafe4)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261130.5492)** (T3 Code releases, 7/10) - The T3 Code nightly build 0.1.14 adds the ability to move execution threads between machines, preview Linux files, and shows an agent‑preview UI. These features make it easier for developers to debug and orchestrate AI‑driven code agents across environments.
+
 ## 2026-11-30 14:03
 
 - **[Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)** (TechCrunch AI, 9/10) - Amazon introduced AI‑native Docs, Sheets and Slides within its AWS Quick workspace, providing real‑time AI help for writing, data analysis and slide creation. Developers now have a new cloud‑based productivity suite that can be accessed through AWS APIs, adding competition to Microsoft and Google offerings.
