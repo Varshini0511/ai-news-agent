@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 20:33
+
+- **[CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)** (Hacker News, 6/10) - CrowdGPT is an open‑source language model that was trained collaboratively by a community of contributors and released on GitHub. Developers can download, fine‑tune, and run it themselves, giving them a free, vendor‑independent alternative for building AI‑powered features.
+
 ## 2026-11-30 19:33
 
 - **[Release v0.73.0-nightly.20261130.g60f8082b1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1)** (Gemini CLI releases, 7/10) - The Gemini command‑line interface (CLI) was updated to version 0.73.0‑nightly, adding a fix that correctly quotes the command path on Windows cmd.exe and normalizes path handling. Developers who run Gemini commands locally, especially on Windows, will see fewer errors and smoother automation.
