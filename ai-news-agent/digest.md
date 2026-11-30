@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-11-30 19:33
+
+- **[Release v0.73.0-nightly.20261130.g60f8082b1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1)** (Gemini CLI releases, 7/10) - The Gemini command‑line interface (CLI) was updated to version 0.73.0‑nightly, adding a fix that correctly quotes the command path on Windows cmd.exe and normalizes path handling. Developers who run Gemini commands locally, especially on Windows, will see fewer errors and smoother automation.
+- **[Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)** (Hacker News, 6/10) - Netflix introduced GlowNet, a neural network that upgrades low‑fidelity video streams to production‑grade HDR quality. Builders can use the same approach to add high‑dynamic‑range conversion to their own media pipelines without costly hardware.
+
 ## 2026-11-30 19:03
 
 - **[DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)** (Hacker News, 7/10) - DoorDash announced it cut the cost of its internal search that uses a large language model by 98% while keeping accuracy by redesigning prompts and adding result caching. Engineers can apply the same techniques to lower their own AI service expenses without sacrificing performance.
