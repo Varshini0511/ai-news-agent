@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-11-30 14:03
+
+- **[Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/)** (TechCrunch AI, 9/10) - Amazon introduced AI‑native Docs, Sheets and Slides within its AWS Quick workspace, providing real‑time AI help for writing, data analysis and slide creation. Developers now have a new cloud‑based productivity suite that can be accessed through AWS APIs, adding competition to Microsoft and Google offerings.
+- **[Introducing Mistral Multimodal Embed](https://mistral.ai/news/mistral-multimodal-embed/)** (Mistral, 8/10) - Mistral released Clipstral, a 1.2 billion‑parameter open‑weight model that creates embeddings for images, video frames and multilingual text in one system. It can be run locally or on any cloud, enabling fast multimodal search or recommendation features without relying on a proprietary service.
+- **[AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa)** (Hugging Face, 7/10) - Hugging Face launched AutoFA, a tool that automatically discovers and patches specific weaknesses in an existing model. It lets developers boost accuracy on targeted tasks without retraining the whole model, saving compute and time.
+
 ## 2026-11-30 13:33
 
 - **[Amazon launches AI office apps to challenge Microsoft and Google](https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides)** (The Verge AI, 8/10) - Amazon Web Services announced Quick Docs, Quick Sheets, and Quick Slides – AI‑powered office applications that generate and edit content using large language models. Builders can use the accompanying APIs to add generative text, tables, and design assistance to their own productivity tools.
