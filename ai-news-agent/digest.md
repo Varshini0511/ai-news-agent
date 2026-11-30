@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 22:31
+
+- **[v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)** (Claude Code releases, 7/10) - Anthropic updated its Claude Code tool to version 2.1.333, adding support for custom repository code-review rules and finer control over running agents. This allows developers using AI CLI (command-line interface) tools to enforce team coding standards and manage multi-agent workflows better.
+
 ## 2026-11-30 21:31
 
 - **[rust-v0.174.0-alpha.10](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.174.0-alpha.10 of its Codex library for the Rust programming language. This update adds bug fixes and new language‑specific helpers, making it easier for Rust developers to integrate AI‑generated code suggestions into their own tools.
