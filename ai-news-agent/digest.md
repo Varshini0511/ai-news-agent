@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 10:32
+
+- **[AWS Launches Quick Docs, Sheets and Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)** (Hacker News, 7/10) - Amazon Web Services (AWS) introduced Quick Docs, Quick Sheets, and Quick Slides, AI‑powered tools that generate text, tables and presentation decks from simple prompts. Developers can embed these services in their apps to let users create office‑style content automatically, saving time on formatting and data entry.
+
 ## 2026-11-30 08:03
 
 - **[Dekho UI Models](https://www.producthunt.com/products/dekho-ui-models)** (Product Hunt, 7/10) - Dekho released lightweight, on-device vision models designed specifically to detect desktop icons for computer-use agents. This helps developers build fast, privacy-focused GUI (graphical user interface) automation agents without relying on heavy cloud vision APIs.
