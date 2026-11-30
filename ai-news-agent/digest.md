@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 01:31
+
+- **[T3 Code Nightly 0.1.14-nightly.20261130.5465 (4d01919e679c)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261130.5465)** (T3 Code releases, 6/10) - T3 Code published a nightly build (v0.1.14) that adds the ability for AI agents to tag pull requests, expands server‑side search to include older settled threads, and lets users start threads in regular folders. These features simplify automating code‑review tasks and make it easier for developers to retrieve past discussion context when building AI‑assisted coding tools.
+
 ## 2026-11-29 19:29
 
 - **[Show HN: Flat fee inference limited by speed, not tokens](https://wideband.dev/app?promo=HACKERNEWS)** (Hacker News, 7/10) - A new flat‑fee inference plan was announced that charges based on processing speed instead of the number of tokens used. This lets developers predict costs more easily when they run large numbers of AI calls, making budgeting for AI services simpler.
