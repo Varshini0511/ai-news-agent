@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-11-30 16:03
+
+- **[Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method](https://importai.substack.com/p/import-ai-483-googles-self-healing)** (Import AI, 6/10) - Google released a self‑healing data‑center system that uses AI to automatically spot and correct electrical faults. This demonstrates how AI can manage infrastructure reliability, giving developers ideas for building autonomous monitoring or maintenance tools for their own services.
+
 ## 2026-11-30 15:33
 
 - **[Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)** (Hugging Face, 8/10) - Hugging Face released Granite Docling V2, a compact vision‑language model that can read and convert documents (text, tables, images) in a single step. Builders can use the model to add fast document‑understanding capabilities to apps without needing large compute resources.
