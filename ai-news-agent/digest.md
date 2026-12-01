@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 15:02
+
+- **[Voxtral Transcribe 3: Under the hood.](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/)** (Mistral, 8/10) - Mistral released Voxtral Transcribe 3, a speech‑to‑text model that can transcribe and label speakers in real time for over 50 languages. It lets developers add fast, accurate multilingual transcription and speaker diarization to their apps without building their own infrastructure.
+
 ## 2026-12-01 14:03
 
 - **[AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)** (TechCrunch AI, 9/10) - Amazon Web Services now lets customers run Anthropic’s Claude language model inside their own data centers through the AWS AI Factories service. This lets developers keep data and compute local for security or latency reasons while still using Claude’s capabilities.
