@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 16:03
+
+- **[Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2)** (Hugging Face, 7/10) - Hugging Face released DR Tulu 2, an open‑source agent that was trained inside many simulated worlds to learn how to plan and act. Developers can download the model and use it as a starting point for building their own AI assistants or research projects without needing to train from scratch.
+
 ## 2026-12-01 15:31
 
 - **[Nvidia reveals AI servers designed for SpaceX satellites that will launch next year](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space)** (The Verge AI, 7/10) - Nvidia and SpaceX co‑designed an AI server called Kyber Galaxy that can be installed on satellites. It packs 72 Rubin graphics processing units (GPUs) and 36 Vera central processing units (CPUs) into a package one‑third the size of a comparable ground‑based server, giving developers more compute power for on‑orbit processing.
