@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-01 18:02
+
+- **[Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)** (TechCrunch AI, 9/10) - Amazon released Ergo, its first internally‑developed open‑weight large language model for U.S. enterprise use. It can be run on a company’s own hardware, keeping prompts and data private, which helps developers build LLM‑powered features without sending data to third‑party services.
+- **[rust-v0.174.0-alpha.16](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.16)** (OpenAI Codex releases, 7/10) - OpenAI published rust‑v0.174.0‑alpha.16 of its Codex client library, adding new API support and fixing bugs. Rust developers can now integrate OpenAI’s code‑generation models more easily and with better stability.
+
 ## 2026-12-01 17:31
 
 - **[T3 Code Nightly 0.1.14-nightly.20261201.5564 (f5689ae8ee0d)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261201.5564)** (T3 Code releases, 7/10) - T3 Code released version 0.1.14-nightly, adding the ability to reopen closed workflow runs and to snooze threads directly from project folder rows. These features let developers manage CI/CD pipelines faster and stay focused without leaving their code view.
