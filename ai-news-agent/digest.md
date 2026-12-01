@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 04:31
+
+- **[From one Claude Code session to a team of agents](https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html)** (Hacker News, 6/10) - A Hacker News post shows how a single Claude Code session was expanded into a small team of AI agents that collaborate on coding tasks. This example gives engineers a concrete pattern for building multi‑agent workflows that can automate parts of software development.
+
 ## 2026-12-01 04:01
 
 - **[Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/)** (Hacker News, 7/10) - Cloudflare has released the open-weight model weights for its Clairic System One extraction models. Developers can use these models to parse structured data from unstructured text on their own hardware without relying on third-party APIs.
