@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 09:01
+
+- **[rust-v0.174.0-alpha.15](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.15)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.174.0-alpha.15 of its Codex library for the Rust programming language. The update adds new API calls and fixes bugs, making it simpler for Rust developers to integrate Codex's code‑generation capabilities into their own applications.
+
 ## 2026-12-01 08:02
 
 - **[Mistral Clipstral](https://www.producthunt.com/products/mistral-7b)** (Product Hunt, 8/10) - Mistral released Clipstral, an open 1.2 billion parameter multimodal model engineered specifically for visual and text retrieval tasks. It enables developers to build fast, accurate multimodal RAG (Retrieval-Augmented Generation) systems combining image and text search.
