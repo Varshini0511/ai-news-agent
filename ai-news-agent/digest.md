@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 14:03
+
+- **[AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)** (TechCrunch AI, 9/10) - Amazon Web Services now lets customers run Anthropic’s Claude language model inside their own data centers through the AWS AI Factories service. This lets developers keep data and compute local for security or latency reasons while still using Claude’s capabilities.
+
 ## 2026-12-01 12:32
 
 - **[Browser Layer](https://www.producthunt.com/products/browser-layer)** (Product Hunt, 7/10) - Product Hunt introduced Browser Layer, a terminal‑style web browser built for AI agents to navigate and extract information from websites. It lets developers embed a lightweight browsing capability directly into their agents, simplifying tasks like data collection and web‑based retrieval‑augmented generation without a full graphical browser.
