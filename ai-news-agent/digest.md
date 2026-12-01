@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-01 09:31
+
+- **[StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision](https://arxiv.org/abs/2611.38108)** (arXiv cs.AI, 7/10) - StateForge proposes a method to automatically generate long‑sequence training data for agents that use external tools, ensuring the data includes clear success signals. This can speed up building reliable tool‑using assistants without hand‑labeling each step.
+- **[TesseraKV: KV Paging via Co-retrieval](https://arxiv.org/abs/2611.38220)** (arXiv cs.AI, 7/10) - TesseraKV introduces a technique called KV paging that keeps large key‑value caches while retrieving needed parts, reducing memory bandwidth when generating long texts. This can make running big language models cheaper for developers needing long context windows.
+- **[LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks](https://arxiv.org/abs/2611.38242)** (arXiv cs.AI, 7/10) - LookAheadOPD presents a way to teach smaller models to imitate larger ones on agent tasks by focusing on progress signals during training. This can help developers create faster, cheaper agents that retain most of the capabilities of big models.
+
 ## 2026-12-01 09:01
 
 - **[rust-v0.174.0-alpha.15](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.15)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.174.0-alpha.15 of its Codex library for the Rust programming language. The update adds new API calls and fixes bugs, making it simpler for Rust developers to integrate Codex's code‑generation capabilities into their own applications.
