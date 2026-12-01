@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 01:31
+
+- **[Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/)** (Hacker News, 7/10) - Engineers achieved running the open-source Llama 3.1 8B model using fully homomorphic encryption at a speed of 1.7 tokens per second. This allows developers to build AI applications that process sensitive user data on third-party servers without ever exposing unencrypted text.
+
 ## 2026-11-30 23:54
 
 - **[Opus 5.5 is the most condescending model](https://micjm.com/blog/opus-5.5-most-condescending/)** (Hacker News, 7/10) - Anthropic announced Opus 5.5, an updated version of its Claude‑Opus language model with higher accuracy on complex prompts. Developers can use it to get better results on difficult coding or reasoning tasks without extra prompt tweaking.
