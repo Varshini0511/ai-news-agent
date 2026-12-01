@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-01 22:31
+
+- **[How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/)** (Latent Space, 9/10) - Google DeepMind released Gemini 4, a new large language model that can write and debug code and perform engineering tasks. Developers can use it to prototype complex systems or as a more capable assistant for coding and design work.
+- **[ty 1.0](https://simonwillison.net/2026/Dec/1/ty/)** (Simon Willison, 7/10) - Ty 1.0, a fast static type checker for Python, has reached its first stable release and is now recommended for production use. It can help AI engineers catch bugs early and keep large codebases, like the ones used at OpenAI, more reliable.
+- **[Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)](https://caveman.so/news/introducing-caveling-2-mini)** (Hacker News, 7/10) - Caveling‑2‑Mini, a fine‑tuned version of the open‑source Inkling‑2‑Mini model, has been published for use in low‑resource environments. It gives developers a smaller, faster model for tasks like text generation when cloud resources are limited.
+- **[v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)** (Claude Code releases, 6/10) - Anthropic updated Claude Code to version 2.1.334, adding a searchable model list, Windows‑on‑Arm support, and a compact window option in the UI. These tweaks make it easier for developers to find and run the right Claude model on different machines.
+
 ## 2026-12-01 20:31
 
 - **[Release v0.72.0-preview.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.1)** (Gemini CLI releases, 7/10) - The Gemini CLI was updated to version 0.72.0‑preview.1 with a small bug‑fix patch. The command‑line interface lets developers invoke Gemini models locally, making experimentation and scripting easier.
