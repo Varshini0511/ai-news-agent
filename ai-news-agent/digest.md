@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 19:02
+
+- **[v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2)** (OpenAI Agents SDK, 6/10) - OpenAI released version 0.26.2 of its Python Agents SDK, fixing a security flaw where previously rejected tool calls could be executed unexpectedly. This update helps developers prevent unauthorized tool execution and maintain session integrity when building autonomous AI agents.
+
 ## 2026-12-01 18:31
 
 - **[Build a .NET decision agent with Microsoft Agent Framework and Foundry](https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/)** (.NET Blog, 8/10) - Microsoft posted a tutorial showing how to build a .NET decision‑making agent with the Microsoft Agent Framework and Azure AI Foundry, using the Decision‑1.1 model to classify support tickets. The guide lets .NET developers add AI‑driven automation to their apps without writing a chat bot.
