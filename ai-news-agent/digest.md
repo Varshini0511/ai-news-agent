@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 12:32
+
+- **[Browser Layer](https://www.producthunt.com/products/browser-layer)** (Product Hunt, 7/10) - Product Hunt introduced Browser Layer, a terminal‑style web browser built for AI agents to navigate and extract information from websites. It lets developers embed a lightweight browsing capability directly into their agents, simplifying tasks like data collection and web‑based retrieval‑augmented generation without a full graphical browser.
+
 ## 2026-12-01 12:02
 
 - **[Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)** (Hacker News, 6/10) - A developer created a graphical interface designed to edit and refine text produced by AI coding assistants. This helps engineers easily clean up auto-generated documentation, commit messages, and pull request descriptions before sharing code.
