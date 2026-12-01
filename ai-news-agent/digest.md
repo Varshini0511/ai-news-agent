@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-01 20:31
+
+- **[Release v0.72.0-preview.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.1)** (Gemini CLI releases, 7/10) - The Gemini CLI was updated to version 0.72.0‑preview.1 with a small bug‑fix patch. The command‑line interface lets developers invoke Gemini models locally, making experimentation and scripting easier.
+- **[datasette 1.0a45](https://simonwillison.net/2026/Dec/1/datasette/)** (Simon Willison, 6/10) - Datasette 1.0a45 adds a many‑to‑many relationship view and editor that works on both table lists and individual rows. This lets you explore and modify linked data without writing extra code, speeding up small data‑driven apps.
+
 ## 2026-12-01 19:31
 
 - **[Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)** (Hacker News, 8/10) - Amazon released Ergo, an open‑weights language model that runs faster and costs less to operate than many existing models. Developers can download the model and run it on their own hardware, giving them cheap, private inference for building apps.
