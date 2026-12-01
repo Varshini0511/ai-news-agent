@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-01 02:01
+
+- **[rust-v0.173.0-alpha.4.1](https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.4.1)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.173.0-alpha.4.1 of its Codex Rust library. The new build fixes bugs and refines the Rust interface, making it easier for Rust programmers to call Codex for code‑completion tasks.
+- **[Release v0.73.0-nightly.20261201.g60f8082b1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1)** (Gemini CLI releases, 6/10) - Google released the Gemini CLI nightly build v0.73.0‑nightly.20261201.g60f8082b1, which lets developers run Gemini model commands from a terminal, simplifying quick experiments and script‑based workflows.
+
 ## 2026-12-01 01:31
 
 - **[Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/)** (Hacker News, 7/10) - Engineers achieved running the open-source Llama 3.1 8B model using fully homomorphic encryption at a speed of 1.7 tokens per second. This allows developers to build AI applications that process sensitive user data on third-party servers without ever exposing unencrypted text.
