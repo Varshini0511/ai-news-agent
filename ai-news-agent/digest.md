@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-01 15:31
+
+- **[Nvidia reveals AI servers designed for SpaceX satellites that will launch next year](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space)** (The Verge AI, 7/10) - Nvidia and SpaceX co‑designed an AI server called Kyber Galaxy that can be installed on satellites. It packs 72 Rubin graphics processing units (GPUs) and 36 Vera central processing units (CPUs) into a package one‑third the size of a comparable ground‑based server, giving developers more compute power for on‑orbit processing.
+- **[Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)** (MIT Tech Review AI, 6/10) - MIT Technology Review published a piece on a proposed “cognitive network” that replaces traditional binary logic with probabilistic computing elements. The approach could let AI models run more efficiently on hardware that mimics brain‑like operations, which may help developers build lower‑power, faster AI applications.
+
 ## 2026-12-01 15:02
 
 - **[Voxtral Transcribe 3: Under the hood.](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/)** (Mistral, 8/10) - Mistral released Voxtral Transcribe 3, a speech‑to‑text model that can transcribe and label speakers in real time for over 50 languages. It lets developers add fast, accurate multilingual transcription and speaker diarization to their apps without building their own infrastructure.
