@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 04:01
+
+- **[Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/)** (Hacker News, 7/10) - Cloudflare has released the open-weight model weights for its Clairic System One extraction models. Developers can use these models to parse structured data from unstructured text on their own hardware without relying on third-party APIs.
+
 ## 2026-12-01 02:01
 
 - **[rust-v0.173.0-alpha.4.1](https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.4.1)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.173.0-alpha.4.1 of its Codex Rust library. The new build fixes bugs and refines the Rust interface, making it easier for Rust programmers to call Codex for code‑completion tasks.
