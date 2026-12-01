@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 17:31
+
+- **[T3 Code Nightly 0.1.14-nightly.20261201.5564 (f5689ae8ee0d)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261201.5564)** (T3 Code releases, 7/10) - T3 Code released version 0.1.14-nightly, adding the ability to reopen closed workflow runs and to snooze threads directly from project folder rows. These features let developers manage CI/CD pipelines faster and stay focused without leaving their code view.
+
 ## 2026-12-01 16:31
 
 - **[Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)** (Simon Willison, 7/10) - The team behind X (formerly xAI) launched Grok Build, an AI‑powered coding assistant that succeeds the earlier Cursor product and adds a terminal‑style interface. It lets developers write, edit, and run code with AI suggestions right in the terminal, helping speed up development and reduce context switching.
