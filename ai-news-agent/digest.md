@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 06:01
+
+- **[rust-v0.174.0-alpha.14](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.14)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.174.0-alpha.14 of its Rust client library for the Codex code‑generation model. The update adds new API endpoints and performance fixes, making it easier for Rust developers to integrate AI‑assisted coding into their tools and pipelines.
+
 ## 2026-12-01 04:31
 
 - **[From one Claude Code session to a team of agents](https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html)** (Hacker News, 6/10) - A Hacker News post shows how a single Claude Code session was expanded into a small team of AI agents that collaborate on coding tasks. This example gives engineers a concrete pattern for building multi‑agent workflows that can automate parts of software development.
