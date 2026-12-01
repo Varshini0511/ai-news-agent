@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 16:31
+
+- **[Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)** (Simon Willison, 7/10) - The team behind X (formerly xAI) launched Grok Build, an AI‑powered coding assistant that succeeds the earlier Cursor product and adds a terminal‑style interface. It lets developers write, edit, and run code with AI suggestions right in the terminal, helping speed up development and reduce context switching.
+
 ## 2026-12-01 16:03
 
 - **[Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2)** (Hugging Face, 7/10) - Hugging Face released DR Tulu 2, an open‑source agent that was trained inside many simulated worlds to learn how to plan and act. Developers can download the model and use it as a starting point for building their own AI assistants or research projects without needing to train from scratch.
