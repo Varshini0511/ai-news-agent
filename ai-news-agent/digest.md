@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-01 19:31
+
+- **[Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)** (Hacker News, 8/10) - Amazon released Ergo, an open‑weights language model that runs faster and costs less to operate than many existing models. Developers can download the model and run it on their own hardware, giving them cheap, private inference for building apps.
+- **[rust-v0.174.0-alpha.17](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.17)** (OpenAI Codex releases, 7/10) - OpenAI updated Codex with a new Rust library (rust‑v0.174.0‑alpha.17) that lets the code‑generation engine produce Rust code and be called from Rust projects. This helps engineers add AI‑driven autocomplete or code‑suggestion features to Rust applications without leaving their language ecosystem.
+
 ## 2026-12-01 19:02
 
 - **[v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2)** (OpenAI Agents SDK, 6/10) - OpenAI released version 0.26.2 of its Python Agents SDK, fixing a security flaw where previously rejected tool calls could be executed unexpectedly. This update helps developers prevent unauthorized tool execution and maintain session integrity when building autonomous AI agents.
