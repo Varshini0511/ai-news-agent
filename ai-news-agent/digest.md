@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-01 18:31
+
+- **[Build a .NET decision agent with Microsoft Agent Framework and Foundry](https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/)** (.NET Blog, 8/10) - Microsoft posted a tutorial showing how to build a .NET decision‑making agent with the Microsoft Agent Framework and Azure AI Foundry, using the Decision‑1.1 model to classify support tickets. The guide lets .NET developers add AI‑driven automation to their apps without writing a chat bot.
+- **[CellGemma: Predicting cell responses to help accelerate cancer research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)** (Hacker News, 6/10) - CellGemma is a machine‑learning tool that predicts how different cell types will respond to drugs, helping accelerate cancer research. Researchers can use it to rank promising experiments and cut down lab work.
+
 ## 2026-12-01 18:02
 
 - **[Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)** (TechCrunch AI, 9/10) - Amazon released Ergo, its first internally‑developed open‑weight large language model for U.S. enterprise use. It can be run on a company’s own hardware, keeping prompts and data private, which helps developers build LLM‑powered features without sending data to third‑party services.
