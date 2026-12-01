@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-01 08:02
+
+- **[Mistral Clipstral](https://www.producthunt.com/products/mistral-7b)** (Product Hunt, 8/10) - Mistral released Clipstral, an open 1.2 billion parameter multimodal model engineered specifically for visual and text retrieval tasks. It enables developers to build fast, accurate multimodal RAG (Retrieval-Augmented Generation) systems combining image and text search.
+- **[Xiaomi-Lens-0](https://www.producthunt.com/products/xiaomi-lens-0)** (Product Hunt, 7/10) - Xiaomi released Lens-0, an open 4 billion parameter vision model capable of pinpointing objects at the exact pixel level. It provides builders with a precise spatial grounding tool for computer vision and visual agent workflows.
+- **[Besydr](https://www.producthunt.com/products/besydr)** (Product Hunt, 6/10) - Besydr launched a supervisor framework designed to monitor and evaluate autonomous coding agents during task execution. It is useful for developers building agentic workflows who need guardrails and error-correction loops for code generation.
+
 ## 2026-12-01 06:01
 
 - **[rust-v0.174.0-alpha.14](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.14)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.174.0-alpha.14 of its Rust client library for the Codex code‑generation model. The update adds new API endpoints and performance fixes, making it easier for Rust developers to integrate AI‑assisted coding into their tools and pipelines.
