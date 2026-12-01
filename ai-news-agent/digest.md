@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-01 12:02
+
+- **[Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/)** (Hacker News, 6/10) - A developer created a graphical interface designed to edit and refine text produced by AI coding assistants. This helps engineers easily clean up auto-generated documentation, commit messages, and pull request descriptions before sharing code.
+
 ## 2026-12-01 09:31
 
 - **[StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision](https://arxiv.org/abs/2611.38108)** (arXiv cs.AI, 7/10) - StateForge proposes a method to automatically generate long‑sequence training data for agents that use external tools, ensuring the data includes clear success signals. This can speed up building reliable tool‑using assistants without hand‑labeling each step.
