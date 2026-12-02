@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 19:32
+
+- **[Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)** (Hacker News, 7/10) - Truss is a new programming language designed specifically to make code generation safer and easier for AI agents. It provides developers building agentic systems with a syntax optimized for machine generation and automated verification rather than human readability.
+
 ## 2026-12-02 18:01
 
 - **[From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/)** (Microsoft AI / Azure, 7/10) - Microsoft announced new Azure edge capabilities at Ignite 2026 that let customers run cloud and AI services in sovereign data centers or on factory floors with limited connectivity. This lets .NET and Azure developers deploy AI models locally for low‑latency, compliant, and resilient applications.
