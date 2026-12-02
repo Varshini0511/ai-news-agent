@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-02 22:01
+
+- **[rust-v0.175.0-alpha.12](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.12)** (OpenAI Codex releases, 8/10) - OpenAI released rust‑v0.175.0‑alpha.12 of the Codex library, bringing new API endpoints and bug fixes for generating Rust code. The update makes it easier to add reliable Rust code suggestions to IDEs, editors or CI pipelines.
+- **[OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership)** (OpenAI Blog, 7/10) - OpenAI and Salesforce added a new ChatGPT plugin that lets the chatbot run Salesforce sales, marketing and revenue‑operations tasks. Developers can now embed Salesforce workflow automation directly into AI‑powered apps.
+- **[Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench)** (Hugging Face, 6/10) - Hugging Face added Voice Code Bench to the Open Automatic Speech Recognition (ASR) Leaderboard, giving a public benchmark for speech‑to‑text models aimed at coding assistance. This lets builders measure and improve voice‑based coding tools against a shared standard.
+
 ## 2026-12-02 20:31
 
 - **[The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)** (OpenAI Blog, 6/10) - OpenAI released a research report on how businesses are adopting its most advanced reasoning models, showing usage patterns by role and feature. Knowing which capabilities are most used helps engineers decide which model strengths to prioritize when building AI products.
