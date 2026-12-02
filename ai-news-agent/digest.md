@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-02 20:01
+
+- **[Google says its new Gemini 4 voice model is faster — and can speak before you do](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)** (The Verge AI, 9/10) - Google launched Gemini 4 Live, a new voice model that can begin speaking up to three times faster than the previous Gemini version. The release also adds a proactive‑video feature that lets developers build agents that show video before the user finishes speaking, improving real‑time conversational experiences.
+- **[rust-v0.175.0-alpha.11](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.11)** (OpenAI Codex releases, 7/10) - OpenAI released rust‑v0.175.0‑alpha.11, the latest Rust client for its Codex code‑generation model. The update adds newer API support and better error handling, making it easier for Rust developers to embed AI‑powered code suggestions into their tools.
+
 ## 2026-12-02 19:32
 
 - **[Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)** (Hacker News, 7/10) - Truss is a new programming language designed specifically to make code generation safer and easier for AI agents. It provides developers building agentic systems with a syntax optimized for machine generation and automated verification rather than human readability.
