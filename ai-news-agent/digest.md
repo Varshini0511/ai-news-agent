@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 09:02
+
+- **[OpenAI Agents SDK v1.0.0-alpha.3](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3)** (OpenAI Agents SDK, 7/10) - OpenAI released version 1.0.0-alpha.3 of its Agents SDK, allowing developers to run the Codex CLI agent loop directly within Python. This gives developers fine-grained control over custom tools, approvals, security checks, and persistent storage when building agents.
+
 ## 2026-12-02 08:32
 
 - **[Amazon Ergo](https://www.producthunt.com/products/amazon-ergo)** (Product Hunt, 7/10) - Amazon launched Ergo, an open-weight AI model optimized for generating code at speeds exceeding 400 tokens per second. It gives developers a fast, self-hostable model option for building low-latency coding assistants and automated workflows.
