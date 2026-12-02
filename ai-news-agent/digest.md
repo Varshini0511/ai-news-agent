@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 20:31
+
+- **[The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)** (OpenAI Blog, 6/10) - OpenAI released a research report on how businesses are adopting its most advanced reasoning models, showing usage patterns by role and feature. Knowing which capabilities are most used helps engineers decide which model strengths to prioritize when building AI products.
+
 ## 2026-12-02 20:01
 
 - **[Google says its new Gemini 4 voice model is faster — and can speak before you do](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)** (The Verge AI, 9/10) - Google launched Gemini 4 Live, a new voice model that can begin speaking up to three times faster than the previous Gemini version. The release also adds a proactive‑video feature that lets developers build agents that show video before the user finishes speaking, improving real‑time conversational experiences.
