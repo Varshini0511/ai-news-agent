@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-02 13:02
+
+- **[rust-v0.175.0-alpha.7](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.7)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.175.0‑alpha.7 of its Codex model tuned for the Rust programming language. The update improves code suggestions for Rust, helping developers write correct code faster with AI assistance.
+- **[T3 Code Nightly 0.1.14-nightly.20261202.5611 (8f6990c03d6b)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261202.5611)** (T3 Code releases, 6/10) - The T3 Code project published a nightly build (0.1.14) that adds faster conversation rewinds and extended prompt‑history navigation. These tweaks make interactive coding assistants more responsive, which can speed up a developer’s workflow.
+
 ## 2026-12-02 11:33
 
 - **[rust-v0.175.0-alpha.6](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.6)** (OpenAI Codex releases, 6/10) - OpenAI released version 0.175.0‑alpha.6 of its Codex Rust client library. The update adds newer API endpoints and bug fixes, making it simpler for Rust developers to call Codex for code‑generation tasks.
