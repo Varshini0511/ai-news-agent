@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-02 14:31
+
+- **[AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)** (TechCrunch AI, 9/10) - AWS added Anthropic's Claude model to its AI Factories service, allowing it to run in customers' own data centers. This gives engineers a way to use a top‑tier language model while keeping data on‑premises for privacy or latency reasons.
+- **[OpenAI just dropped the cost of Dots by $80 a month](https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign)** (The Verge AI, 9/10) - OpenAI lowered the monthly price of its Dots AI agents from $100 to $20, bundling them with the ChatGPT Plus plan. The cheaper price makes autonomous agents affordable for individual developers and small teams.
+- **[Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding](https://mistral.ai/news/keyrings-textorca-watermark/)** (Mistral, 6/10) - Mistral released Keyrings and TextOrca, a watermark that survives model distortion and a detector that works under speculative decoding. Builders can embed the watermark in generated text to prove authenticity and can verify outputs for tampering.
+
 ## 2026-12-02 13:02
 
 - **[rust-v0.175.0-alpha.7](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.7)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.175.0‑alpha.7 of its Codex model tuned for the Rust programming language. The update improves code suggestions for Rust, helping developers write correct code faster with AI assistance.
