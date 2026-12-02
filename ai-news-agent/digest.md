@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-02 18:01
+
+- **[From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/)** (Microsoft AI / Azure, 7/10) - Microsoft announced new Azure edge capabilities at Ignite 2026 that let customers run cloud and AI services in sovereign data centers or on factory floors with limited connectivity. This lets .NET and Azure developers deploy AI models locally for low‑latency, compliant, and resilient applications.
+- **[Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC](https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/)** (Hacker News, 6/10) - Warpspec is a GPU‑accelerated version of the TLA+ model‑checking tool, running about 4,600× faster than the standard TLC checker. The speed boost lets engineers verify the correctness of concurrent and AI‑related code much more quickly.
+
 ## 2026-12-02 17:02
 
 - **[GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4/)** (Mistral, 9/10) - Mistral made its new GLM‑5.4 model available on Mistral Cloud immediately upon release. The model handles image inputs and up to a million‑token context, letting developers create longer, multimodal prompts and more capable AI agents without managing hardware.
