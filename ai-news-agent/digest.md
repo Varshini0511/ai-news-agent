@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 15:32
+
+- **[EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)** (Hugging Face, 7/10) - EVA‑Bench, a benchmark for testing vision‑language models, now includes tests in many languages besides English. This lets developers see how well a model will work for users who speak other languages before they integrate it.
+
 ## 2026-12-02 15:02
 
 - **[Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠](https://tldr.tech/ai/2026-12-02)** (TLDR AI, 8/10) - Amazon announced Ergo, a library that simplifies building retrieval‑augmented generation (RAG) agents, and NVIDIA released Nemotron‑4, a 340‑billion‑parameter open‑source language model. These give developers powerful new tools and a large model they can fine‑tune for their own applications.
