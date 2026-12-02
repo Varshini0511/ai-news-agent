@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 00:31
+
+- **[[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?](https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/)** (Latent Space, 8/10) - Amazon announced its new 1.1‑trillion‑parameter foundation model called Ergo, releasing the weights publicly and positioning it ahead of Thinky on the US Open benchmark. This gives developers a very large, open model they can fine‑tune or run on‑premise for tasks like generation, classification, or retrieval‑augmented generation without needing a paid cloud service.
+
 ## 2026-12-02 00:01
 
 - **[T3 Code Nightly 0.1.14-nightly.20261201.5580 (4ce01933e997)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261201.5580)** (T3 Code releases, 6/10) - T3 Code released version 0.1.14-nightly, improving the speed of OpenCode edit responses and allowing follow‑up actions without canceling the original work. Faster, more reliable code‑editing helps developers using AI‑assisted coding tools to stay productive.
