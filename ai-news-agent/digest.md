@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 11:02
+
+- **[rust-v0.175.0-alpha.5](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.5)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.175.0‑alpha5 of its Rust client library for Codex. The update adds new API endpoints and bug fixes, letting Rust developers more easily call Codex for code‑generation tasks.
+
 ## 2026-12-02 09:31
 
 - **[Software Factory Security](https://www.producthunt.com/products/permit-io)** (Product Hunt, 6/10) - Software Factory Security launched a tool designed to provide access control and security management for fleets of AI coding agents. This is useful for developers deploying autonomous coding tools who need to restrict and audit what codebases and production environments their agents can touch.
