@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 00:01
+
+- **[T3 Code Nightly 0.1.14-nightly.20261201.5580 (4ce01933e997)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261201.5580)** (T3 Code releases, 6/10) - T3 Code released version 0.1.14-nightly, improving the speed of OpenCode edit responses and allowing follow‑up actions without canceling the original work. Faster, more reliable code‑editing helps developers using AI‑assisted coding tools to stay productive.
+
 ## 2026-12-01 22:31
 
 - **[How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/)** (Latent Space, 9/10) - Google DeepMind released Gemini 4, a new large language model that can write and debug code and perform engineering tasks. Developers can use it to prototype complex systems or as a more capable assistant for coding and design work.
