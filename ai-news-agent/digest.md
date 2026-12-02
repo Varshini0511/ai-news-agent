@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 08:32
+
+- **[Amazon Ergo](https://www.producthunt.com/products/amazon-ergo)** (Product Hunt, 7/10) - Amazon launched Ergo, an open-weight AI model optimized for generating code at speeds exceeding 400 tokens per second. It gives developers a fast, self-hostable model option for building low-latency coding assistants and automated workflows.
+
 ## 2026-12-02 07:01
 
 - **[rust-v0.175.0-alpha.2](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.2)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.175.0-alpha.2 of its Codex library for the Rust programming language. This update adds new API calls and bug fixes, letting Rust developers more easily integrate AI code generation into their projects.
