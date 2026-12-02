@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 09:31
+
+- **[Software Factory Security](https://www.producthunt.com/products/permit-io)** (Product Hunt, 6/10) - Software Factory Security launched a tool designed to provide access control and security management for fleets of AI coding agents. This is useful for developers deploying autonomous coding tools who need to restrict and audit what codebases and production environments their agents can touch.
+
 ## 2026-12-02 09:02
 
 - **[OpenAI Agents SDK v1.0.0-alpha.3](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3)** (OpenAI Agents SDK, 7/10) - OpenAI released version 1.0.0-alpha.3 of its Agents SDK, allowing developers to run the Codex CLI agent loop directly within Python. This gives developers fine-grained control over custom tools, approvals, security checks, and persistent storage when building agents.
