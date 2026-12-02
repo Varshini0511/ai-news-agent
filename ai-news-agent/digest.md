@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-02 16:01
+
+- **[Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2)** (Hugging Face, 7/10) - Hugging Face released MolmoWeb 2, a visual web‑agent model trained with reinforcement learning to navigate and interact with web pages. It lets developers build agents that can see and act on web content without writing custom vision code.
+- **[rust-v0.175.0-alpha.9](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.9)** (OpenAI Codex releases, 6/10) - OpenAI updated its Codex model for Rust, version 0.175.0‑alpha.9, improving code suggestions and fixing bugs for the Rust programming language. Rust developers can get more accurate autocomplete and generation when writing Rust code.
+
 ## 2026-12-02 15:32
 
 - **[EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)** (Hugging Face, 7/10) - EVA‑Bench, a benchmark for testing vision‑language models, now includes tests in many languages besides English. This lets developers see how well a model will work for users who speak other languages before they integrate it.
