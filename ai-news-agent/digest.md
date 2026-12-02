@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-02 06:31
+
+- **[When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding](https://arxiv.org/abs/2612.00081)** (arXiv cs.AI, 7/10) - A workload‑aware controller decides when to update a speculative decoding model while serving requests, balancing training cost against traffic load. This technique helps keep inference latency low when using on‑the‑fly model adaptation.
+- **[GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution](https://arxiv.org/abs/2612.00323)** (arXiv cs.AI, 7/10) - GLIMPSE lets large‑language‑model agents query live map services by probing, sampling, and executing calls to answer spatial questions. This makes it easier to build agents that need up‑to‑date geographic information without hard‑coding map data.
+- **[Knowledge or Capability? Choosing the Model and Its Document as One Decision](https://arxiv.org/abs/2612.00339)** (arXiv cs.AI, 7/10) - The paper treats the choice of model and its accompanying prompt document as a single routing decision to improve cost‑efficiency. Implementing this can help AI services automatically pick the cheapest model that still meets performance needs.
+
 ## 2026-12-02 05:31
 
 - **[Release v0.73.0-preview.2](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2)** (Gemini CLI releases, 6/10) - Google released Gemini CLI version 0.73.0‑preview.2, fixing a Windows‑cmd quoting issue and normalising command handling. This makes it easier for developers on Windows to script and automate Gemini model calls without errors.
