@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 01:31
+
+- **[rust-v0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.173.0 of its Rust client library for the Codex code‑generation model. The update adds bug fixes and aligns the library with the latest Codex API, making it easier for Rust developers to call the model from their applications.
+
 ## 2026-12-02 01:01
 
 - **[datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/)** (Simon Willison, 6/10) - The datasette 1.0a46 alpha adds support for importing very large CSV files and now displays rows that reference a given row via many‑to‑one foreign keys. This helps AI developers load big training datasets and explore data relationships more easily without writing custom code.
