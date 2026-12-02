@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-02 07:01
+
+- **[rust-v0.175.0-alpha.2](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.2)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.175.0-alpha.2 of its Codex library for the Rust programming language. This update adds new API calls and bug fixes, letting Rust developers more easily integrate AI code generation into their projects.
+- **[T3 Code Nightly 0.1.14-nightly.20261202.5597 (909351f92e9a)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261202.5597)** (T3 Code releases, 6/10) - The T3 Code extension released a nightly build 0.1.14 with features to move threads between projects and recover missing workspace folders. These changes help developers keep AI‑assisted coding sessions organized across multiple codebases.
+
 ## 2026-12-02 06:31
 
 - **[When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding](https://arxiv.org/abs/2612.00081)** (arXiv cs.AI, 7/10) - A workload‑aware controller decides when to update a speculative decoding model while serving requests, balancing training cost against traffic load. This technique helps keep inference latency low when using on‑the‑fly model adaptation.
