@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 17:02
+
+- **[GLM-5.4 is now available on Mistral Cloud, on day zero.](https://mistral.ai/news/glm-5-4/)** (Mistral, 9/10) - Mistral made its new GLM‑5.4 model available on Mistral Cloud immediately upon release. The model handles image inputs and up to a million‑token context, letting developers create longer, multimodal prompts and more capable AI agents without managing hardware.
+
 ## 2026-12-02 16:01
 
 - **[Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2)** (Hugging Face, 7/10) - Hugging Face released MolmoWeb 2, a visual web‑agent model trained with reinforcement learning to navigate and interact with web pages. It lets developers build agents that can see and act on web content without writing custom vision code.
