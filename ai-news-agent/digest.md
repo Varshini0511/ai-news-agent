@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-02 15:02
+
+- **[Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠](https://tldr.tech/ai/2026-12-02)** (TLDR AI, 8/10) - Amazon announced Ergo, a library that simplifies building retrieval‑augmented generation (RAG) agents, and NVIDIA released Nemotron‑4, a 340‑billion‑parameter open‑source language model. These give developers powerful new tools and a large model they can fine‑tune for their own applications.
+- **[Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)** (OpenAI Blog, 6/10) - OpenAI has made the Dots feature available to all ChatGPT Plus users worldwide. It lets the chatbot act as a proactive assistant that can run tasks across the user's apps, which developers can study to add similar automation to their own services.
+
 ## 2026-12-02 14:31
 
 - **[AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)** (TechCrunch AI, 9/10) - AWS added Anthropic's Claude model to its AI Factories service, allowing it to run in customers' own data centers. This gives engineers a way to use a top‑tier language model while keeping data on‑premises for privacy or latency reasons.
