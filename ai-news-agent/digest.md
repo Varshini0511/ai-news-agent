@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-02 01:01
+
+- **[datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/)** (Simon Willison, 6/10) - The datasette 1.0a46 alpha adds support for importing very large CSV files and now displays rows that reference a given row via many‑to‑one foreign keys. This helps AI developers load big training datasets and explore data relationships more easily without writing custom code.
+
 ## 2026-12-02 00:31
 
 - **[[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?](https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/)** (Latent Space, 8/10) - Amazon announced its new 1.1‑trillion‑parameter foundation model called Ergo, releasing the weights publicly and positioning it ahead of Thinky on the US Open benchmark. This gives developers a very large, open model they can fine‑tune or run on‑premise for tasks like generation, classification, or retrieval‑augmented generation without needing a paid cloud service.
