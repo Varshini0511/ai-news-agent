@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-03 17:01
+
+- **[Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4)** (Hacker News, 8/10) - The MiniMax M4 model was announced, offering a 7‑billion‑parameter transformer that runs efficiently on a single GPU. Developers can experiment with a newer open‑weight model without paying for large‑scale cloud services.
+- **[How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)** (Hacker News, 6/10) - A blog post analyzed how much open‑weight (non‑commercial) models lag behind proprietary ones in benchmarks and real‑world tasks. The findings help builders decide whether free models are sufficient for their projects or if they need paid APIs.
+
 ## 2026-12-03 16:31
 
 - **[rust-v0.175.0-alpha.24](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.24)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.175.0‑alpha.24 of its Codex SDK for the Rust programming language. The update adds fresh API bindings, bug fixes, and small performance tweaks, making it easier for Rust developers to call Codex for code‑generation tasks.
