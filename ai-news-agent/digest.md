@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 15:31
+
+- **[Dew’s new web browser is an Arc alternative with AI agents](https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/)** (TechCrunch AI, 6/10) - Dew launched a new macOS web browser that ships with built‑in AI assistants that can browse, summarize pages and automate simple tasks. Developers can use it as a ready‑made platform to test and prototype AI‑driven agents without building a browser extension from scratch.
+
 ## 2026-12-03 15:03
 
 - **[Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐](https://tldr.tech/ai/2026-12-03)** (TLDR AI, 9/10) - Google announced Gemini 4, the latest version of its multimodal model, and opened live demo access. The model offers stronger reasoning and image‑text understanding, which developers can leverage for more capable assistants, search, and content generation.
