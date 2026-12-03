@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-03 08:31
+
+- **[CreateOS Sandbox OSS](https://www.producthunt.com/products/createos)** (Product Hunt, 8/10) - CreateOS Sandbox OSS is an open‑source framework that runs AI agents inside isolated containers with strict resource limits. It gives builders a safe way to test and iterate on agents without affecting production systems.
+- **[athletedata MCP](https://www.producthunt.com/products/athletedata-mcp)** (Product Hunt, 6/10) - athletedata MCP aggregates data from wearables like Garmin and WHOOP and makes it available inside Claude and ChatGPT prompts. This lets developers create agents that can answer health‑related questions using a user’s personal data.
+- **[Backdrop](https://www.producthunt.com/products/backdrop)** (Product Hunt, 6/10) - Backdrop provides a UI for defining AI "coworker" roles and assigning them to specific workflow steps, automatically generating the needed prompts. It speeds up prototyping of task‑automation bots that use large language models.
+
 ## 2026-12-03 06:31
 
 - **[rust-v0.175.0-alpha.17](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.17)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.175.0‑alpha.17 for the Rust language, adding support for the latest Rust compiler and new completion patterns. Rust developers can now get AI‑generated code suggestions directly in their editor, speeding up development and reducing syntax errors.
