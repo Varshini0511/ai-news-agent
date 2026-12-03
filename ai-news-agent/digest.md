@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 03:31
+
+- **[rust-v0.175.0-alpha.15](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.15)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.175.0-alpha.15 of the Rust client library for Codex, updating the API bindings and fixing bugs. This lets Rust developers more easily call Codex to generate code, making it simpler to integrate AI coding assistance into Rust projects.
+
 ## 2026-12-03 02:32
 
 - **[OpenAI reverses Cursor cutoff after new deal with SpaceX](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)** (TechCrunch AI, 7/10) - OpenAI announced it will keep its Cursor code‑assistant available after striking a new partnership with SpaceX. Developers can continue using Cursor’s autocomplete and code‑generation features without disruption.
