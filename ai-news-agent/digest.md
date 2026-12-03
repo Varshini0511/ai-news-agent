@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 01:31
+
+- **[Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic)** (OpenAI Blog, 9/10) - OpenAI announced the GPT‑6.2 Sol and GPT‑6 Luna models and showed how Momentic built agents that generate, adapt, and run software tests as code changes. Developers can reuse these models to create automated testing agents that keep up with evolving codebases, reducing manual test‑writing effort.
+
 ## 2026-12-03 00:33
 
 - **[v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)** (Claude Code releases, 7/10) - Claude Code’s v2.1.335 update introduces a command to connect a remote MCP (model control plane) server from the terminal and adds tab‑completion for several commands. This streamlines setting up Claude‑based agents and speeds up command‑line work for developers building AI‑powered tools.
