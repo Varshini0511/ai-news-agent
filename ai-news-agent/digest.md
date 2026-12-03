@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 00:33
+
+- **[v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)** (Claude Code releases, 7/10) - Claude Code’s v2.1.335 update introduces a command to connect a remote MCP (model control plane) server from the terminal and adds tab‑completion for several commands. This streamlines setting up Claude‑based agents and speeds up command‑line work for developers building AI‑powered tools.
+
 ## 2026-12-02 23:31
 
 - **[rust-v0.175.0-alpha.13](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.13)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.175.0‑alpha13 of its Rust client library for Codex. The update adds new API endpoints, fixes bugs, and improves type safety, making it easier for Rust developers to integrate Codex’s code‑generation capabilities into their own tools and agents.
