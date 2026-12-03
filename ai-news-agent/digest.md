@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-03 09:02
+
+- **[T3 Code Nightly 0.1.14-nightly.20261203.5651 (5dea97de40d6)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261203.5651)** (T3 Code releases, 7/10) - T3 Code released a new nightly build (v0.1.14) that adds Antigravity MCP tools, allowing the framework to connect to custom MCP (multi‑model control plane) servers and start delegated tasks with the selected model. This makes it easier to build multi‑step AI agents that can hand off work to different models or services.
+- **[siliXon](https://www.producthunt.com/products/silixon)** (Product Hunt, 6/10) - siliXon launched a web tool where you describe a circuit board in plain language and ChatGPT or Claude generate the design files and place orders. For engineers, it turns a text prompt into a ready‑to‑manufacture board, speeding up hardware prototyping.
+
 ## 2026-12-03 08:31
 
 - **[CreateOS Sandbox OSS](https://www.producthunt.com/products/createos)** (Product Hunt, 8/10) - CreateOS Sandbox OSS is an open‑source framework that runs AI agents inside isolated containers with strict resource limits. It gives builders a safe way to test and iterate on agents without affecting production systems.
