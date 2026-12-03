@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 06:31
+
+- **[rust-v0.175.0-alpha.17](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.17)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.175.0‑alpha.17 for the Rust language, adding support for the latest Rust compiler and new completion patterns. Rust developers can now get AI‑generated code suggestions directly in their editor, speeding up development and reducing syntax errors.
+
 ## 2026-12-03 05:31
 
 - **[Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization](https://arxiv.org/abs/2612.02810)** (arXiv cs.AI, 7/10) - Track‑It is an open‑source toolkit that synchronizes video, audio, and sensor streams while automatically anonymizing faces for human‑activity datasets. It gives developers a ready‑made pipeline for collecting high‑quality multimodal training data.
