@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-03 21:33
+
+- **[T3 Code Nightly 0.1.14-nightly.20261203.5677 (e915e31bcf47)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261203.5677)** (T3 Code releases, 8/10) - T3 Code’s nightly build 0.1.14 adds a new “Claude organization” skill that lets agents extract and read text from large Word and spreadsheet files. This extension lets developers build agents that can process bigger documents for retrieval‑augmented generation without writing custom parsers.
+- **[Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)** (Hacker News, 7/10) - A Hacker News post shows that the 748‑billion‑parameter DeepSeek‑v4.1‑Flash model can run unmodified on a single RTX 4090 GPU. This demonstrates that very large language models are becoming feasible to experiment with on consumer‑grade hardware, which can help developers prototype locally without cloud costs.
+- **[rust-v0.175.0-alpha.27](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.27)** (OpenAI Codex releases, 6/10) - OpenAI released version 0.175.0‑alpha.27 of the Codex Rust integration, adding updated prompt handling and faster inference for Rust code suggestions. Rust developers can now get more accurate, language‑specific completions directly from the OpenAI API.
+
 ## 2026-12-03 21:01
 
 - **[Flux 3.1 Image](https://bfl.ai/blog/flux-3-1)** (Hacker News, 7/10) - Flux released version 3.1 of its image generation model, improving image quality and adding new style controls. This gives developers a better open‑source tool for creating realistic pictures in apps without needing a paid API.
