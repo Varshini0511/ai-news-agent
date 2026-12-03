@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-03 02:32
+
+- **[OpenAI reverses Cursor cutoff after new deal with SpaceX](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)** (TechCrunch AI, 7/10) - OpenAI announced it will keep its Cursor code‑assistant available after striking a new partnership with SpaceX. Developers can continue using Cursor’s autocomplete and code‑generation features without disruption.
+- **[T3 Code Nightly 0.1.14-nightly.20261203.5637 (ea96d22eeb34)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261203.5637)** (T3 Code releases, 7/10) - The T3 Code project released nightly version 0.1.14 with updated Windows support and fixes for the Codex AI code‑completion engine. The update makes it easier for .NET developers to install and run AI‑assisted coding tools via npm.
+
 ## 2026-12-03 02:01
 
 - **[rust-v0.175.0-alpha.14](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.14)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.175.0-alpha.14 of its Rust client library for the Codex API. The update adds the latest API endpoints and bug fixes, making it simpler for Rust developers to integrate Codex’s code‑generation features into their applications.
