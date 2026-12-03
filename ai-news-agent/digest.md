@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 02:01
+
+- **[rust-v0.175.0-alpha.14](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.14)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.175.0-alpha.14 of its Rust client library for the Codex API. The update adds the latest API endpoints and bug fixes, making it simpler for Rust developers to integrate Codex’s code‑generation features into their applications.
+
 ## 2026-12-03 01:31
 
 - **[Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic)** (OpenAI Blog, 9/10) - OpenAI announced the GPT‑6.2 Sol and GPT‑6 Luna models and showed how Momentic built agents that generate, adapt, and run software tests as code changes. Developers can reuse these models to create automated testing agents that keep up with evolving codebases, reducing manual test‑writing effort.
