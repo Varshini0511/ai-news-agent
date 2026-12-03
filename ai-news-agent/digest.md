@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 21:01
+
+- **[Flux 3.1 Image](https://bfl.ai/blog/flux-3-1)** (Hacker News, 7/10) - Flux released version 3.1 of its image generation model, improving image quality and adding new style controls. This gives developers a better open‑source tool for creating realistic pictures in apps without needing a paid API.
+
 ## 2026-12-03 20:31
 
 - **[v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)** (Claude Code releases, 6/10) - Anthropic released Claude Code v2.1.336, adding new configuration hooks, a status line, and support for custom endpoints on Amazon Bedrock, Mantle and Google Cloud. These updates simplify connecting Claude Code to cloud services and give developers better visibility while it runs.
