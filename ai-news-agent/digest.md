@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 13:33
+
+- **[rust-v0.175.0-alpha.22](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.175.0‑alpha.22, an updated code‑generation model tuned for the Rust language. This gives developers more accurate Rust code suggestions, speeding up Rust development and reducing manual coding errors.
+
 ## 2026-12-03 12:01
 
 - **[rust-v0.175.0-alpha.21](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.21)** (OpenAI Codex releases, 6/10) - OpenAI released version 0.175.0‑alpha.21 of its Codex client library for the Rust programming language. The update adds new API endpoints and bug fixes, making it easier for Rust developers to call Codex and generate code from prompts.
