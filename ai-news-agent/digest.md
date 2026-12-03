@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 16:31
+
+- **[rust-v0.175.0-alpha.24](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.24)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.175.0‑alpha.24 of its Codex SDK for the Rust programming language. The update adds fresh API bindings, bug fixes, and small performance tweaks, making it easier for Rust developers to call Codex for code‑generation tasks.
+
 ## 2026-12-03 16:02
 
 - **[Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)** (Hugging Face, 7/10) - Hugging Face released Molmo 3, an open‑source model that can understand images, text, and the three‑dimensional layout of a scene. This lets developers add depth‑aware vision capabilities to apps such as AR tools, robotics, or product search without needing a proprietary 3‑D model.
