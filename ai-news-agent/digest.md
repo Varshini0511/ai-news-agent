@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-03 05:02
+
+- **[VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog)** (Hugging Face, 7/10) - Hugging Face released VisionPsy2, a vision‑language model with fewer than one billion parameters designed to run on phones and other edge devices. It lets developers add image understanding to mobile apps without needing a cloud API, which saves latency and cost.
+- **[rust-v0.175.0-alpha.16](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.16)** (OpenAI Codex releases, 6/10) - OpenAI updated its Codex Rust client library to version 0.175.0‑alpha.16, adding bug fixes and new helper functions for sending code‑completion requests. Rust developers can now integrate Codex more easily into their tools or IDE extensions.
+
 ## 2026-12-03 03:31
 
 - **[rust-v0.175.0-alpha.15](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.15)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.175.0-alpha.15 of the Rust client library for Codex, updating the API bindings and fixing bugs. This lets Rust developers more easily call Codex to generate code, making it simpler to integrate AI coding assistance into Rust projects.
