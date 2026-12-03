@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-03 05:31
+
+- **[Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization](https://arxiv.org/abs/2612.02810)** (arXiv cs.AI, 7/10) - Track‑It is an open‑source toolkit that synchronizes video, audio, and sensor streams while automatically anonymizing faces for human‑activity datasets. It gives developers a ready‑made pipeline for collecting high‑quality multimodal training data.
+- **[Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models](https://arxiv.org/abs/2612.02822)** (arXiv cs.AI, 7/10) - The paper presents Teacher Replay, a technique that logs which user prompts were used to fine‑tune a distilled language model and can later prove that a particular prompt affected the model’s output. This lets developers audit model training and protect proprietary prompt data from unintended reuse.
+- **[Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents](https://arxiv.org/abs/2612.02758)** (arXiv cs.AI, 6/10) - This work proposes evaluating on‑device computer‑using agents (small language models that run locally) using real telemetry instead of synthetic benchmarks. The approach helps developers measure true latency, power use, and reliability of edge AI applications.
+
 ## 2026-12-03 05:02
 
 - **[VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog)** (Hugging Face, 7/10) - Hugging Face released VisionPsy2, a vision‑language model with fewer than one billion parameters designed to run on phones and other edge devices. It lets developers add image understanding to mobile apps without needing a cloud API, which saves latency and cost.
