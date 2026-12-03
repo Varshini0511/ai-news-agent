@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 09:31
+
+- **[rust-v0.175.0-alpha.19](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.19)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.175.0‑alpha.19, adding updated Rust language support and bug fixes. This lets developers embed the code‑generation model into Rust projects or tools, making it easier to generate and autocomplete Rust code programmatically.
+
 ## 2026-12-03 09:02
 
 - **[T3 Code Nightly 0.1.14-nightly.20261203.5651 (5dea97de40d6)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261203.5651)** (T3 Code releases, 7/10) - T3 Code released a new nightly build (v0.1.14) that adds Antigravity MCP tools, allowing the framework to connect to custom MCP (multi‑model control plane) servers and start delegated tasks with the selected model. This makes it easier to build multi‑step AI agents that can hand off work to different models or services.
