@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-03 14:02
+
+- **[Why is "Will Jesus Christ return" a Polymarket bet?](https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/)** (Hacker News, 8/10) - Mistral released Crash Dynamics, a model that predicts full‑vehicle crash trajectories in seconds with millimeter accuracy. Developers building safety or simulation software can use it to generate realistic crash data without expensive physics simulations.
+- **[All Software Sucks](https://harmful.cat-v.org/software/)** (Hacker News, 6/10) - VoxFusion Command Mode lets you control any desktop application with voice by routing commands through a local language model. It gives .NET and Azure developers a way to add hands‑free interaction without sending audio to the cloud.
+
 ## 2026-12-03 13:33
 
 - **[rust-v0.175.0-alpha.22](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.175.0‑alpha.22, an updated code‑generation model tuned for the Rust language. This gives developers more accurate Rust code suggestions, speeding up Rust development and reducing manual coding errors.
