@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 19:33
+
+- **[Rex is now publicly available](https://www.superlogical.com/rex)** (Hacker News, 6/10) - The Rex codebase was released publicly as an open‑source library that simplifies building autonomous AI agents by handling prompt chaining, memory, and tool calls. Developers can now start building agent‑style applications faster without writing the low‑level plumbing themselves.
+
 ## 2026-12-03 18:33
 
 - **[Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)** (Google AI Blog, 7/10) - Google added a mid‑conversation instruction feature to the Gemini API, letting developers change prompts or tool usage while a chat is running. This makes it easier to build adaptive agents that can react to new information without restarting the session.
