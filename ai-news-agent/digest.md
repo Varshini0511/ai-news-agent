@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 20:31
+
+- **[v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)** (Claude Code releases, 6/10) - Anthropic released Claude Code v2.1.336, adding new configuration hooks, a status line, and support for custom endpoints on Amazon Bedrock, Mantle and Google Cloud. These updates simplify connecting Claude Code to cloud services and give developers better visibility while it runs.
+
 ## 2026-12-03 20:03
 
 - **[rust-v0.175.0-alpha.26](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.175.0‑alpha.26, adding fresh Rust language support and fixing several bugs. Developers can now get AI‑generated Rust code suggestions directly in their editors, speeding up Rust projects.
