@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-03 15:03
+
+- **[Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐](https://tldr.tech/ai/2026-12-03)** (TLDR AI, 9/10) - Google announced Gemini 4, the latest version of its multimodal model, and opened live demo access. The model offers stronger reasoning and image‑text understanding, which developers can leverage for more capable assistants, search, and content generation.
+- **[rust-v0.175.0-alpha.23](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.175.0-alpha.23 of its Codex library for the Rust programming language. The update adds newer language‑model bindings and bug fixes, letting Rust developers generate or complete code faster with AI assistance.
+- **[T3 Code Nightly 0.1.14-nightly.20261203.5664 (4b8199987cb6)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261203.5664)** (T3 Code releases, 6/10) - T3 Code released a nightly build (0.1.14) that improves turn‑reuse and makes the T3 Connect tunnel more reliable. These changes reduce waiting time when working on large multi‑repo projects, helping engineers iterate quicker with AI‑driven code suggestions.
+
 ## 2026-12-03 14:31
 
 - **[Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)** (OpenAI Blog, 7/10) - OpenAI and Intuit announced NightFalcon, a new service that combines Intuit’s business‑context data with OpenAI’s language models to automatically investigate security incidents and suggest remediation steps. For developers, it provides a ready‑to‑use AI layer for building secure, automated workflows without having to train or fine‑tune their own models.
