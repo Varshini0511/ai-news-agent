@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-03 18:33
+
+- **[Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)** (Google AI Blog, 7/10) - Google added a mid‑conversation instruction feature to the Gemini API, letting developers change prompts or tool usage while a chat is running. This makes it easier to build adaptive agents that can react to new information without restarting the session.
+- **[rust-v0.175.0-alpha.25](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.25)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.175.0-alpha.25, adding updated Rust code generation and bug‑fixes. Rust developers can now get more accurate completions when writing or refactoring code with the Codex API.
+
 ## 2026-12-03 18:02
 
 - **[Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)** (Hacker News, 7/10) - Prelude 9B, a new open-source 9-billion parameter language model from Europe, has been released. It provides developers with a open-weight model option for running natural language workloads locally or fine-tuning custom domain applications.
