@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 16:02
+
+- **[Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)** (Hugging Face, 7/10) - Hugging Face released Molmo 3, an open‑source model that can understand images, text, and the three‑dimensional layout of a scene. This lets developers add depth‑aware vision capabilities to apps such as AR tools, robotics, or product search without needing a proprietary 3‑D model.
+
 ## 2026-12-03 15:31
 
 - **[Dew’s new web browser is an Arc alternative with AI agents](https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/)** (TechCrunch AI, 6/10) - Dew launched a new macOS web browser that ships with built‑in AI assistants that can browse, summarize pages and automate simple tasks. Developers can use it as a ready‑made platform to test and prototype AI‑driven agents without building a browser extension from scratch.
