@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-03 14:31
+
+- **[Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)** (OpenAI Blog, 7/10) - OpenAI and Intuit announced NightFalcon, a new service that combines Intuit’s business‑context data with OpenAI’s language models to automatically investigate security incidents and suggest remediation steps. For developers, it provides a ready‑to‑use AI layer for building secure, automated workflows without having to train or fine‑tune their own models.
+
 ## 2026-12-03 14:02
 
 - **[Why is "Will Jesus Christ return" a Polymarket bet?](https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/)** (Hacker News, 8/10) - Mistral released Crash Dynamics, a model that predicts full‑vehicle crash trajectories in seconds with millimeter accuracy. Developers building safety or simulation software can use it to generate realistic crash data without expensive physics simulations.
