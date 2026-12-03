@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-03 18:02
+
+- **[Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)** (Hacker News, 7/10) - Prelude 9B, a new open-source 9-billion parameter language model from Europe, has been released. It provides developers with a open-weight model option for running natural language workloads locally or fine-tuning custom domain applications.
+- **[Google tapped the studio behind Monument Valley for its new AI game-making tool](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)** (The Verge AI, 6/10) - Google Labs launched Pillowfort, an experimental web tool designed to help creators build, iterate on, and publish 2D and 3D games with AI assistance. It offers game developers and builders a web-based environment to rapidly prototype interactive game mechanics.
+
 ## 2026-12-03 17:01
 
 - **[Introducing MiniMax M4](https://github.com/MiniMax-AI/MiniMax-M4)** (Hacker News, 8/10) - The MiniMax M4 model was announced, offering a 7‑billion‑parameter transformer that runs efficiently on a single GPU. Developers can experiment with a newer open‑weight model without paying for large‑scale cloud services.
