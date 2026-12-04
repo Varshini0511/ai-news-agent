@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-04 05:01
+
+- **[Deep Dive on Grok Bot 1.0](https://latent.space/p/deep_dive_on_grok_bot_1_0/)** (Latent Space, 7/10) - Matt Palmer released Grok Bot 1.0, a chat‑bot that can search the team's internal knowledge bases and answer questions automatically. It shows how to build a practical coding assistant that works with private docs, which is useful for engineers who need fast, self‑service help inside their own repositories.
+- **[Qwen4 35B A3B – Artificial Analysis](https://artificialanalysis.ai/models/qwen4-35b-a3b)** (Hacker News, 7/10) - The Qwen‑4 35B A3B model was announced, delivering a 35‑billion‑parameter transformer with strong analytical and reasoning abilities. Developers can use it via the public API to run high‑quality language tasks without paying for larger, more expensive models.
+
 ## 2026-12-04 04:31
 
 - **[Why Grok Bot is Winning — Lauren Tan & Matt Palmer](https://latent.space/p/why_grok_bot_is_winning_lauren_tan_matt_palmer/)** (Latent Space, 6/10) - Cursor engineer Matt Palmer shared insights on building an internal AI assistant connected to company knowledge bases to handle employee queries. This provides a practical case study on using Retrieval-Augmented Generation (RAG) to automate developer onboarding and internal support.
