@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-04 04:01
+
+- **[OpenAI Agents SDK v1.0.0-alpha.4](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4)** (OpenAI Agents SDK, 7/10) - OpenAI released version 1.0.0‑alpha.4 of its Agents SDK, letting developers supply their own custom instructions that replace the default prompt, or keep the default by omitting them. This makes it easier to shape how an AI agent behaves without rewriting the whole prompt, saving time when building chat‑based tools.
+- **[T3 Code Nightly 0.1.14-nightly.20261204.5690 (a86306b39d9c)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261204.5690)** (T3 Code releases, 6/10) - The T3 Code extension shipped a new nightly build (0.1.14) that adds disk‑image previews in the file explorer and lets background sub‑agents keep their tool calls visible after a turn finishes. These UI tweaks help developers see file contents faster and track what hidden assistant actions are doing, improving the coding assistant workflow.
+
 ## 2026-12-04 03:01
 
 - **[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Hacker News, 7/10) - Alibaba released Qwen4-35B-A3B, a 35‑billion‑parameter language model tuned for instruction and coding tasks. It gives developers a strong open‑source option for building chatbots, code helpers, and retrieval‑augmented generation systems.
