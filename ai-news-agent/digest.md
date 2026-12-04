@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-04 01:31
+
+- **[Release v0.73.0-nightly.20261204.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a)** (Gemini CLI releases, 6/10) - Google released a new nightly build of the Gemini command‑line interface (CLI) called v0.73.0. This update adds a few bug fixes and new flags that make it easier to call Gemini models from scripts and automate prompts.
+
 ## 2026-12-04 01:02
 
 - **[rust-v0.176.0-alpha.1](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.1)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.176.0‑alpha.1 of its Codex client library for the Rust programming language, adding a few bug fixes and new API options. Rust developers can now more easily call Codex to generate code or assist with programming tasks.
