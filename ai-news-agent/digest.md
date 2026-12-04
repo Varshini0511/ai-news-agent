@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-04 05:32
+
+- **[TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises](https://arxiv.org/abs/2612.04470)** (arXiv cs.AI, 7/10) - Researchers released TagOut, a prompt-engineering technique to safely disable agent tools in restricted sessions without triggering hallucinated refusals. It helps developers enforce granular permission boundaries and read-only modes on AI agents reliably.
+- **[TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents](https://arxiv.org/abs/2612.04571)** (arXiv cs.AI, 7/10) - Researchers introduced TURF, a training-free framework that evaluates execution outputs to determine if an AI agent's tool calls actually succeeded. It helps builders automatically detect false-positive success reports when agents run shell or database commands.
+- **[Which Read Supplied That Reply? Auditing Shared and Cached MCP Work](https://arxiv.org/abs/2612.04590)** (arXiv cs.AI, 7/10) - A new research paper details methods for auditing data provenance across tool calls using the Model Context Protocol (MCP), an open standard for connecting AI models to data sources. It is useful for developers who need to verify whether an MCP server returned live, joined, or cached results.
+- **[Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/)** (Latent Space, 6/10) - The Latent Space podcast interviewed engineers who built Grok Bot 1.0 to automate onboarding and answer queries from company knowledge bases. It offers practical insights on structuring internal context and building interactive assistant agents for engineering teams.
+
 ## 2026-12-04 05:01
 
 - **[Deep Dive on Grok Bot 1.0](https://latent.space/p/deep_dive_on_grok_bot_1_0/)** (Latent Space, 7/10) - Matt Palmer released Grok Bot 1.0, a chat‑bot that can search the team's internal knowledge bases and answer questions automatically. It shows how to build a practical coding assistant that works with private docs, which is useful for engineers who need fast, self‑service help inside their own repositories.
