@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-04 15:31
+
+- **[Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)** (Hugging Face, 6/10) - Hugging Face released Ash, an open-source physical AI model optimized to run efficiently on edge hardware for robotics. It allows developers to build embodied AI applications that process visual and sensor inputs locally without relying on cloud infrastructure.
+
 ## 2026-12-04 07:31
 
 - **[rust-v0.176.0-alpha.4](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.4)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.176.0-alpha.4 of its Codex model that assists with Rust programming. This newer version improves code suggestions, helping Rust developers write code faster and with fewer mistakes.
