@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-04 02:31
+
+- **[Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)** (Hugging Face, 8/10) - Hugging Face announced the Qwen 4 model, which runs efficiently on devices without needing a cloud connection. Developers can embed advanced language capabilities directly into apps or IoT devices, reducing latency and cost.
+- **[rust-v0.176.0-alpha.2](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.2)** (OpenAI Codex releases, 6/10) - OpenAI released version 0.176.0‑alpha.2 of the Codex Rust SDK, adding a few bug fixes and new helper functions. This lets Rust developers more easily generate code with Codex, speeding up AI‑assisted programming.
+
 ## 2026-12-04 01:31
 
 - **[Release v0.73.0-nightly.20261204.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a)** (Gemini CLI releases, 6/10) - Google released a new nightly build of the Gemini command‑line interface (CLI) called v0.73.0. This update adds a few bug fixes and new flags that make it easier to call Gemini models from scripts and automate prompts.
