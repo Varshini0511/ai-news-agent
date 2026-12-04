@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-04 18:31
+
+- **[Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/)** (Latent Space, 6/10) - Artificial Analysis detailed the rebuild of their evaluation platform for benchmarking AI models on speed, cost, and quality. This helps developers understand how model leaderboards work so they can make better tradeoffs when picking models for their applications.
+
 ## 2026-12-04 15:31
 
 - **[Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)** (Hugging Face, 6/10) - Hugging Face released Ash, an open-source physical AI model optimized to run efficiently on edge hardware for robotics. It allows developers to build embodied AI applications that process visual and sensor inputs locally without relying on cloud infrastructure.
