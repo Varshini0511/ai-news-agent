@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-04 04:31
+
+- **[Why Grok Bot is Winning — Lauren Tan & Matt Palmer](https://latent.space/p/why_grok_bot_is_winning_lauren_tan_matt_palmer/)** (Latent Space, 6/10) - Cursor engineer Matt Palmer shared insights on building an internal AI assistant connected to company knowledge bases to handle employee queries. This provides a practical case study on using Retrieval-Augmented Generation (RAG) to automate developer onboarding and internal support.
+
 ## 2026-12-04 04:01
 
 - **[OpenAI Agents SDK v1.0.0-alpha.4](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4)** (OpenAI Agents SDK, 7/10) - OpenAI released version 1.0.0‑alpha.4 of its Agents SDK, letting developers supply their own custom instructions that replace the default prompt, or keep the default by omitting them. This makes it easier to shape how an AI agent behaves without rewriting the whole prompt, saving time when building chat‑based tools.
