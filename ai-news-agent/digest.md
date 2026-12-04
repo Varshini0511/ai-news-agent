@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-04 07:31
+
+- **[rust-v0.176.0-alpha.4](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.4)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.176.0-alpha.4 of its Codex model that assists with Rust programming. This newer version improves code suggestions, helping Rust developers write code faster and with fewer mistakes.
+
 ## 2026-12-04 05:32
 
 - **[TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises](https://arxiv.org/abs/2612.04470)** (arXiv cs.AI, 7/10) - Researchers released TagOut, a prompt-engineering technique to safely disable agent tools in restricted sessions without triggering hallucinated refusals. It helps developers enforce granular permission boundaries and read-only modes on AI agents reliably.
