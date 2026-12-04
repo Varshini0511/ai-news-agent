@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-04 00:33
+
+- **[rust-v0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.174.0 of the Codex client library for the Rust programming language, including bug fixes and API updates. Rust developers can now more easily call OpenAI’s code‑generation model from their applications.
+- **[datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/)** (Simon Willison, 6/10) - The datasette-graphql plugin was updated to version 3.1a0, adding the ability for GraphQL queries to run as the signed‑in user so they respect authentication rules. This lets developers build AI services that securely fetch user‑specific data from Datasette databases.
+
 ## 2026-12-03 21:33
 
 - **[T3 Code Nightly 0.1.14-nightly.20261203.5677 (e915e31bcf47)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261203.5677)** (T3 Code releases, 8/10) - T3 Code’s nightly build 0.1.14 adds a new “Claude organization” skill that lets agents extract and read text from large Word and spreadsheet files. This extension lets developers build agents that can process bigger documents for retrieval‑augmented generation without writing custom parsers.
