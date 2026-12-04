@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-04 03:01
+
+- **[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Hacker News, 7/10) - Alibaba released Qwen4-35B-A3B, a 35‑billion‑parameter language model tuned for instruction and coding tasks. It gives developers a strong open‑source option for building chatbots, code helpers, and retrieval‑augmented generation systems.
+
 ## 2026-12-04 02:31
 
 - **[Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)** (Hugging Face, 8/10) - Hugging Face announced the Qwen 4 model, which runs efficiently on devices without needing a cloud connection. Developers can embed advanced language capabilities directly into apps or IoT devices, reducing latency and cost.
