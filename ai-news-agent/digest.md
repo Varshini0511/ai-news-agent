@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-05 15:31
+
+- **[Drop the FFN – A Column Attention Transformer for TinyStories](https://github.com/jiaminres/drop-the-ffn)** (Hacker News, 6/10) - Researchers demonstrated a modified Transformer model that removes Feed-Forward Networks (FFN) using a Column Attention mechanism trained on small language datasets. This technique helps builders understand how to reduce parameter counts and memory usage for tiny, edge-compatible AI models.
+
 ## 2026-12-05 15:01
 
 - **[T3 Code Nightly 0.1.14-nightly.20261205.5772 (c0eed7328db2)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261205.5772)** (T3 Code releases, 6/10) - T3 Code shipped version 0.1.14‑nightly, adding persistent task lists for Claude agents and preventing background sub‑agents from being cleared when idle. This helps developers build longer‑running AI assistants without losing state between calls.
