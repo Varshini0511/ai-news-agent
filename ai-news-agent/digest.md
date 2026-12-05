@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-05 06:01
+
+- **[New offer: Google AI plans](https://one.google.com/about/google-ai-plans/)** (Google AI plans, 8/10) - Google is offering discounted pricing on Google AI Plus and Google AI Pro plans for eligible students.  
+Students who verify their status through SheerID can receive the discount, and the offer is valid for up to four years (no specific deadline provided).
+
 ## 2026-12-05 05:01
 
 - **[rust-v0.176.0-alpha.16](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.176.0-alpha.16 of the Rust client library for its Codex code‑generation model. The update adds new features and bug fixes, making it simpler for Rust programmers to call the model and integrate generated code into their projects.
