@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-05 17:01
+
+- **[Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)** (Hacker News, 7/10) - Mistral released Vibe, a Command Line Interface (CLI) coding agent built to inspect and edit large codebases. It is useful for software engineers looking for a Mistral-powered tool to automate coding tasks across complex software repositories.
+- **[Reinforcement Learning from Verifiable Rewards (eBook)](https://rlvrbook.com/)** (Hacker News, 6/10) - A new online book breaks down Reinforcement Learning from Verifiable Rewards (RLVR), a key technique used to train modern reasoning AI models. It is useful for developers who want to learn how to evaluate Large Language Model (LLM) outputs programmatically using automated tests for code and math.
+
 ## 2026-12-05 16:31
 
 - **[rust-v0.176.0-alpha.20](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.176.0‑alpha.20 of its Rust client library for the Codex code‑generation model, adding bug fixes and support for new API endpoints. This makes it easier for Rust developers to integrate Codex into their tools and automate code writing.
