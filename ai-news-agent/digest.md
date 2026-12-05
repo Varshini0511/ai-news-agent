@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-05 13:01
+
+- **[T3 Code Nightly 0.1.14-nightly.20261205.5765 (6c6ff76a6746)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14-nightly.20261205.5765)** (T3 Code releases, 6/10) - T3 Code released a nightly build featuring centralized Model Context Protocol (MCP) server management and multi-environment search. This allows developers to authenticate external tools once and share them seamlessly across multiple AI coding agents.
+
 ## 2026-12-05 09:31
 
 - **[v2.7.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0)** (MCP servers releases, 6/10) - The official Model Context Protocol (MCP) project released version updates across several standard servers, including the filesystem, memory, and sequential-thinking packages. Developers building MCP-compliant tools and agent integrations can update these packages to get the latest bug fixes and core server updates.
