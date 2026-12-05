@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-05 09:31
+
+- **[v2.7.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0)** (MCP servers releases, 6/10) - The official Model Context Protocol (MCP) project released version updates across several standard servers, including the filesystem, memory, and sequential-thinking packages. Developers building MCP-compliant tools and agent integrations can update these packages to get the latest bug fixes and core server updates.
+
 ## 2026-12-05 08:01
 
 - **[Molmo 3](https://www.producthunt.com/products/allen-institute-of-artificial-intelligence)** (Product Hunt, 7/10) - Molmo released open-source 4B and 8B parameter vision-language models (VLMs) featuring 3D spatial grounding. This enables developers to build open-source multimodal applications that can understand and point to object coordinates in 3D space.
