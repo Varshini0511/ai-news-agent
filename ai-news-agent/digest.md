@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-05 16:31
+
+- **[rust-v0.176.0-alpha.20](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.176.0‑alpha.20 of its Rust client library for the Codex code‑generation model, adding bug fixes and support for new API endpoints. This makes it easier for Rust developers to integrate Codex into their tools and automate code writing.
+
 ## 2026-12-05 15:31
 
 - **[Drop the FFN – A Column Attention Transformer for TinyStories](https://github.com/jiaminres/drop-the-ffn)** (Hacker News, 6/10) - Researchers demonstrated a modified Transformer model that removes Feed-Forward Networks (FFN) using a Column Attention mechanism trained on small language datasets. This technique helps builders understand how to reduce parameter counts and memory usage for tiny, edge-compatible AI models.
