@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-05 21:31
+
+- **[T3 Code Nightly 0.1.15-nightly.20261205.5786 (be521199aace)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15-nightly.20261205.5786)** (T3 Code releases, 6/10) - T3 Code published a nightly build (v0.1.15) that adds support for previewing very large remote files, lets you configure separate MCP servers per project, and allows import settings with different credentials or headers. This makes it easier for developers to work with big datasets and to point different parts of an application at distinct AI model endpoints.
+
 ## 2026-12-05 21:01
 
 - **[T3 Code v0.1.14](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14)** (T3 Code releases, 6/10) - Open-source editor T3 Code released version 0.1.14, resolving bugs related to thread streaming during worktree handoffs and Markdown rendering. It provides a more reliable experience for developers using T3 Code for AI-assisted programming.
