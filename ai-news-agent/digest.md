@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-05 23:31
+
+- **[rust-v0.176.0-alpha.22](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.176.0‑alpha.22, a model tuned to generate and autocomplete Rust code. This gives Rust developers a more capable AI assistant for writing and debugging code, speeding up implementation of AI‑related libraries.
+
 ## 2026-12-05 21:31
 
 - **[T3 Code Nightly 0.1.15-nightly.20261205.5786 (be521199aace)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15-nightly.20261205.5786)** (T3 Code releases, 6/10) - T3 Code published a nightly build (v0.1.15) that adds support for previewing very large remote files, lets you configure separate MCP servers per project, and allows import settings with different credentials or headers. This makes it easier for developers to work with big datasets and to point different parts of an application at distinct AI model endpoints.
