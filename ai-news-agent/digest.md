@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-05 08:01
+
+- **[Molmo 3](https://www.producthunt.com/products/allen-institute-of-artificial-intelligence)** (Product Hunt, 7/10) - Molmo released open-source 4B and 8B parameter vision-language models (VLMs) featuring 3D spatial grounding. This enables developers to build open-source multimodal applications that can understand and point to object coordinates in 3D space.
+
 ## 2026-12-05 06:01
 
 - **[New offer: Google AI plans](https://one.google.com/about/google-ai-plans/)** (Google AI plans, 8/10) - Google is offering discounted pricing on Google AI Plus and Google AI Pro plans for eligible students.  
