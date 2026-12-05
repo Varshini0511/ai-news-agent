@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-05 03:01
+
+- **[rust-v0.176.0-alpha.15](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.176.0‑alpha.15 of the Codex Rust helper. The update improves code completions for Rust developers and can be added to editors to speed up writing correct Rust code.
+
 ## 2026-12-04 19:32
 
 - **[v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)** (Claude Code releases, 6/10) - Anthropic updated its Claude Code terminal tool to version 2.1.337, adding a command to install plugins directly from Git repositories. This makes it easier for developers to extend their AI coding assistant environment directly from the command line.
