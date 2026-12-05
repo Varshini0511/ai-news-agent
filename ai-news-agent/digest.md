@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-05 21:01
+
+- **[T3 Code v0.1.14](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14)** (T3 Code releases, 6/10) - Open-source editor T3 Code released version 0.1.14, resolving bugs related to thread streaming during worktree handoffs and Markdown rendering. It provides a more reliable experience for developers using T3 Code for AI-assisted programming.
+
 ## 2026-12-05 20:03
 
 - **[rust-v0.176.0-alpha.21](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.176.0-alpha.21 of the Codex Rust client library. This update adds new API endpoints and bug fixes, letting Rust developers more easily generate code and suggestions from OpenAI models in their applications.
