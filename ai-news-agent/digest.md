@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-05 20:03
+
+- **[rust-v0.176.0-alpha.21](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.176.0-alpha.21 of the Codex Rust client library. This update adds new API endpoints and bug fixes, letting Rust developers more easily generate code and suggestions from OpenAI models in their applications.
+
 ## 2026-12-05 17:01
 
 - **[Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)** (Hacker News, 7/10) - Mistral released Vibe, a Command Line Interface (CLI) coding agent built to inspect and edit large codebases. It is useful for software engineers looking for a Mistral-powered tool to automate coding tasks across complex software repositories.
