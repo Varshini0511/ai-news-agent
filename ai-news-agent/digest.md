@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-06 01:31
+
+- **[Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux)** (Hacker News, 7/10) - OpenAI updated its open‑source Rust client library for the Codex code‑generation model to version 0.176.0‑alpha.23, fixing bugs and adding support for newer API endpoints. Rust developers can now call Codex directly from their programs without writing low‑level HTTP code.
+- **[Secret Elliptic Curveballs](https://www.netmeister.org/blog/curveballs.html)** (Hacker News, 6/10) - Google released a new nightly build of the Gemini command‑line interface (CLI) as version v0.73.0‑nightly.20261206, which refreshes the default model and resolves authentication issues, letting developers experiment with Gemini prompts from a terminal more easily.
+
 ## 2026-12-06 01:01
 
 - **["I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)** (Hacker News, 6/10) - The article tests 15 language models to see how they react when a hidden instruction tries to override the visible prompt. Understanding which models ignore or follow those silent overrides helps developers write safer prompts and avoid surprising behavior in their AI applications.
