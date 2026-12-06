@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-06 16:31
+
+- **[Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en)** (Hacker News, 7/10) - Tencent published research showing how open-weight models using structured reasoning traces solved 65 previously unsolved math problems. This demonstrates techniques for using open-source models to solve complex, multi-step logic problems.
+
 ## 2026-12-06 15:03
 
 - **[mobile-ios-build/testflight/3.0.0/881e545908a3d128e899bb92136de452b74ecfc2: feat(read-aloud): add optional speech playback across clients (#35910)](https://github.com/pingdotgg/t3code/releases/tag/mobile-ios-build%2Ftestflight%2F3.0.0%2F881e545908a3d128e899bb92136de452b74ecfc2)** (T3 Code releases, 6/10) - T3 released version 3.0.0 of its iOS mobile client, adding an optional read‑aloud feature that plays speech output. This lets developers embed voice feedback in their AI coding tools, improving accessibility and the user experience.
