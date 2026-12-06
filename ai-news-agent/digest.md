@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-06 10:31
+
+- **[T3 Code Nightly 0.1.15-nightly.20261206.5812 (f418582c7f85)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15-nightly.20261206.5812)** (T3 Code releases, 7/10) - T3 Code released a nightly build (v0.1.15) that adds support for headless machines – computers that run without a monitor – and lets them be approved later from a signed‑in device. This makes it easier to connect and manage remote development machines when building AI‑powered applications.
+
 ## 2026-12-06 06:01
 
 - **[rust-v0.176.0-alpha.25](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25)** (OpenAI Codex releases, 6/10) - OpenAI shipped version 0.176.0‑alpha.25 of its Codex Rust SDK, which updates the library to work with the newest Rust compiler and fixes several bugs. This lets developers generate, complete, and refactor Rust code program‑matically, speeding up prototyping and reducing manual coding work.
