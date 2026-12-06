@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-06 15:03
+
+- **[mobile-ios-build/testflight/3.0.0/881e545908a3d128e899bb92136de452b74ecfc2: feat(read-aloud): add optional speech playback across clients (#35910)](https://github.com/pingdotgg/t3code/releases/tag/mobile-ios-build%2Ftestflight%2F3.0.0%2F881e545908a3d128e899bb92136de452b74ecfc2)** (T3 Code releases, 6/10) - T3 released version 3.0.0 of its iOS mobile client, adding an optional read‑aloud feature that plays speech output. This lets developers embed voice feedback in their AI coding tools, improving accessibility and the user experience.
+- **[mobile-android-build/2.5.0/d436035e644c8e6d4b85702ec5d53c7dfb8f36e8: feat(read-aloud): add optional speech playback across clients (#35910)](https://github.com/pingdotgg/t3code/releases/tag/mobile-android-build%2F2.5.0%2Fd436035e644c8e6d4b85702ec5d53c7dfb8f36e8)** (T3 Code releases, 6/10) - T3 released version 2.5.0 of its Android mobile client, also adding an optional read‑aloud feature for speech playback. It enables AI‑driven apps on Android to provide spoken responses, making them easier to use in hands‑free or accessibility‑focused scenarios.
+
 ## 2026-12-06 10:31
 
 - **[T3 Code Nightly 0.1.15-nightly.20261206.5812 (f418582c7f85)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15-nightly.20261206.5812)** (T3 Code releases, 7/10) - T3 Code released a nightly build (v0.1.15) that adds support for headless machines – computers that run without a monitor – and lets them be approved later from a signed‑in device. This makes it easier to connect and manage remote development machines when building AI‑powered applications.
