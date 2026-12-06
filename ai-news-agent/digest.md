@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-06 17:31
+
+- **[rust-v0.176.0-alpha.26](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.176.0-alpha.26 of the Codex Rust client library, adding updated API bindings and bug fixes. This lets Rust developers call Codex for code generation more reliably, letting them embed AI‑assisted coding directly into their Rust projects.
+
 ## 2026-12-06 17:01
 
 - **[T3 Code Nightly 0.1.15-nightly.20261206.5825 (7e868f3029e5)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15-nightly.20261206.5825)** (T3 Code releases, 6/10) - Open-source developer tool T3 Code released an update featuring automated GUI-based setup for AI agents like Claude Code and OpenAI Codex. This simplifies configuring and switching between AI coding assistants directly inside your development workspace without command-line setup.
