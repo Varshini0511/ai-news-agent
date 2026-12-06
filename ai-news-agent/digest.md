@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-06 21:01
+
+- **[rust-v0.176.0-alpha.27](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version rust‑v0.176.0‑alpha.27, adding updated Rust language bindings and bug fixes. Rust developers can now generate code snippets more reliably from prompts, making it easier to integrate AI‑assisted coding into Rust projects.
+
 ## 2026-12-06 17:31
 
 - **[rust-v0.176.0-alpha.26](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.176.0-alpha.26 of the Codex Rust client library, adding updated API bindings and bug fixes. This lets Rust developers call Codex for code generation more reliably, letting them embed AI‑assisted coding directly into their Rust projects.
