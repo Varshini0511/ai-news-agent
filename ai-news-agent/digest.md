@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-06 23:01
+
+- **[Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2](https://ashutoshai.com/showcase/guides/local-family-medical-companion)** (Hacker News, 8/10) - A step‑by‑step guide shows how to run a completely local family‑medical companion on macOS using Google’s MedGemma 2 model. It demonstrates on‑device inference and privacy‑preserving deployment, which is useful for engineers who want to build local AI assistants without sending data to the cloud.
+- **[rust-v0.176.0-alpha.28](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28)** (OpenAI Codex releases, 7/10) - OpenAI released rust‑v0.176.0‑alpha.28, the latest Rust client library for its Codex code‑generation model. The update adds new API endpoints and fixes bugs, making it simpler for Rust developers to integrate Codex into their own tooling and applications.
+
 ## 2026-12-06 21:01
 
 - **[rust-v0.176.0-alpha.27](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version rust‑v0.176.0‑alpha.27, adding updated Rust language bindings and bug fixes. Rust developers can now generate code snippets more reliably from prompts, making it easier to integrate AI‑assisted coding into Rust projects.
