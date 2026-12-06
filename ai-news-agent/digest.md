@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-06 00:31
+
+- **[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/)** (Simon Willison, 7/10) - Datasette Agent is an AI‑powered assistant that runs inside the open‑source Datasette platform and lets you ask natural‑language questions about data stored in a SQLite database. It lets developers quickly explore and visualize data without writing SQL, which speeds up debugging and prototyping.
+- **[datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/)** (Simon Willison, 6/10) - The datasette-llm 0.2a0 release adds a new "datasette llm" command that exposes common large‑language‑model operations (prompt, chat, embed) directly from the Datasette CLI. This makes it easy to experiment with LLMs on local SQLite data and integrate them into pipelines without extra code.
+
 ## 2026-12-05 23:31
 
 - **[rust-v0.176.0-alpha.22](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.176.0‑alpha.22, a model tuned to generate and autocomplete Rust code. This gives Rust developers a more capable AI assistant for writing and debugging code, speeding up implementation of AI‑related libraries.
