@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-06 23:32
+
+- **[T3 Code Nightly 0.1.15-nightly.20261206.5838 (f07f6bc789a3)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15-nightly.20261206.5838)** (T3 Code releases, 6/10) - The open-source T3 Code editor released an update adding file preview tabs and faster follow-up execution for Claude models during context compaction. Developers using AI-assisted coding tools get a smoother workflow with less waiting time while working with Anthropic's models.
+
 ## 2026-12-06 23:01
 
 - **[Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2](https://ashutoshai.com/showcase/guides/local-family-medical-companion)** (Hacker News, 8/10) - A step‑by‑step guide shows how to run a completely local family‑medical companion on macOS using Google’s MedGemma 2 model. It demonstrates on‑device inference and privacy‑preserving deployment, which is useful for engineers who want to build local AI assistants without sending data to the cloud.
