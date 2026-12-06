@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-06 04:31
+
+- **[MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)** (Hacker News, 7/10) - MAI released Transcribe 2.5, an updated speech‑to‑text model that claims higher accuracy and added language support. This lets developers add more reliable voice‑to‑text capability to apps such as assistants, captioning tools, or note‑taking features with little integration effort.
+
 ## 2026-12-06 04:01
 
 - **[rust-v0.176.0-alpha.24](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.176.0-alpha.24 of its Codex library for the Rust programming language. The update adds new model features and fixes, making it easier for Rust developers to generate or autocomplete code using AI.
