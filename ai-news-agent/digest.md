@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-06 01:01
+
+- **["I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)** (Hacker News, 6/10) - The article tests 15 language models to see how they react when a hidden instruction tries to override the visible prompt. Understanding which models ignore or follow those silent overrides helps developers write safer prompts and avoid surprising behavior in their AI applications.
+
 ## 2026-12-06 00:31
 
 - **[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/)** (Simon Willison, 7/10) - Datasette Agent is an AI‑powered assistant that runs inside the open‑source Datasette platform and lets you ask natural‑language questions about data stored in a SQLite database. It lets developers quickly explore and visualize data without writing SQL, which speeds up debugging and prototyping.
