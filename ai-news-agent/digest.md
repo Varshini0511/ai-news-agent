@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-06 06:01
+
+- **[rust-v0.176.0-alpha.25](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25)** (OpenAI Codex releases, 6/10) - OpenAI shipped version 0.176.0‑alpha.25 of its Codex Rust SDK, which updates the library to work with the newest Rust compiler and fixes several bugs. This lets developers generate, complete, and refactor Rust code program‑matically, speeding up prototyping and reducing manual coding work.
+
 ## 2026-12-06 04:31
 
 - **[MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)** (Hacker News, 7/10) - MAI released Transcribe 2.5, an updated speech‑to‑text model that claims higher accuracy and added language support. This lets developers add more reliable voice‑to‑text capability to apps such as assistants, captioning tools, or note‑taking features with little integration effort.
