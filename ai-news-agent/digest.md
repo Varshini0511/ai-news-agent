@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-07 12:03
+
+- **[No Internet, No Problem: LoRA for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)** (Hacker News, 7/10) - A tutorial demonstrates how to fine‑tune a language model with Low‑Rank Adaptation (LoRA) and run it on a small, offline device in an Alpine hut with no internet. This lets developers deploy custom AI assistants in remote or edge environments without relying on cloud APIs.
+- **[rust-v0.176.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34)** (OpenAI Codex releases, 7/10) - OpenAI published Codex version 0.176.0‑alpha.34 for the Rust programming language, adding support for the newest Rust syntax and faster completion responses. Rust developers can now get AI‑generated code suggestions directly in their editors, speeding up coding and reducing errors.
+
 ## 2026-12-07 11:03
 
 - **[Ante](https://www.producthunt.com/products/ante-3)** (Product Hunt, 6/10) - Ante is a searchable knowledge base designed for teams working with AI, letting them store prompts, model outputs, and related documentation in one place. The tool’s API makes it easy to retrieve past experiments, which speeds up prompt engineering and debugging for AI‑powered products.
