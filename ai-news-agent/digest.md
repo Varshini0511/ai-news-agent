@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-07 22:02
+
+- **[A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)** (Simon Willison, 8/10) - Cohere released Transcribe 2, a new family of open-source speech-to-text models available under the permissive Apache 2.0 license. This provides developers with customizable audio transcription models that can run locally or in web browsers without relying on paid APIs.
+
 ## 2026-12-07 21:32
 
 - **[v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)** (Claude Code releases, 8/10) - Anthropic released Claude Code version 2.1.339, adding support for Haiku 5.5 on Amazon Bedrock, Google Vertex AI, and Azure AI Foundry, plus a terminal prompt when switching accounts. These updates let developers use the latest model in major cloud AI services and avoid accidental account switches.
