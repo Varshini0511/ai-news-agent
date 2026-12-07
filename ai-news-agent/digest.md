@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-07 19:34
+
+- **[rust-v0.176.0-alpha.36](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36)** (OpenAI Codex releases, 7/10) - OpenAI published rust‑v0.176.0‑alpha.36 of its Codex client library, updating it for the latest API endpoints and fixing several bugs. Rust developers can now more easily call the code‑generation model from their applications or tools.
+- **[OpenAI Agents SDK v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5)** (OpenAI Agents SDK, 7/10) - The OpenAI Agents SDK reached version 1.0.0‑alpha.5, adding a sandbox option that can inherit all environment variables such as DOCKER_HOST when set to inherit_env="all". This lets builders create agents that interact with local containers or services without extra configuration.
+
 ## 2026-12-07 18:31
 
 - **[Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)** (The Verge AI, 7/10) - OpenAI, Nvidia, Microsoft, and Notion announced a joint initiative to establish standard protocols for AI agent interoperability. This helps developers build AI agents that can securely exchange context and collaborate across different platform ecosystems.
