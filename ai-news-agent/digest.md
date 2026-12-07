@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-07 00:01
+
+- **[Multiplayer Agents Everywhere you Work](https://cursor.com/changelog/multiplayer-slack)** (Cursor changelog, 7/10) - Cursor added multiplayer support for its cloud‑based AI agents, letting them operate in Slack, Teams, Linear, GitHub and Jira as shared service accounts with per‑user authentication, usage tracking and billing. This lets developers embed AI helpers directly into the collaboration tools they already use, making it easier to coordinate code reviews, issue triage and task automation across a whole team.
+
 ## 2026-12-06 23:32
 
 - **[T3 Code Nightly 0.1.15-nightly.20261206.5838 (f07f6bc789a3)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15-nightly.20261206.5838)** (T3 Code releases, 6/10) - The open-source T3 Code editor released an update adding file preview tabs and faster follow-up execution for Claude models during context compaction. Developers using AI-assisted coding tools get a smoother workflow with less waiting time while working with Anthropic's models.
