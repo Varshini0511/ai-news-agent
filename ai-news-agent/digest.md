@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-07 16:01
+
+- **[Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)** (Hugging Face, 7/10) - Hugging Face integrated parameter-efficient adapter support directly into its model evaluation harness tool. This allows developers to easily benchmark fine-tuned models, like Low-Rank Adaptation (LoRA) weights, without needing to merge them into the base model first.
+
 ## 2026-12-07 14:34
 
 - **[Cohere updates its open-source transcription model, launches a nano version](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/)** (TechCrunch AI, 7/10) - Cohere released an updated version of its open-source speech transcription model alongside a lightweight nano version optimized for dictation and speech cleanup. This gives developers building voice features a fast, open model option to transcribe and polish audio input with low latency.
