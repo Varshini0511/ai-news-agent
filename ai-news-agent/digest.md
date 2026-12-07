@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-07 18:31
+
+- **[Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)** (The Verge AI, 7/10) - OpenAI, Nvidia, Microsoft, and Notion announced a joint initiative to establish standard protocols for AI agent interoperability. This helps developers build AI agents that can securely exchange context and collaborate across different platform ecosystems.
+- **[Add semantic search to Jellyfin with the .NET AI stack](https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/)** (.NET Blog, 7/10) - Microsoft published a practical guide demonstrating how to use the .NET AI building blocks to add semantic search to the Jellyfin media server. It gives .NET developers a concrete implementation example for integrating vector embeddings and local AI search into existing applications.
+
 ## 2026-12-07 16:01
 
 - **[Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)** (Hugging Face, 7/10) - Hugging Face integrated parameter-efficient adapter support directly into its model evaluation harness tool. This allows developers to easily benchmark fine-tuned models, like Low-Rank Adaptation (LoRA) weights, without needing to merge them into the base model first.
