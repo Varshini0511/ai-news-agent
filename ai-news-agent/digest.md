@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-07 21:32
+
+- **[v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)** (Claude Code releases, 8/10) - Anthropic released Claude Code version 2.1.339, adding support for Haiku 5.5 on Amazon Bedrock, Google Vertex AI, and Azure AI Foundry, plus a terminal prompt when switching accounts. These updates let developers use the latest model in major cloud AI services and avoid accidental account switches.
+- **[rust-v0.176.0-alpha.37](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37)** (OpenAI Codex releases, 7/10) - OpenAI updated its Codex model for Rust to version 0.176.0‑alpha.37, improving code generation and error handling for Rust projects. Rust developers can get more accurate suggestions when using Codex in their IDEs.
+- **[OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o](https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d)** (Hacker News, 6/10) - OpenRouter’s API endpoints labeled as GPT‑4 or GPT‑3.5 actually route requests to the newer GPT‑4.1 mini/4o model. Knowing this helps developers predict cost and performance when using OpenRouter for text generation.
+
 ## 2026-12-07 20:01
 
 - **[Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere](https://cohere.com/blog/transcribe-2)** (Hacker News, 8/10) - Cohere released Transcribe 2, a new open-weight speech recognition model designed for fast and accurate audio transcription. It provides developers with a powerful open model option to host locally for voice control and audio processing pipelines.
