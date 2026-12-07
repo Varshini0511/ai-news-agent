@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-07 08:02
+
+- **[OpenBase by Afterfault](https://www.producthunt.com/products/openbase-by-afterfault)** (Product Hunt, 7/10) - OpenBase released a cloud browser infrastructure designed specifically to host and run automated AI web agents. It provides developers with scalable, headless browser environments needed to build web-scraping and browser-based AI agents.
+- **[HippO](https://www.producthunt.com/products/hippo-3)** (Product Hunt, 6/10) - HippO launched a mobile companion app that lets software engineers remotely monitor and control AI coding agents running on their main desktop workstation. It is useful for developers who want to track long-running code generation and refactoring tasks while away from their desks.
+- **[Opaline](https://www.producthunt.com/products/rudel)** (Product Hunt, 6/10) - Opaline released a local telemetry tool for tracking metrics across CLI (command-line interface) AI tools like Claude Code and OpenAI Codex. It helps developers monitor local token usage, execution history, and performance across their AI coding setup.
+
 ## 2026-12-07 06:01
 
 - **[T3 Code Nightly 0.1.15-nightly.20261207.5851 (c058b6791458)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15-nightly.20261207.5851)** (T3 Code releases, 7/10) - T3 Code released nightly version 0.1.15, adding project‑search when moving threads, collapsing failed or usage‑limited tool calls, and other UI tweaks. The update makes the coding assistant faster to navigate and cleaner when handling errors, which helps developers integrate it into their workflow.
