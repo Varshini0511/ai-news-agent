@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-07 10:03
+
+- **[rust-v0.176.0-alpha.33](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33)** (OpenAI Codex releases, 6/10) - OpenAI released version 0.176.0‑alpha.33 of its Rust client library for the Codex code‑generation model. The update adds new endpoint support and bug fixes, helping Rust developers more easily call Codex from their applications and IDE plugins.
+
 ## 2026-12-07 08:02
 
 - **[OpenBase by Afterfault](https://www.producthunt.com/products/openbase-by-afterfault)** (Product Hunt, 7/10) - OpenBase released a cloud browser infrastructure designed specifically to host and run automated AI web agents. It provides developers with scalable, headless browser environments needed to build web-scraping and browser-based AI agents.
