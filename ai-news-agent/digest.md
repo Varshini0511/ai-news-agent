@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-07 11:03
+
+- **[Ante](https://www.producthunt.com/products/ante-3)** (Product Hunt, 6/10) - Ante is a searchable knowledge base designed for teams working with AI, letting them store prompts, model outputs, and related documentation in one place. The tool’s API makes it easy to retrieve past experiments, which speeds up prompt engineering and debugging for AI‑powered products.
+
 ## 2026-12-07 10:03
 
 - **[rust-v0.176.0-alpha.33](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33)** (OpenAI Codex releases, 6/10) - OpenAI released version 0.176.0‑alpha.33 of its Rust client library for the Codex code‑generation model. The update adds new endpoint support and bug fixes, helping Rust developers more easily call Codex from their applications and IDE plugins.
