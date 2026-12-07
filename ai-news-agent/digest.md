@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-07 12:32
+
+- **[T3 Code Nightly 0.1.15-nightly.20261207.5864 (886f8e20d2c7)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15-nightly.20261207.5864)** (T3 Code releases, 6/10) - The T3 Code developer environment released a nightly update featuring automated task execution in Muse threads and Azure DevOps repository integration. These improvements help developers streamline AI-assisted coding workflows directly within their repositories.
+
 ## 2026-12-07 12:03
 
 - **[No Internet, No Problem: LoRA for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)** (Hacker News, 7/10) - A tutorial demonstrates how to fine‑tune a language model with Low‑Rank Adaptation (LoRA) and run it on a small, offline device in an Alpine hut with no internet. This lets developers deploy custom AI assistants in remote or edge environments without relying on cloud APIs.
