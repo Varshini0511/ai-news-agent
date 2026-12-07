@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-07 23:31
+
+- **[rust-v0.176.0-alpha.38](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38)** (OpenAI Codex releases, 7/10) - OpenAI released Codex SDK version rust‑v0.176.0‑alpha.38, adding updated API endpoints and improved error handling for the Rust language. Developers can now integrate Codex’s code‑completion features into Rust projects more easily and with fewer bugs.
+
 ## 2026-12-07 22:02
 
 - **[A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)** (Simon Willison, 8/10) - Cohere released Transcribe 2, a new family of open-source speech-to-text models available under the permissive Apache 2.0 license. This provides developers with customizable audio transcription models that can run locally or in web browsers without relying on paid APIs.
