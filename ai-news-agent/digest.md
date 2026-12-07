@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-07 20:01
+
+- **[Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere](https://cohere.com/blog/transcribe-2)** (Hacker News, 8/10) - Cohere released Transcribe 2, a new open-weight speech recognition model designed for fast and accurate audio transcription. It provides developers with a powerful open model option to host locally for voice control and audio processing pipelines.
+- **[Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)** (Google AI Blog, 6/10) - Google and Kaggle launched an AI Evaluation Intensive program covering techniques for measuring model performance. It is useful for developers wanting to build reliable benchmarks and automated evaluation suites for their AI applications.
+
 ## 2026-12-07 19:34
 
 - **[rust-v0.176.0-alpha.36](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36)** (OpenAI Codex releases, 7/10) - OpenAI published rust‑v0.176.0‑alpha.36 of its Codex client library, updating it for the latest API endpoints and fixing several bugs. Rust developers can now more easily call the code‑generation model from their applications or tools.
