@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-07 05:01
+
+- **[SWO: Structured Workflow Optimization for Self-Improving AI Agents](https://arxiv.org/abs/2612.06334)** (arXiv cs.AI, 7/10) - SWO introduces a structured way to automatically improve the internal workflows of AI agents by detecting failures and suggesting fixes. Developers can use this to reduce manual debugging and keep agents reliable as they evolve.
+- **[Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents](https://arxiv.org/abs/2612.06375)** (arXiv cs.AI, 7/10) - Nomi‑Mem presents a memory architecture that combines sparse and dense storage to let language‑model agents retrieve information from long past interactions. This design can be integrated into agents that need reliable long‑term context handling.
+- **[HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift](https://arxiv.org/abs/2612.06385)** (arXiv cs.AI, 7/10) - HARNESS‑SHIFT describes a procedure for automatically adjusting the surrounding code (“harness”) of a language‑model agent when its operating conditions change. It helps keep agents stable without manual re‑testing after distribution shifts.
+
 ## 2026-12-07 03:31
 
 - **[rust-v0.176.0-alpha.30](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30)** (OpenAI Codex releases, 7/10) - OpenAI published Codex version rust‑v0.176.0‑alpha.30, adding updated Rust language support and new code‑completion features. Rust developers can now get AI‑generated code suggestions and refactorings directly in their editors.
