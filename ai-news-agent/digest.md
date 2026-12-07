@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-07 03:31
+
+- **[rust-v0.176.0-alpha.30](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30)** (OpenAI Codex releases, 7/10) - OpenAI published Codex version rust‑v0.176.0‑alpha.30, adding updated Rust language support and new code‑completion features. Rust developers can now get AI‑generated code suggestions and refactorings directly in their editors.
+
 ## 2026-12-07 00:01
 
 - **[Multiplayer Agents Everywhere you Work](https://cursor.com/changelog/multiplayer-slack)** (Cursor changelog, 7/10) - Cursor added multiplayer support for its cloud‑based AI agents, letting them operate in Slack, Teams, Linear, GitHub and Jira as shared service accounts with per‑user authentication, usage tracking and billing. This lets developers embed AI helpers directly into the collaboration tools they already use, making it easier to coordinate code reviews, issue triage and task automation across a whole team.
