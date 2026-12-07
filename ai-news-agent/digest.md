@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-07 14:34
+
+- **[Cohere updates its open-source transcription model, launches a nano version](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/)** (TechCrunch AI, 7/10) - Cohere released an updated version of its open-source speech transcription model alongside a lightweight nano version optimized for dictation and speech cleanup. This gives developers building voice features a fast, open model option to transcribe and polish audio input with low latency.
+
 ## 2026-12-07 12:32
 
 - **[T3 Code Nightly 0.1.15-nightly.20261207.5864 (886f8e20d2c7)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15-nightly.20261207.5864)** (T3 Code releases, 6/10) - The T3 Code developer environment released a nightly update featuring automated task execution in Muse threads and Azure DevOps repository integration. These improvements help developers streamline AI-assisted coding workflows directly within their repositories.
