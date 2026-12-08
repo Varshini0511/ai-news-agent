@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 16:02
+
+- **[⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://latent.space/p/the_state_of_agentic_commerce_jan_curn_ceo_of_apify/)** (Latent Space, 6/10) - Apify CEO Jan Čurn discusses the technical infrastructure required for AI agents to autonomously discover, call, and pay for external web-scraping services. This offers practical insights into managing API budgets and dynamic tool execution when building autonomous web-scraping agents.
+
 ## 2026-12-08 15:31
 
 - **[Blokay](https://www.producthunt.com/products/blokay)** (Product Hunt, 6/10) - Blokay launched a developer tool designed to let AI agents safely query production databases using strict safety guardrails. It is useful for developers building AI agents that need live data access without risking data leaks or destructive database queries.
