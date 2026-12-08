@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 15:31
+
+- **[Blokay](https://www.producthunt.com/products/blokay)** (Product Hunt, 6/10) - Blokay launched a developer tool designed to let AI agents safely query production databases using strict safety guardrails. It is useful for developers building AI agents that need live data access without risking data leaks or destructive database queries.
+
 ## 2026-12-08 15:02
 
 - **[How Web Time Travel Helps Post-Train Models in Forecasting](https://latent.space/p/time-travel/)** (Latent Space, 6/10) - Latent Space published an overview of how AI labs use historical web archives to create time-restricted search environments for post-training models. This technique allows developers to train and evaluate forecasting agents accurately without temporal data leakage from future events.
