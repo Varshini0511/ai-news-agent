@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-08 09:03
+
+- **[Callhome by Casco](https://www.producthunt.com/products/callhome-by-casco)** (Product Hunt, 6/10) - Callhome is a developer utility that allows AI coding agents to receive and test incoming webhooks within their local environment. This simplifies debugging event-driven architectures when building and testing autonomous agents.
+- **[Jolt](https://www.producthunt.com/products/jolt-4)** (Product Hunt, 6/10) - Jolt is a macOS terminal app that uses on-device AI to monitor and audit background coding agents. It provides software engineers with better visibility and control over autonomous AI tasks executing command-line instructions.
+
 ## 2026-12-08 08:32
 
 - **[Evals by Agnost AI](https://www.producthunt.com/products/agnost-ai)** (Product Hunt, 6/10) - Agnost AI launched Evals, a tool designed to automatically maintain and run evaluation test suites for autonomous AI agents. It helps developers detect behavioral regressions and measure agent reliability as underlying models or prompts change.
