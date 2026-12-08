@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 04:31
+
+- **[[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report](https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/)** (Latent Space, 7/10) - The post lists the top 100 AI research papers of 2026 and highlights four papers presented at NeurIPS 2026. It gives engineers a quick way to discover recent breakthroughs they can try out, such as new model designs or training tricks.
+
 ## 2026-12-08 03:31
 
 - **[Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions](https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/)** (Hacker News, 6/10) - Researchers applied a looped execution architecture to Qwen open-source models, achieving measurable gains in coding and math benchmarks without performance regressions. This demonstrates how test-time compute techniques can boost an existing open-source model's reasoning abilities without expensive full retraining.
