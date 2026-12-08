@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 11:32
+
+- **[Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/)** (TechCrunch AI, 6/10) - Inco AI launched a service that uses small AI agents to manage and speed up the execution of larger models, promising lower latency and cheaper inference. If the claims hold up, developers could reduce the cost of running their own models in production.
+
 ## 2026-12-08 10:32
 
 - **[rust-v0.176.0-alpha.41](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41)** (OpenAI Codex releases, 8/10) - OpenAI updated its Codex model for Rust to version 0.176.0‑alpha.41, adding new syntax handling and faster inference. Rust developers can now get more accurate code completions and suggestions directly in their IDEs, speeding up implementation.
