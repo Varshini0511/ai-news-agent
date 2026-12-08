@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 14:02
+
+- **[Cohere Transcribe 2](https://www.producthunt.com/products/cohere-2)** (Product Hunt, 7/10) - Cohere released Transcribe 2, an open-weight Automatic Speech Recognition (ASR) model that provides word-level timestamps and includes a compact 450-million parameter version. This offers developers a fast, self-hostable option for building speech-to-text features into their software.
+
 ## 2026-12-08 13:31
 
 - **[Wakerig](https://www.producthunt.com/products/wakerig)** (Product Hunt, 6/10) - Wakerig launched a platform that combines isolated virtual machines for AI coding agents with Continuous Integration (CI) build runners. This helps developers safely run autonomous code-generating agents in sandbox environments that integrate directly with existing automated testing pipelines.
