@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 20:31
+
+- **[SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)** (Hugging Face, 8/10) - Hugging Face released SPECTER3, a model that creates vector representations (embeddings) designed to improve searching scientific papers and patents. This lets developers add high‑quality, domain‑specific search or recommendation to their apps without having to train a custom model.
+
 ## 2026-12-08 19:03
 
 - **[Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)** (OpenAI Blog, 6/10) - Perplexity announced that its AI‑search product now runs on OpenAI’s newest GPT‑6 Astra and GPT‑6 Sol models and is built with the Codex code‑generation model and the Daybreak development framework. This gives developers a clear example of how to stitch together language and code models to create searchable, code‑aware AI applications.
