@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-08 18:31
+
+- **[Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)** (Hacker News, 7/10) - Copilot Fusion is a new coding assistant that claims to be the top‑performing agent while costing about one‑third of similar services. It could lower your development expenses if you need AI help writing code.
+- **[Echoes](https://www.producthunt.com/products/echoes-4)** (Product Hunt, 6/10) - Echoes is a service that lets you call anyone in any language using a synthetic voice that sounds like yours. It demonstrates how text‑to‑speech and translation can be combined, which could inspire similar features in your own apps.
+
 ## 2026-12-08 18:01
 
 - **[rust-v0.176.0-alpha.44](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version rust‑v0.176.0‑alpha.44, adding updated Rust language support and several bug fixes. Rust developers can now get more accurate autocomplete and code generation directly inside their editors.
