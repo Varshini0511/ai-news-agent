@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-08 17:02
+
+- **[Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)** (TechCrunch AI, 8/10) - Google released Nano Banana 3, an image generation model that supports multi-turn edits and breaks pictures into distinct layers for non-destructive editing. Developers building media applications can use these features to offer precise image manipulation instead of regenerating entire canvases.
+- **[Nano Banana 3 brings precise creative control to your images](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/)** (Google DeepMind, 8/10) - Google DeepMind detailed the release of Nano Banana 3, focusing on improved object segmentation and layer control for image generation. This gives AI engineers finer programmatic control over individual components within generated images.
+- **[Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator)** (The Verge AI, 7/10) - Google updated the Gemini platform with the Nano Banana 3 image generator, allowing users to define and re-apply custom visual styles across prompts. This helps builders understand new capabilities for generating brand-consistent media assets.
+
 ## 2026-12-08 16:32
 
 - **[⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://latent.space/p/apify/)** (Latent Space, 6/10) - Apify CEO Jan Čurn detailed the infrastructure required for agentic commerce, focusing on how AI agents discover, invoke, and pay for web scrapers and APIs automatically. This is useful for developers designing autonomous agents that need to consume paid external web services on demand.
