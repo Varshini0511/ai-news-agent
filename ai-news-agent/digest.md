@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-08 10:02
+
+- **[Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale](https://arxiv.org/abs/2612.08227)** (arXiv cs.AI, 7/10) - This study compares exposing raw service tools directly to a client agent versus wrapping those tools behind a dedicated service-side sub-agent. The Agent-as-a-Tool pattern reduces context length, token usage, and client-side orchestration complexity when building complex multi-tool workflows.
+- **[When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents](https://arxiv.org/abs/2612.08291)** (arXiv cs.AI, 7/10) - The Ouroboros framework establishes lifecycle management rules for agents to safely write, modify, and retire persistent tools and memories. It provides builders with a blueprint for managing persistent agent memory and preventing performance degradation from stale context.
+- **[TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents](https://arxiv.org/abs/2612.08011)** (arXiv cs.AI, 6/10) - Researchers introduced TraceGate, a framework that normalizes execution logs across different agent runtimes to inspect intermediate steps. It helps developers catch hidden tool execution failures and incomplete paths that traditional end-to-end evaluation metrics miss.
+- **[Exaflop by Luminal](https://www.producthunt.com/products/exaflop-by-luminal)** (Product Hunt, 6/10) - Exaflop by Luminal is a new tool that deploys swarms of AI coding agents that verify their own generated code before finishing tasks. It is useful for software engineers seeking to automate larger coding features with built-in quality checks.
+- **[HappyWan](https://www.producthunt.com/products/happywan-4)** (Product Hunt, 6/10) - HappyWan is a new product interface built on top of Alibaba's latest open-source video generation models. It gives developers and creators an easy way to generate and test high-definition AI videos.
+
 ## 2026-12-08 09:33
 
 - **[Reflex Workflows](https://www.producthunt.com/products/reflex-5)** (Product Hunt, 6/10) - Reflex released Reflex Workflows, allowing developers to embed background AI processes directly into full-stack Python web applications. It helps engineers orchestrate complex, multi-step AI agent tasks within their existing codebase.
