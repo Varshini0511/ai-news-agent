@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 18:01
+
+- **[rust-v0.176.0-alpha.44](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version rust‑v0.176.0‑alpha.44, adding updated Rust language support and several bug fixes. Rust developers can now get more accurate autocomplete and code generation directly inside their editors.
+
 ## 2026-12-08 17:31
 
 - **[Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)** (Google AI Blog, 7/10) - Google released Nano Banana 3, an image model that can create and edit pictures directly in Google Search. Developers can add fast, step‑by‑step image editing or background removal to apps without hosting their own model.
