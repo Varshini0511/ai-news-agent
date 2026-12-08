@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 09:33
+
+- **[Reflex Workflows](https://www.producthunt.com/products/reflex-5)** (Product Hunt, 6/10) - Reflex released Reflex Workflows, allowing developers to embed background AI processes directly into full-stack Python web applications. It helps engineers orchestrate complex, multi-step AI agent tasks within their existing codebase.
+
 ## 2026-12-08 09:03
 
 - **[Callhome by Casco](https://www.producthunt.com/products/callhome-by-casco)** (Product Hunt, 6/10) - Callhome is a developer utility that allows AI coding agents to receive and test incoming webhooks within their local environment. This simplifies debugging event-driven architectures when building and testing autonomous agents.
