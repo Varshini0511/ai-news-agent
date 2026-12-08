@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 22:31
+
+- **[v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)** (Claude Code releases, 6/10) - Anthropic updated the Claude Code command-line tool to version 2.1.340, adding enterprise controls to lock reasoning effort levels and Google sign-in support for Vertex AI users. This simplifies authentication and helps enterprise teams standardize tool settings for developers using Claude models through Google Cloud.
+
 ## 2026-12-08 21:31
 
 - **[rust-v0.175.0-alpha.28.1](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version rust‑v0.175.0‑alpha.28.1, adding new support for the Rust programming language. Developers can now generate and edit Rust code with the latest Codex model, making AI‑assisted coding easier for Rust projects.
