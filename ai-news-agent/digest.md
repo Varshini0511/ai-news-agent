@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 15:02
+
+- **[How Web Time Travel Helps Post-Train Models in Forecasting](https://latent.space/p/time-travel/)** (Latent Space, 6/10) - Latent Space published an overview of how AI labs use historical web archives to create time-restricted search environments for post-training models. This technique allows developers to train and evaluate forecasting agents accurately without temporal data leakage from future events.
+
 ## 2026-12-08 14:02
 
 - **[Cohere Transcribe 2](https://www.producthunt.com/products/cohere-2)** (Product Hunt, 7/10) - Cohere released Transcribe 2, an open-weight Automatic Speech Recognition (ASR) model that provides word-level timestamps and includes a compact 450-million parameter version. This offers developers a fast, self-hostable option for building speech-to-text features into their software.
