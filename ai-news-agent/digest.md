@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-08 21:31
+
+- **[rust-v0.175.0-alpha.28.1](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version rust‑v0.175.0‑alpha.28.1, adding new support for the Rust programming language. Developers can now generate and edit Rust code with the latest Codex model, making AI‑assisted coding easier for Rust projects.
+- **[Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)** (OpenAI Blog, 7/10) - OpenAI described how it uses its Codex model to help coordinate responses to critical software vulnerabilities. This shows a practical way developers can use an AI code model to assess risk and test fixes before a patch is released.
+
 ## 2026-12-08 20:31
 
 - **[SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)** (Hugging Face, 8/10) - Hugging Face released SPECTER3, a model that creates vector representations (embeddings) designed to improve searching scientific papers and patents. This lets developers add high‑quality, domain‑specific search or recommendation to their apps without having to train a custom model.
