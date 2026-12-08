@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-08 10:32
+
+- **[rust-v0.176.0-alpha.41](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41)** (OpenAI Codex releases, 8/10) - OpenAI updated its Codex model for Rust to version 0.176.0‑alpha.41, adding new syntax handling and faster inference. Rust developers can now get more accurate code completions and suggestions directly in their IDEs, speeding up implementation.
+- **[Suncly for Agent Tool Assurance](https://www.producthunt.com/products/suncly)** (Product Hunt, 6/10) - Suncly launched as a verification tool for Microsoft Copilot (MCP) agent components, allowing you to run automated checks on tool behavior. This helps builders catch integration bugs early and ensures their agents act predictably in production.
+
 ## 2026-12-08 10:02
 
 - **[Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale](https://arxiv.org/abs/2612.08227)** (arXiv cs.AI, 7/10) - This study compares exposing raw service tools directly to a client agent versus wrapping those tools behind a dedicated service-side sub-agent. The Agent-as-a-Tool pattern reduces context length, token usage, and client-side orchestration complexity when building complex multi-tool workflows.
