@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 16:32
+
+- **[⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://latent.space/p/apify/)** (Latent Space, 6/10) - Apify CEO Jan Čurn detailed the infrastructure required for agentic commerce, focusing on how AI agents discover, invoke, and pay for web scrapers and APIs automatically. This is useful for developers designing autonomous agents that need to consume paid external web services on demand.
+
 ## 2026-12-08 16:02
 
 - **[⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://latent.space/p/the_state_of_agentic_commerce_jan_curn_ceo_of_apify/)** (Latent Space, 6/10) - Apify CEO Jan Čurn discusses the technical infrastructure required for AI agents to autonomously discover, call, and pay for external web-scraping services. This offers practical insights into managing API budgets and dynamic tool execution when building autonomous web-scraping agents.
