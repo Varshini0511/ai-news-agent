@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 08:32
+
+- **[Evals by Agnost AI](https://www.producthunt.com/products/agnost-ai)** (Product Hunt, 6/10) - Agnost AI launched Evals, a tool designed to automatically maintain and run evaluation test suites for autonomous AI agents. It helps developers detect behavioral regressions and measure agent reliability as underlying models or prompts change.
+
 ## 2026-12-08 07:03
 
 - **[rust-v0.176.0-alpha.40](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.176.0-alpha.40 of its Codex Rust library. The update adds new language bindings and bug fixes, letting Rust developers call Codex to generate code more reliably.
