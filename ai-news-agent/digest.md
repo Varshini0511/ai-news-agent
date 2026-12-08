@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 19:03
+
+- **[Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)** (OpenAI Blog, 6/10) - Perplexity announced that its AI‑search product now runs on OpenAI’s newest GPT‑6 Astra and GPT‑6 Sol models and is built with the Codex code‑generation model and the Daybreak development framework. This gives developers a clear example of how to stitch together language and code models to create searchable, code‑aware AI applications.
+
 ## 2026-12-08 18:31
 
 - **[Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)** (Hacker News, 7/10) - Copilot Fusion is a new coding assistant that claims to be the top‑performing agent while costing about one‑third of similar services. It could lower your development expenses if you need AI help writing code.
