@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 07:03
+
+- **[rust-v0.176.0-alpha.40](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.176.0-alpha.40 of its Codex Rust library. The update adds new language bindings and bug fixes, letting Rust developers call Codex to generate code more reliably.
+
 ## 2026-12-08 04:31
 
 - **[[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report](https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/)** (Latent Space, 7/10) - The post lists the top 100 AI research papers of 2026 and highlights four papers presented at NeurIPS 2026. It gives engineers a quick way to discover recent breakthroughs they can try out, such as new model designs or training tricks.
