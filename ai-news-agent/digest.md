@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-08 17:31
+
+- **[Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)** (Google AI Blog, 7/10) - Google released Nano Banana 3, an image model that can create and edit pictures directly in Google Search. Developers can add fast, step‑by‑step image editing or background removal to apps without hosting their own model.
+- **[The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)** (MIT Tech Review AI, 7/10) - Niantic Spatial unveiled Vega, a model that turns photos and sensor data into accurate 3‑D maps much faster than previous methods. Builders of AR, gaming, or robotics can generate realistic environments without manual modeling.
+- **[See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)** (Google AI Blog, 6/10) - Google added Ask Advisor to Google Analytics, letting users ask natural‑language questions and receive answers powered by the Gemini model. This lets engineers quickly understand site performance data without writing custom queries.
+- **[Remix 2.0](https://www.producthunt.com/products/remix-9)** (Product Hunt, 6/10) - Remix 2.0 launched on Product Hunt, a platform where AI agents can take a product idea through research, testing, and deployment inside a real app. Developers can experiment with end‑to‑end AI‑driven product workflows without writing the underlying automation code.
+
 ## 2026-12-08 17:02
 
 - **[Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)** (TechCrunch AI, 8/10) - Google released Nano Banana 3, an image generation model that supports multi-turn edits and breaks pictures into distinct layers for non-destructive editing. Developers building media applications can use these features to offer precise image manipulation instead of regenerating entire canvases.
