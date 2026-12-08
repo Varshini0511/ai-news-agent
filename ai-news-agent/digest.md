@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 13:31
+
+- **[Wakerig](https://www.producthunt.com/products/wakerig)** (Product Hunt, 6/10) - Wakerig launched a platform that combines isolated virtual machines for AI coding agents with Continuous Integration (CI) build runners. This helps developers safely run autonomous code-generating agents in sandbox environments that integrate directly with existing automated testing pipelines.
+
 ## 2026-12-08 12:01
 
 - **[Supermux Applets](https://www.producthunt.com/products/supermux-the-mobile-first-ade)** (Product Hunt, 7/10) - Supermux launched Applets, a tool that lets you ask an AI agent to create tiny apps that work on any device. It helps developers prototype small utilities fast without writing full‑stack code.
