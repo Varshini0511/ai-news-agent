@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-08 01:31
+
+- **[The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/)** (Simon Willison, 7/10) - Simon Willison released an LLM command‑line tool that can run prompts with step‑by‑step reasoning, call OpenAI’s APIs, and query data stored in a Datasette database. It lets developers prototype data‑driven LLM workflows from the terminal without writing a full application.
+- **[datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2/)** (Simon Willison, 6/10) - The datasette‑llm plugin was updated to version 0.3a0, adding a permission to manage LLM models, UI controls for default and allowed models, and YAML‑based priority settings stored in Datasette’s internal database. This gives teams fine‑grained control over which language models can be used in a Datasette deployment, helping with cost and compliance.
+
 ## 2026-12-07 23:31
 
 - **[rust-v0.176.0-alpha.38](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38)** (OpenAI Codex releases, 7/10) - OpenAI released Codex SDK version rust‑v0.176.0‑alpha.38, adding updated API endpoints and improved error handling for the Rust language. Developers can now integrate Codex’s code‑completion features into Rust projects more easily and with fewer bugs.
