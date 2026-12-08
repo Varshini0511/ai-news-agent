@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 03:31
+
+- **[Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions](https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/)** (Hacker News, 6/10) - Researchers applied a looped execution architecture to Qwen open-source models, achieving measurable gains in coding and math benchmarks without performance regressions. This demonstrates how test-time compute techniques can boost an existing open-source model's reasoning abilities without expensive full retraining.
+
 ## 2026-12-08 01:31
 
 - **[The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/)** (Simon Willison, 7/10) - Simon Willison released an LLM command‑line tool that can run prompts with step‑by‑step reasoning, call OpenAI’s APIs, and query data stored in a Datasette database. It lets developers prototype data‑driven LLM workflows from the terminal without writing a full application.
