@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-08 12:01
+
+- **[Supermux Applets](https://www.producthunt.com/products/supermux-the-mobile-first-ade)** (Product Hunt, 7/10) - Supermux launched Applets, a tool that lets you ask an AI agent to create tiny apps that work on any device. It helps developers prototype small utilities fast without writing full‑stack code.
+
 ## 2026-12-08 11:32
 
 - **[Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/)** (TechCrunch AI, 6/10) - Inco AI launched a service that uses small AI agents to manage and speed up the execution of larger models, promising lower latency and cheaper inference. If the claims hold up, developers could reduce the cost of running their own models in production.
