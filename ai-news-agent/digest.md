@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 00:01
+
+- **[rust-v0.176.0-alpha.45](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.176.0‑alpha.45 of its Rust client library for the Codex code‑generation model, adding new endpoints and bug fixes. Rust developers can now integrate Codex into their projects more easily.
+
 ## 2026-12-08 23:01
 
 - **[Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)** (Simon Willison, 6/10) - Simon Willison shared an implementation of Earshot, demonstrating browser-based, local speech-to-text using compact audio models. It helps developers explore zero-latency, privacy-focused transcription features directly inside web applications without depending on cloud APIs.
