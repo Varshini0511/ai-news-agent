@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-09 05:31
+
+- **[Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails](https://arxiv.org/abs/2612.11826)** (arXiv cs.AI, 6/10) - The study finds that a tiny 0.8 billion‑parameter model can outperform much larger models on safety guardrails when used inside a full‑stack neuro‑symbolic platform called YPipe. It suggests developers can achieve strong safety without huge compute costs.
+- **[Debugging Tools for Reward Misalignment](https://arxiv.org/abs/2612.11961)** (arXiv cs.AI, 6/10) - The survey lists and compares tools that help developers find and fix reward functions that cause unintended behavior in reinforcement‑learning agents. It provides a practical checklist for anyone training goal‑directed AI.
+- **[Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents](https://arxiv.org/abs/2612.11965)** (arXiv cs.AI, 6/10) - Mortgage‑Bench is a new benchmark that evaluates an AI agent’s ability to process an entire mortgage loan workflow, from document gathering to decision justification. It gives builders a realistic test for end‑to‑end financial assistants.
+
 ## 2026-12-09 04:01
 
 - **[Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)** (Hacker News, 6/10) - Anneal is a new open‑source tool that lets you write mathematical proofs that Rust code behaves as expected, using the Lean 4 proof assistant. For AI engineers it provides a way to catch bugs early and guarantee safety when Rust libraries are used in machine‑learning pipelines or production inference services.
