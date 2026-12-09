@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-09 19:31
+
+- **[What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)** (Hugging Face, 6/10) - Hugging Face published a practical guide demonstrating how to build local AI applications in 24 hours using Small Language Models (SLMs) on workstation hardware. It is useful for developers wanting to deploy fast, private, and lower-cost AI workflows without relying on external cloud APIs.
+- **[Claude’s new explore page will let you find artifacts created by your colleagues](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)** (TechCrunch AI, 6/10) - Anthropic introduced an explore page for Claude Artifacts, enabling users to browse public creations and share internal artifacts across work teams. This helps developers discover, share, and reuse interactive code snippets and UI prototypes generated during AI chat sessions.
+
 ## 2026-12-09 18:32
 
 - **[Serve open models with vLLM, .NET, and Aspire](https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/)** (.NET Blog, 8/10) - Microsoft published a tutorial on hosting open-source AI models using vLLM and .NET Aspire, including deploying vision-language models for PDF processing to Azure Container Apps. This gives .NET developers a practical blueprint for self-hosting custom models and running multimodal AI workloads on serverless GPUs.
