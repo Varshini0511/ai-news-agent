@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 08:31
+
+- **[Amnify](https://www.producthunt.com/products/amnify)** (Product Hunt, 6/10) - Amnify launched an automated security platform that uses software agents to identify repository vulnerabilities and automatically submit pull requests (PRs) to fix them. It provides practical inspiration and tooling patterns for developers building autonomous coding and maintenance agents.
+
 ## 2026-12-09 06:01
 
 - **[OpenAI Agents SDK v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)** (OpenAI Agents SDK, 7/10) - OpenAI released version 1.0.0‑alpha.6 of its Agents SDK, adding the ability to pick a different language model for each agent and to sign in locally with a ChatGPT account. The update also lets you store conversation history via an API or import old chats, making it easier to build and manage AI agents in your own projects.
