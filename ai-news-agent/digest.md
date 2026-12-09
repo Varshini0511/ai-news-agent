@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 23:03
+
+- **[Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)** (Google AI Blog, 7/10) - Google announced that its new Ultra subscription lets developers use the Gemini 4 model inside supported coding assistants such as Amp Code, Vercel fx, Hermes Agent, OpenClaw and OpenCode. This gives engineers direct access to the latest language model for code generation, which can speed up development and reduce the need to switch services.
+
 ## 2026-12-09 22:31
 
 - **[Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)** (Hacker News, 7/10) - Zerostack released a client SDK that offers a Unix‑style library for building AI agents. It lets developers assemble and control agent components with familiar command‑line patterns, making it faster to prototype and ship agent‑based applications.
