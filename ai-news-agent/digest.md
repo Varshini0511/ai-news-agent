@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 17:32
+
+- **[Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)** (Hugging Face, 7/10) - Hugging Face published a guide on CUGA (Continual User-Guided Agent), an architecture designed to run AI agents asynchronously in response to system events rather than direct user prompts. This design pattern is useful for developers building background agents that need to monitor data, run automated workflows, and send reports independently.
+
 ## 2026-12-09 15:02
 
 - **[Google is rolling out its Gemini AI agent for work](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis)** (The Verge AI, 7/10) - Google is globally releasing its Gemini AI agent, enabling automated multi-step actions across Google Workspace and connected tools like Slack. This is useful for developers looking to understand real-world patterns for integrating AI agents across enterprise workflows and external APIs (Application Programming Interfaces).
