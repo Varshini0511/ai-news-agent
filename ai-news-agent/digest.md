@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 10:02
+
+- **[Termi](https://www.producthunt.com/products/termi-3)** (Product Hunt, 6/10) - Termi is a macOS terminal application designed specifically for running and interacting with AI coding agents. It provides a dedicated environment for developers to monitor and streamline agentic terminal workflows.
+
 ## 2026-12-09 09:02
 
 - **[Doan](https://www.producthunt.com/products/doan)** (Product Hunt, 6/10) - Doan launched a visual interface tool that lets developers design UI screens alongside AI coding agents before generating source code. This helps engineers visually plan layouts upfront, preventing wasteful code generation and repetitive edits.
