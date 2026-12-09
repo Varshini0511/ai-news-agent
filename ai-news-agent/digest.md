@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 20:31
+
+- **[v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)** (Claude Code releases, 6/10) - Anthropic updated Claude Code to version 2.1.341, adding a feature to attach custom HTTP headers to model API requests. This is useful for engineers routing the CLI tool through enterprise API gateways that require short-lived authentication tokens.
+
 ## 2026-12-09 19:31
 
 - **[What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)** (Hugging Face, 6/10) - Hugging Face published a practical guide demonstrating how to build local AI applications in 24 hours using Small Language Models (SLMs) on workstation hardware. It is useful for developers wanting to deploy fast, private, and lower-cost AI workflows without relying on external cloud APIs.
