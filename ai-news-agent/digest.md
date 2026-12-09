@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 12:31
+
+- **[[AINews] Nano Banana 3: Editability is All You Need](https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/)** (Latent Space, 7/10) - Google released Nano Banana 3, the latest version of its image‑generation model that lets users edit parts of a picture with text prompts. Developers can use the model to add high‑quality, Photoshop‑like editing features directly into their apps without needing a separate graphics tool.
+
 ## 2026-12-09 12:01
 
 - **[T3 Code Nightly 0.1.16-nightly.20261209.5967 (561a03aee5f1)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261209.5967)** (T3 Code releases, 6/10) - T3 Code released a nightly update featuring a dedicated side panel to monitor running subagents and their conversation flows. This helps developers using AI coding assistants visualize agent hierarchies and integrate skills directly into prompts.
