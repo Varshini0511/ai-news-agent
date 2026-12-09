@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-09 14:31
+
+- **[Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)** (Hugging Face, 7/10) - Hugging Face released recall-eval, an open-source benchmark designed to test how accurately AI agents retrieve information from their long-term memory. It gives developers a standardized way to evaluate and improve the retrieval performance of memory systems in autonomous agents.
+- **[hivemon](https://www.producthunt.com/products/hivemon)** (Product Hunt, 6/10) - Hivemon launched as a command-line tool for monitoring background processes run by autonomous AI agents in your terminal. It helps developers inspect execution state and debug multi-agent workflows in real time.
+
 ## 2026-12-09 12:31
 
 - **[[AINews] Nano Banana 3: Editability is All You Need](https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/)** (Latent Space, 7/10) - Google released Nano Banana 3, the latest version of its image‑generation model that lets users edit parts of a picture with text prompts. Developers can use the model to add high‑quality, Photoshop‑like editing features directly into their apps without needing a separate graphics tool.
