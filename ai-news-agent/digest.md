@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 04:01
+
+- **[Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)** (Hacker News, 6/10) - Anneal is a new open‑source tool that lets you write mathematical proofs that Rust code behaves as expected, using the Lean 4 proof assistant. For AI engineers it provides a way to catch bugs early and guarantee safety when Rust libraries are used in machine‑learning pipelines or production inference services.
+
 ## 2026-12-09 00:31
 
 - **[Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)** (Hacker News, 6/10) - Cloudflare released version 1.0 of its command‑line interface (CLI), making it generally available for managing Cloudflare services from a terminal. Developers can script deployments, DNS changes, and edge‑function updates, which helps automate the infrastructure that often hosts AI APIs or inference services.
