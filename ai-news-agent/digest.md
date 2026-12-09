@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-09 00:31
+
+- **[Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)** (Hacker News, 6/10) - Cloudflare released version 1.0 of its command‑line interface (CLI), making it generally available for managing Cloudflare services from a terminal. Developers can script deployments, DNS changes, and edge‑function updates, which helps automate the infrastructure that often hosts AI APIs or inference services.
+- **[rust-v0.177.0-alpha.1](https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1)** (OpenAI Codex releases, 6/10) - OpenAI published rust‑v0.177.0‑alpha.1, an early‑access Rust client library for the Codex code‑generation API. The update adds new endpoints and async support, letting Rust developers call Codex more efficiently when building AI‑assisted coding tools.
+
 ## 2026-12-09 00:01
 
 - **[rust-v0.176.0-alpha.45](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.176.0‑alpha.45 of its Rust client library for the Codex code‑generation model, adding new endpoints and bug fixes. Rust developers can now integrate Codex into their projects more easily.
