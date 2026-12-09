@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 12:01
+
+- **[T3 Code Nightly 0.1.16-nightly.20261209.5967 (561a03aee5f1)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261209.5967)** (T3 Code releases, 6/10) - T3 Code released a nightly update featuring a dedicated side panel to monitor running subagents and their conversation flows. This helps developers using AI coding assistants visualize agent hierarchies and integrate skills directly into prompts.
+
 ## 2026-12-09 11:02
 
 - **[agent-bridge](https://www.producthunt.com/products/agent-bridge-3)** (Product Hunt, 6/10) - Agent-bridge is a tool that enables AI coding agents to connect to and run commands across multiple remote machines. It helps developers extend the operational reach of autonomous coding agents beyond a single local environment.
