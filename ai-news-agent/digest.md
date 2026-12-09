@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 11:02
+
+- **[agent-bridge](https://www.producthunt.com/products/agent-bridge-3)** (Product Hunt, 6/10) - Agent-bridge is a tool that enables AI coding agents to connect to and run commands across multiple remote machines. It helps developers extend the operational reach of autonomous coding agents beyond a single local environment.
+
 ## 2026-12-09 10:02
 
 - **[Termi](https://www.producthunt.com/products/termi-3)** (Product Hunt, 6/10) - Termi is a macOS terminal application designed specifically for running and interacting with AI coding agents. It provides a dedicated environment for developers to monitor and streamline agentic terminal workflows.
