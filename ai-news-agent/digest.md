@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-09 18:32
+
+- **[Serve open models with vLLM, .NET, and Aspire](https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/)** (.NET Blog, 8/10) - Microsoft published a tutorial on hosting open-source AI models using vLLM and .NET Aspire, including deploying vision-language models for PDF processing to Azure Container Apps. This gives .NET developers a practical blueprint for self-hosting custom models and running multimodal AI workloads on serverless GPUs.
+- **[v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)** (OpenAI Agents SDK, 6/10) - OpenAI updated its Agents SDK to version 0.27.0, introducing tool call tracking IDs for real-time events and improved tracing for function execution. This helps developers monitor, debug, and trace asynchronous tool calls when building agentic workflows.
+
 ## 2026-12-09 17:32
 
 - **[Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)** (Hugging Face, 7/10) - Hugging Face published a guide on CUGA (Continual User-Guided Agent), an architecture designed to run AI agents asynchronously in response to system events rather than direct user prompts. This design pattern is useful for developers building background agents that need to monitor data, run automated workflows, and send reports independently.
