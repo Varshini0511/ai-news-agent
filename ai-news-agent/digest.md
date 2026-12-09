@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-09 15:02
+
+- **[Google is rolling out its Gemini AI agent for work](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis)** (The Verge AI, 7/10) - Google is globally releasing its Gemini AI agent, enabling automated multi-step actions across Google Workspace and connected tools like Slack. This is useful for developers looking to understand real-world patterns for integrating AI agents across enterprise workflows and external APIs (Application Programming Interfaces).
+- **[Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/)** (TechCrunch AI, 6/10) - Google introduced Gemini Minis, which are lightweight, custom AI assistants designed for targeted workplace tasks. This provides a clear example of how major tech companies are packaging specialized AI agents for everyday productivity tools.
+
 ## 2026-12-09 14:31
 
 - **[Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)** (Hugging Face, 7/10) - Hugging Face released recall-eval, an open-source benchmark designed to test how accurately AI agents retrieve information from their long-term memory. It gives developers a standardized way to evaluate and improve the retrieval performance of memory systems in autonomous agents.
