@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-09 22:31
+
+- **[Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)** (Hacker News, 7/10) - Zerostack released a client SDK that offers a Unix‑style library for building AI agents. It lets developers assemble and control agent components with familiar command‑line patterns, making it faster to prototype and ship agent‑based applications.
+
 ## 2026-12-09 20:31
 
 - **[v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)** (Claude Code releases, 6/10) - Anthropic updated Claude Code to version 2.1.341, adding a feature to attach custom HTTP headers to model API requests. This is useful for engineers routing the CLI tool through enterprise API gateways that require short-lived authentication tokens.
