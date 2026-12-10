@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 22:31
+
+- **[v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)** (Claude Code releases, 6/10) - Claude Code released version 2.1.345, adding a feature to resume failed or paused workflows without re-running agents that already finished. This saves time and API costs when managing complex, multi-step agentic coding tasks.
+
 ## 2026-12-10 22:01
 
 - **[Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](https://latent.space/p/lovable/)** (Latent Space, 6/10) - Latent Space published a technical interview with the CTO of Lovable detailing the engineering behind their AI code generation platform. It offers practical insights into orchestrating multiple coding agents, evaluating generated software, and building reliable AI-driven development workflows.
