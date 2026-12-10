@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 23:31
+
+- **[mobile-android-build/2.5.0/82ee87603a7304197278aaf9989cd221b5d87986: feat(mobile): Space accepts the suggested next prompt (#52781)](https://github.com/pingdotgg/t3code/releases/tag/mobile-android-build%2F2.5.0%2F82ee87603a7304197278aaf9989cd221b5d87986)** (T3 Code releases, 7/10) - Anthropic announced Claude Opus 5.5, an updated version of its large language model that improves instruction following and code generation. Developers can call the new model through Anthropic's API to get more accurate coding assistance and other AI features.
+
 ## 2026-12-10 22:31
 
 - **[v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)** (Claude Code releases, 6/10) - Claude Code released version 2.1.345, adding a feature to resume failed or paused workflows without re-running agents that already finished. This saves time and API costs when managing complex, multi-step agentic coding tasks.
