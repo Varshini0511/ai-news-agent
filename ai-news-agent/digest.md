@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 19:58
+
+- **[T3 Code Nightly 0.1.16-nightly.20261210.6030 (55b977f806d2)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261210.6030)** (T3 Code releases, 6/10) - The T3 Code coding assistant released a nightly update with support for voice recordings longer than five minutes, fast Claude responses, and easier environment linking. This is helpful for developers using AI coding environments who rely on voice-to-text prompting and lower interaction latency.
+
 ## 2026-12-10 19:31
 
 - **[Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model)** (The Verge AI, 8/10) - Google launched two specialized audio transcription models, Gemini Transcribe 1 and Gemini Transcribe Live 1, which support up to 1,000 user-defined custom terms. Software engineers building voice applications can use these models to improve speech recognition accuracy for domain-specific jargon.
