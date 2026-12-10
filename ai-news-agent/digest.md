@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 09:01
+
+- **[Ink](https://www.producthunt.com/products/ink-9)** (Product Hunt, 7/10) - Ink was launched on Product Hunt as a tool that cleans up AI‑generated text, removing filler or repetitive phrases while preserving the original facts and meaning. This helps developers who use language models to produce clearer, more reliable output for applications such as documentation, chatbots, or content generation.
+
 ## 2026-12-10 08:31
 
 - **[camelRun by camelAI](https://www.producthunt.com/products/camelai)** (Product Hunt, 6/10) - camelAI launched camelRun, an infrastructure platform for running autonomous AI agents that scales down to zero cost when inactive. It helps developers deploy multi-model agent workflows without paying for continuous server uptime.
