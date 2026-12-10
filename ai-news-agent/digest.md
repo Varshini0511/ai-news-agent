@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 08:31
+
+- **[camelRun by camelAI](https://www.producthunt.com/products/camelai)** (Product Hunt, 6/10) - camelAI launched camelRun, an infrastructure platform for running autonomous AI agents that scales down to zero cost when inactive. It helps developers deploy multi-model agent workflows without paying for continuous server uptime.
+
 ## 2026-12-10 08:02
 
 - **[Encore](https://www.producthunt.com/products/encore-3)** (Product Hunt, 6/10) - Backend platform Encore launched features allowing AI agents to safely deploy infrastructure directly into a developer's cloud account. This provides guardrails and cloud integration for software engineers building autonomous coding and deployment workflows.
