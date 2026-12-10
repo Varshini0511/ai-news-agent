@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-10 19:03
+
+- **[Why Open Models Matter, and When Should Teams Customize Them](https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models)** (Hugging Face, 6/10) - Hugging Face published a guide outlining the trade-offs of open AI models and when developers should fine-tune them instead of calling closed APIs. It helps software engineers decide whether to self-host and customize open-source models or rely on third-party API providers for their applications.
+- **[Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)** (TechCrunch AI, 6/10) - Google updated Gemini in Chrome to automatically trigger saved AI skills, generate new skills via chat, and ingest reference files alongside user instructions. This allows developers and power users to automate browser-based tasks using customized prompts and context files.
+
 ## 2026-12-10 18:01
 
 - **[Google Fixed Your Antigravity Sub (Kinda)](https://www.youtube.com/watch?v=2cVnzx6ztJo)** (Theo (t3.gg) YouTube, 8/10) - Google announced that third‑party coding tools and AI agents can now call Gemini’s sub‑model APIs, giving them direct access to the model’s capabilities. This lets developers embed Gemini’s language model into their own products without building a separate service, simplifying agent creation and reducing latency.
