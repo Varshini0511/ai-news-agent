@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 11:02
+
+- **[Paranormal Activity Monitor](https://www.producthunt.com/products/paranormal-activity-monitor)** (Product Hunt, 6/10) - Paranormal Activity Monitor is a new macOS developer tool designed to detect and terminate orphaned background processes left behind by AI agents. It helps developers prevent system resource leaks and unwanted battery drain when building and testing local autonomous workflows.
+
 ## 2026-12-10 09:31
 
 - **[QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)** (Hugging Face, 6/10) - Hugging Face introduced TranscribePsy2, a multilingual speech recognition model optimized to run on devices ranging from mobile phones to high-end GPUs. This provides developers with a flexible speech-to-text option that can run locally or in the cloud without relying on external cloud APIs.
