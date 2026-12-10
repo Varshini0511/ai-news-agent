@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 09:31
+
+- **[QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)** (Hugging Face, 6/10) - Hugging Face introduced TranscribePsy2, a multilingual speech recognition model optimized to run on devices ranging from mobile phones to high-end GPUs. This provides developers with a flexible speech-to-text option that can run locally or in the cloud without relying on external cloud APIs.
+
 ## 2026-12-10 09:01
 
 - **[Ink](https://www.producthunt.com/products/ink-9)** (Product Hunt, 7/10) - Ink was launched on Product Hunt as a tool that cleans up AI‑generated text, removing filler or repetitive phrases while preserving the original facts and meaning. This helps developers who use language models to produce clearer, more reliable output for applications such as documentation, chatbots, or content generation.
