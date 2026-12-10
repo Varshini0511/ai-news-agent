@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 21:02
+
+- **[Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)** (Hacker News, 7/10) - Grafana released open-weight AI models fine-tuned specifically for analyzing software observability data like logs and metrics. Developers can use these models to build automated incident diagnosis and telemetry analysis into their software stacks.
+
 ## 2026-12-10 19:58
 
 - **[T3 Code Nightly 0.1.16-nightly.20261210.6030 (55b977f806d2)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261210.6030)** (T3 Code releases, 6/10) - The T3 Code coding assistant released a nightly update with support for voice recordings longer than five minutes, fast Claude responses, and easier environment linking. This is helpful for developers using AI coding environments who rely on voice-to-text prompting and lower interaction latency.
