@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 16:02
+
+- **[Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages)** (Hugging Face, 6/10) - Phonon TTS, an open-source text-to-speech model, has added support for 15 different languages. This is useful for developers who need to build multilingual voice agents or audio features without relying on proprietary cloud APIs.
+
 ## 2026-12-10 15:31
 
 - **[Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)** (Hugging Face, 7/10) - Hugging Face announced they are training the next Olmo language model on Google Cloud Tensor Processing Units (TPUs). The new open‑source model and the fast, low‑cost TPU training pipeline give developers a powerful, customizable model they can fine‑tune for their own applications.
