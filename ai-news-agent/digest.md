@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-10 15:31
+
+- **[Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)** (Hugging Face, 7/10) - Hugging Face announced they are training the next Olmo language model on Google Cloud Tensor Processing Units (TPUs). The new open‑source model and the fast, low‑cost TPU training pipeline give developers a powerful, customizable model they can fine‑tune for their own applications.
+- **[rust-v0.179.0-alpha.1](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.179.0‑alpha.1 of its Codex SDK for Rust, adding support for the latest model endpoints and tighter type safety. Rust programmers can now call the Codex API to generate or edit code directly from Rust programs, improving productivity and reliability.
+- **[C# NATS: C# AI and distributed computing](https://github.com/nats-io/nats.net)** (Hacker News, 6/10) - A community project released a C# library that ties the NATS messaging system to AI workloads, making it easy to run inference or agent code across many machines. .NET developers can build scalable, distributed AI services without writing low‑level networking code.
+
 ## 2026-12-10 14:02
 
 - **[Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double](https://latent.space/p/decision-models-security/)** (Latent Space, 7/10) - Latent Space evaluated decision models like Google's Gemini on their ability to detect and block malicious tool calls in AI agents. This gives developers practical benchmark data for choosing guardrail models to secure agentic workflows against prompt injection attacks.
