@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-10 05:31
+
+- **[Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference](https://arxiv.org/abs/2612.13878)** (arXiv cs.AI, 7/10) - Myla is a software stack that lets older GPUs run modern mixture‑of‑experts (MoE) models efficiently. Teams with legacy hardware can run large language models without buying new servers.
+- **[ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum](https://arxiv.org/abs/2612.13901)** (arXiv cs.AI, 7/10) - ELIAS introduces adaptive speculative decoding that splits LLM inference between edge devices and the cloud for faster responses. Mobile developers can deliver high‑quality AI features without draining battery or bandwidth.
+- **[Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation](https://arxiv.org/abs/2612.13965)** (arXiv cs.AI, 7/10) - Aldebaran proposes a co‑design of algorithms and vector‑store systems to lower latency in retrieval‑augmented generation (RAG). Builders of RAG pipelines can use its ideas to speed up query answering at scale.
+
 ## 2026-12-10 04:23
 
 - **[rust-v0.177.0-alpha.5](https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5)** (OpenAI Codex releases, 8/10) - OpenAI released version 0.177.0‑alpha.5 of the Codex model specialized for Rust code generation. The update improves the model’s ability to write correct Rust syntax and understand language‑specific patterns, helping developers get more accurate AI‑assisted code suggestions.
