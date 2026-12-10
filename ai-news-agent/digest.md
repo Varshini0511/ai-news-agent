@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-10 19:31
+
+- **[Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model)** (The Verge AI, 8/10) - Google launched two specialized audio transcription models, Gemini Transcribe 1 and Gemini Transcribe Live 1, which support up to 1,000 user-defined custom terms. Software engineers building voice applications can use these models to improve speech recognition accuracy for domain-specific jargon.
+- **[The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)** (Hugging Face, 7/10) - NVIDIA and Hugging Face released the datasets and data pipeline details used to train the open-source Nemotron model series. Builders can use these high-quality, pre-processed datasets to fine-tune their own open-source Large Language Models (LLMs).
+- **[Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628)** (Hacker News, 6/10) - Cekura is an open benchmarking tool designed to evaluate emotional intelligence and vocal nuance in voice-based conversational AI. Developers building voice agents can use it to test and quantify how accurately their applications handle tone and human emotion.
+
 ## 2026-12-10 19:03
 
 - **[Why Open Models Matter, and When Should Teams Customize Them](https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models)** (Hugging Face, 6/10) - Hugging Face published a guide outlining the trade-offs of open AI models and when developers should fine-tune them instead of calling closed APIs. It helps software engineers decide whether to self-host and customize open-source models or rely on third-party API providers for their applications.
