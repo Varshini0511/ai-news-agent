@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 16:31
+
+- **[Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech)** (Hugging Face, 6/10) - Hugging Face reported that the startup Color used open‑source models to speed up its beta product and shared the model files and prompts publicly. Builders can reuse those same models and scripts to add image‑generation or similar features to their own services.
+
 ## 2026-12-10 16:02
 
 - **[Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages)** (Hugging Face, 6/10) - Phonon TTS, an open-source text-to-speech model, has added support for 15 different languages. This is useful for developers who need to build multilingual voice agents or audio features without relying on proprietary cloud APIs.
