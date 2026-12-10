@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-10 17:31
+
+- **[Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)** (Hacker News, 8/10) - Google announced Gemini Transcribe, a speech‑to‑text model that claims higher accuracy on noisy recordings and can run on standard hardware. Developers can use it to add reliable transcription to apps, especially for real‑world audio.
+- **[New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)** (Google AI Blog, 7/10) - Google updated its SynthID Detector so it can verify content that includes C2PA (Content Credentials) metadata, and released a Verify AI API to let developers call the detector programmatically. This helps developers automatically spot AI‑generated images or videos and ensure authenticity in their apps.
+- **[Accurate, robust transcription for real-world audio](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/)** (Google DeepMind, 7/10) - DeepMind released a new transcription system that stays accurate even with background noise, overlapping speakers and varied accents. The code and model are open‑source, allowing engineers to integrate robust speech recognition without building it from scratch.
+
 ## 2026-12-10 17:03
 
 - **[Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)** (TechCrunch AI, 7/10) - Instinct released an AI assistant that works inside Google Messages using the RCS messaging standard, so users can chat with the bot without installing a separate app. This gives developers a ready‑made way to reach mobile users through a native messaging channel and experiment with conversational agents without building their own messaging infrastructure.
