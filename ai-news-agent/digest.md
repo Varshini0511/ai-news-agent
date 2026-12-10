@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 21:31
+
+- **[ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)** (Hacker News, 7/10) - Researchers released ZAYA1.5-8B-Diffusion, an 8-billion parameter model that scores 61.1% on SWE-bench Verified (a software engineering evaluation benchmark) with faster decoding. It provides a light, open-source model option for developers building automated AI coding agents.
+
 ## 2026-12-10 21:02
 
 - **[Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)** (Hacker News, 7/10) - Grafana released open-weight AI models fine-tuned specifically for analyzing software observability data like logs and metrics. Developers can use these models to build automated incident diagnosis and telemetry analysis into their software stacks.
