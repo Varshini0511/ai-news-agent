@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-10 13:31
+
+- **[Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** (Hacker News, 6/10) - Qwen-SVG is an open project that uses the Qwen Large Language Model (LLM) to generate Scalable Vector Graphics (SVG) directly from text prompts. This provides developers with a tool to programmatically generate resolution-independent visual assets and user interface elements.
+- **[T3 Code Nightly 0.1.16-nightly.20261210.6017 (ec48caeb7156)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261210.6017)** (T3 Code releases, 6/10) - T3 Code released a nightly update adding support for Google models and introducing visual subagent cards to display tool executions. This allows developers to inspect nested AI agent actions in real time and integrate Google models into their coding workflow.
+
 ## 2026-12-10 11:02
 
 - **[Paranormal Activity Monitor](https://www.producthunt.com/products/paranormal-activity-monitor)** (Product Hunt, 6/10) - Paranormal Activity Monitor is a new macOS developer tool designed to detect and terminate orphaned background processes left behind by AI agents. It helps developers prevent system resource leaks and unwanted battery drain when building and testing local autonomous workflows.
