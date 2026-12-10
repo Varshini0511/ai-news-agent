@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-10 01:31
+
+- **[Anthropic announces Explore, a Claude artifacts app store](https://claude.com/resources/articles/explore-artifacts)** (Hacker News, 7/10) - Anthropic announced Explore, a platform for sharing and discovering apps created using Claude Artifacts. This enables builders to publish, test, and distribute interactive web applications generated directly by Claude.
+- **[datasette-llama-server-mac 1.1.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/)** (Simon Willison, 6/10) - Simon Willison released `datasette-llama-server-mac`, a tool that packages precompiled macOS binaries for the `llama.cpp` local model server. This allows developers to spin up a local OpenAI-compatible API for open-source AI models using a single terminal command.
+- **[datasette-llama-server 0.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server/)** (Simon Willison, 6/10) - Simon Willison released `datasette-llama-server`, a Datasette plugin that integrates the `llama.cpp` HTTP server into the Datasette database ecosystem. This provides a simple way to serve open-source GGUF (GPT-Generated Unified Format) models from Hugging Face through a standard OpenAI-compatible API.
+
 ## 2026-12-10 01:02
 
 - **[Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/)** (Simon Willison, 7/10) - Simon Willison released a new plugin called datasette-llama-server that connects the Datasette data exploration tool to local models via llama.cpp. This allows developers to analyze and query structured local data using open-source Large Language Models completely offline.
