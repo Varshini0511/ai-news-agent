@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-10 08:02
+
+- **[Encore](https://www.producthunt.com/products/encore-3)** (Product Hunt, 6/10) - Backend platform Encore launched features allowing AI agents to safely deploy infrastructure directly into a developer's cloud account. This provides guardrails and cloud integration for software engineers building autonomous coding and deployment workflows.
+- **[Crew Chief](https://www.producthunt.com/products/crew-chief-2)** (Product Hunt, 6/10) - Crew Chief extends the Claude Code command-line interface to act as a orchestrator that selects the optimal LLM for individual subtasks. This allows developers to optimize API costs and code quality by automatically routing specialized jobs to different models.
+
 ## 2026-12-10 05:31
 
 - **[Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference](https://arxiv.org/abs/2612.13878)** (arXiv cs.AI, 7/10) - Myla is a software stack that lets older GPUs run modern mixture‑of‑experts (MoE) models efficiently. Teams with legacy hardware can run large language models without buying new servers.
