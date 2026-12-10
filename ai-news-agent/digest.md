@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 01:02
+
+- **[Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/)** (Simon Willison, 7/10) - Simon Willison released a new plugin called datasette-llama-server that connects the Datasette data exploration tool to local models via llama.cpp. This allows developers to analyze and query structured local data using open-source Large Language Models completely offline.
+
 ## 2026-12-09 23:03
 
 - **[Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)** (Google AI Blog, 7/10) - Google announced that its new Ultra subscription lets developers use the Gemini 4 model inside supported coding assistants such as Amp Code, Vercel fx, Hermes Agent, OpenClaw and OpenCode. This gives engineers direct access to the latest language model for code generation, which can speed up development and reduce the need to switch services.
