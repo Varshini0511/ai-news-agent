@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-10 04:23
+
+- **[rust-v0.177.0-alpha.5](https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5)** (OpenAI Codex releases, 8/10) - OpenAI released version 0.177.0‑alpha.5 of the Codex model specialized for Rust code generation. The update improves the model’s ability to write correct Rust syntax and understand language‑specific patterns, helping developers get more accurate AI‑assisted code suggestions.
+- **[Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications](https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/)** (Microsoft AI / Azure, 7/10) - Developers building AI services on Azure can now use the new storage options to keep model data close to compute resources, improving performance and lowering cost for data‑intensive tasks.
+
 ## 2026-12-10 01:31
 
 - **[Anthropic announces Explore, a Claude artifacts app store](https://claude.com/resources/articles/explore-artifacts)** (Hacker News, 7/10) - Anthropic announced Explore, a platform for sharing and discovering apps created using Claude Artifacts. This enables builders to publish, test, and distribute interactive web applications generated directly by Claude.
