@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 22:01
+
+- **[Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](https://latent.space/p/lovable/)** (Latent Space, 6/10) - Latent Space published a technical interview with the CTO of Lovable detailing the engineering behind their AI code generation platform. It offers practical insights into orchestrating multiple coding agents, evaluating generated software, and building reliable AI-driven development workflows.
+
 ## 2026-12-10 21:31
 
 - **[ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion)** (Hacker News, 7/10) - Researchers released ZAYA1.5-8B-Diffusion, an 8-billion parameter model that scores 61.1% on SWE-bench Verified (a software engineering evaluation benchmark) with faster decoding. It provides a light, open-source model option for developers building automated AI coding agents.
