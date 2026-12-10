@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 14:02
+
+- **[Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double](https://latent.space/p/decision-models-security/)** (Latent Space, 7/10) - Latent Space evaluated decision models like Google's Gemini on their ability to detect and block malicious tool calls in AI agents. This gives developers practical benchmark data for choosing guardrail models to secure agentic workflows against prompt injection attacks.
+
 ## 2026-12-10 13:31
 
 - **[Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** (Hacker News, 6/10) - Qwen-SVG is an open project that uses the Qwen Large Language Model (LLM) to generate Scalable Vector Graphics (SVG) directly from text prompts. This provides developers with a tool to programmatically generate resolution-independent visual assets and user interface elements.
