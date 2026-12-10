@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 18:01
+
+- **[Google Fixed Your Antigravity Sub (Kinda)](https://www.youtube.com/watch?v=2cVnzx6ztJo)** (Theo (t3.gg) YouTube, 8/10) - Google announced that third‑party coding tools and AI agents can now call Gemini’s sub‑model APIs, giving them direct access to the model’s capabilities. This lets developers embed Gemini’s language model into their own products without building a separate service, simplifying agent creation and reducing latency.
+
 ## 2026-12-10 17:31
 
 - **[Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)** (Hacker News, 8/10) - Google announced Gemini Transcribe, a speech‑to‑text model that claims higher accuracy on noisy recordings and can run on standard hardware. Developers can use it to add reliable transcription to apps, especially for real‑world audio.
