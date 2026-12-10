@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-10 17:03
+
+- **[Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)** (TechCrunch AI, 7/10) - Instinct released an AI assistant that works inside Google Messages using the RCS messaging standard, so users can chat with the bot without installing a separate app. This gives developers a ready‑made way to reach mobile users through a native messaging channel and experiment with conversational agents without building their own messaging infrastructure.
+
 ## 2026-12-10 16:31
 
 - **[Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech)** (Hugging Face, 6/10) - Hugging Face reported that the startup Color used open‑source models to speed up its beta product and shared the model files and prompts publicly. Builders can reuse those same models and scripts to add image‑generation or similar features to their own services.
