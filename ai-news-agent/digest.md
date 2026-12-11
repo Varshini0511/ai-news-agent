@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 09:32
+
+- **[Lumo Code](https://www.producthunt.com/products/proton-2)** (Product Hunt, 6/10) - Lumo Code launched as a terminal-based AI coding assistant designed for offline, privacy-focused code generation. It is useful for developers who want AI assistance directly in their command line without sending proprietary code to cloud services.
+
 ## 2026-12-11 09:02
 
 - **[T3 Code Nightly 0.1.16-nightly.20261211.6055 (24a511903371)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261211.6055)** (T3 Code releases, 6/10) - The T3 Code tool added gate scripts that run local code checks before executing scheduled background tasks. This allows developers to prevent unnecessary API token usage when setting up automated LLM agent tasks.
