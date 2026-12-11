@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 15:34
+
+- **[T3 Code Nightly 0.1.16-nightly.20261211.6068 (98a435d24258)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261211.6068)** (T3 Code releases, 6/10) - The T3 Code tool released a nightly build featuring automated agent thread notifications and quick pull request approvals. This is useful for AI engineers who need to monitor background agent workflows and manage automated code changes.
+
 ## 2026-12-11 13:32
 
 - **[Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2)** (Hugging Face, 7/10) - Hugging Face published an empirical study analyzing when multi-agent communication architectures actually improve task performance compared to single-agent setups. This helps developers design efficient agent workflows by avoiding unnecessary inter-agent chatter that increases latency and API costs.
