@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 23:01
+
+- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 7/10) - A research paper demonstrates using evolution strategies to fine-tune large language models (LLMs) at scale without traditional gradient calculations. This offers developers an alternative optimization method for complex AI tasks where standard reinforcement learning is difficult to implement.
+
 ## 2026-12-11 22:01
 
 - **[T3 Code Nightly 0.1.16-nightly.20261211.6081 (a24bb3dee8a3)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261211.6081)** (T3 Code releases, 7/10) - The T3 Code nightly 0.1.16 release adds a keyboard shortcut for citing AI‑generated text, shows when a delegated child thread needs a response, and lets users import Claude chat sessions as code. These upgrades make it easier for developers to integrate AI assistance into their coding workflow.
