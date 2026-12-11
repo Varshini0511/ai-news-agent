@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 12:31
+
+- **[OpenFace – a permanent archive for open-source AI models](https://openface.co/)** (Hacker News, 6/10) - OpenFace launched as a permanent archiving platform for open-source AI model weights and code. It helps developers ensure their application dependencies remain reproducible even if original host repositories go offline.
+
 ## 2026-12-11 11:32
 
 - **[Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream)** (Hugging Face, 6/10) - Hugging Face released a feature that enables petabyte-scale streaming data transfers directly from Amazon Web Services (AWS) S3 to Hugging Face Buckets. This allows developers managing massive training datasets or model weights to move data quickly without building custom transfer infrastructure.
