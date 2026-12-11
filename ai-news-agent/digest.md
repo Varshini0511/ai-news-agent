@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 19:02
+
+- **[We May Not Need Backpropagation to Fine-Tune LLMs Anymore](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - A Hacker News discussion examining methods to fine-tune Large Language Models (LLMs) without using traditional backpropagation. This is useful for developers researching lower-memory or alternative ways to adapt models on modern hardware.
+
 ## 2026-12-11 18:02
 
 - **[How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)** (OpenAI Blog, 6/10) - Mozilla utilized an OpenAI security-focused model to automatically identify 146 vulnerabilities in the Firefox codebase over three weeks. This provides a practical case study for developers looking to integrate large language models into automated code auditing and testing pipelines.
