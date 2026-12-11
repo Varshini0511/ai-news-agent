@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 01:01
+
+- **[Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)** (Hacker News, 7/10) - Artex is an AI‑driven autonomous penetration‑testing system that can scan codebases and live services for security flaws without human direction. It can be added to CI/CD pipelines, giving developers an automated way to catch vulnerabilities early in the development process.
+
 ## 2026-12-11 00:01
 
 - **[sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/)** (Simon Willison, 6/10) - Simon Willison added migration support to sqlite-utils version 4 and released a video showing how to use it. This lets you apply database schema changes in a repeatable way, which is handy for small projects or scripts that use SQLite.
