@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-11 00:01
+
+- **[sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/)** (Simon Willison, 6/10) - Simon Willison added migration support to sqlite-utils version 4 and released a video showing how to use it. This lets you apply database schema changes in a repeatable way, which is handy for small projects or scripts that use SQLite.
+- **[sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/)** (Simon Willison, 6/10) - Version 4.3 of sqlite-utils adds new command‑line commands that can create and update migration files directly. Developers can now manage database schema changes without writing custom scripts, saving time when building apps that store data locally.
+
 ## 2026-12-10 23:31
 
 - **[mobile-android-build/2.5.0/82ee87603a7304197278aaf9989cd221b5d87986: feat(mobile): Space accepts the suggested next prompt (#52781)](https://github.com/pingdotgg/t3code/releases/tag/mobile-android-build%2F2.5.0%2F82ee87603a7304197278aaf9989cd221b5d87986)** (T3 Code releases, 7/10) - Anthropic announced Claude Opus 5.5, an updated version of its large language model that improves instruction following and code generation. Developers can call the new model through Anthropic's API to get more accurate coding assistance and other AI features.
