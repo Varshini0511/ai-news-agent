@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-11 22:01
+
+- **[T3 Code Nightly 0.1.16-nightly.20261211.6081 (a24bb3dee8a3)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261211.6081)** (T3 Code releases, 7/10) - The T3 Code nightly 0.1.16 release adds a keyboard shortcut for citing AI‑generated text, shows when a delegated child thread needs a response, and lets users import Claude chat sessions as code. These upgrades make it easier for developers to integrate AI assistance into their coding workflow.
+- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - A new research paper shows how to fine‑tune large language models using evolution strategies instead of reinforcement learning. This gives developers a simpler, potentially cheaper way to improve model behavior without designing complex reward functions.
+
 ## 2026-12-11 21:31
 
 - **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - Researchers published work on using evolution strategies as an alternative to standard reinforcement learning for fine-tuning Large Language Models (LLMs). This offers developers a novel optimization approach for model alignment that avoids some of the stability issues common in traditional reward-model training.
