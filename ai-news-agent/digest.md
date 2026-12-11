@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 19:31
+
+- **[We May Not Need Backpropagation to Fine-Tune LLMs Anymore](https://arxiv.org/abs/2509.24372)** (Hacker News, 7/10) - New research explores alternative techniques to fine-tune Large Language Models (LLMs) without relying on traditional, memory-heavy backpropagation. This is useful for builders because it could drastically lower the hardware and GPU memory required to customize models.
+
 ## 2026-12-11 19:02
 
 - **[We May Not Need Backpropagation to Fine-Tune LLMs Anymore](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - A Hacker News discussion examining methods to fine-tune Large Language Models (LLMs) without using traditional backpropagation. This is useful for developers researching lower-memory or alternative ways to adapt models on modern hardware.
