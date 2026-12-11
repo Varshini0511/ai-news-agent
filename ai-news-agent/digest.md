@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-11 06:02
+
+- **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631)** (arXiv cs.AI, 8/10) - Qwen‑SVG is a new multimodal model that generates images, video, and audio from text by representing all outputs as code. It lets developers build apps that produce rich media without handling separate generation pipelines.
+- **[VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation](https://arxiv.org/abs/2612.15841)** (arXiv cs.AI, 7/10) - VeriTune fine‑tunes large language models to generate synthesizable RTL (register‑transfer‑level) code, using hardware synthesis feedback as a preference signal. Chip designers can use it to turn natural‑language specs into compile‑ready hardware designs.
+- **[MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning](https://arxiv.org/abs/2612.15968)** (arXiv cs.AI, 6/10) - The paper introduces Memory‑Guided Error Momentum, a method that tweaks prompts while a model is running to improve performance on tasks that need very long inputs. This helps developers who build applications that feed large documents to language models, making the models give more accurate answers without retraining.
+
 ## 2026-12-11 03:31
 
 - **[rust-v0.176.1](https://github.com/openai/codex/releases/tag/rust-v0.176.1)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.176.1, a code‑generation model specifically fine‑tuned for the Rust language. It provides Rust auto‑completion and code suggestions, making it faster and easier for developers to write correct Rust code.
