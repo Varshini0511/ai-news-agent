@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-11 23:31
+
+- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - Researchers demonstrated using evolution strategies as a scalable alternative to reinforcement learning for fine-tuning Large Language Models (LLMs). This provides engineers training custom models with an alternative optimization technique that avoids the complexity of traditional feedback loops.
+- **[Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)** (The Verge AI, 6/10) - Google updated its SynthID Detector tool to inspect C2PA (Coalition for Content Provenance and Authenticity) metadata alongside invisible watermarks. This helps developers building content moderation pipelines accurately identify AI-generated media using standardized metadata.
+
 ## 2026-12-11 23:01
 
 - **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 7/10) - A research paper demonstrates using evolution strategies to fine-tune large language models (LLMs) at scale without traditional gradient calculations. This offers developers an alternative optimization method for complex AI tasks where standard reinforcement learning is difficult to implement.
