@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-11 08:31
+
+- **[Koyal TTS by Plivo](https://www.producthunt.com/products/plivo)** (Product Hunt, 7/10) - Plivo introduced Koyal TTS, a text-to-speech API delivering under 200 milliseconds of latency across more than 14 native languages. It helps developers building real-time voice agents achieve human-like response speeds without noticeable audio delay.
+- **[Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/)** (Simon Willison, 6/10) - Critical unpatched security vulnerabilities were discovered in orjson, a high-performance Python JSON parsing library commonly used in AI backends. Developers handling untrusted input, such as raw model outputs or webhooks, should temporarily migrate to alternative JSON parsers to prevent potential exploits.
+
 ## 2026-12-11 08:02
 
 - **[New offer: GitHub Education pack](https://education.github.com/pack)** (GitHub Education pack, 8/10) - Camber is offering a free Student plan for its AI coding agent, which includes 40 compute hours, 50 GB storage, and 50 agent messages per month. Enrolled students can get this offer for as long as they remain enrolled.
