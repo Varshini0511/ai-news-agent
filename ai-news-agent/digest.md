@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 20:31
+
+- **[We May Not Need Backpropagation to Fine-Tune LLMs Anymore](https://arxiv.org/abs/2509.24372)** (Hacker News, 7/10) - A new technique lets developers adapt large language models without using backpropagation, the usual gradient‑based training method. This could make fine‑tuning cheaper and faster for engineers building custom AI assistants.
+
 ## 2026-12-11 20:01
 
 - **[Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)** (OpenAI Blog, 9/10) - OpenAI announced a new model called GPT‑6.3 Astra, a Generative Pre‑trained Transformer designed for very hard tasks. It offers higher accuracy, so developers can get better results without extra prompting.
