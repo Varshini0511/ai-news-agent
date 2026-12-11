@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-11 08:02
+
+- **[New offer: GitHub Education pack](https://education.github.com/pack)** (GitHub Education pack, 8/10) - Camber is offering a free Student plan for its AI coding agent, which includes 40 compute hours, 50 GB storage, and 50 agent messages per month. Enrolled students can get this offer for as long as they remain enrolled.
+- **[v2.8.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) repository released version 2.8.0, updating core reference server packages like the filesystem implementation. This provides developers building AI agents with updated reference code to securely connect LLMs (Large Language Models) to local file systems and memory stores.
+- **[frugl](https://www.producthunt.com/products/frugl-3)** (Product Hunt, 6/10) - Frugl is a developer tool that enables full parameter fine-tuning of 1-billion parameter language models locally on consumer Apple Silicon hardware. It allows engineers to adapt small LLMs (Large Language Models) to specific tasks without needing expensive cloud GPUs (Graphics Processing Units).
+- **[Qwen-SVG](https://www.producthunt.com/products/qwen4-max-preview)** (Product Hunt, 6/10) - Qwen-SVG leverages open-source multimodal models to generate vector graphics code directly from prompts. It helps developers programmatically create resolution-independent visual elements using code output from AI models.
+
 ## 2026-12-11 07:01
 
 - **[How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)** (Hacker News, 7/10) - A step‑by‑step guide showed how to generate authentic‑looking pixel‑art sprites and backgrounds using text‑to‑image AI models, then integrate them into a game engine. This lets developers prototype visual assets quickly without hiring an artist, speeding up small‑scale game projects.
