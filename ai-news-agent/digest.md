@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 10:01
+
+- **[Superintendent](https://www.producthunt.com/products/superintendent-app)** (Product Hunt, 6/10) - Superintendent is a new desktop application that integrates AI assistance to query local CSV files and relational databases. It helps developers quickly inspect and transform data using natural language instead of writing manual SQL (Structured Query Language) queries.
+
 ## 2026-12-11 09:32
 
 - **[Lumo Code](https://www.producthunt.com/products/proton-2)** (Product Hunt, 6/10) - Lumo Code launched as a terminal-based AI coding assistant designed for offline, privacy-focused code generation. It is useful for developers who want AI assistance directly in their command line without sending proprietary code to cloud services.
