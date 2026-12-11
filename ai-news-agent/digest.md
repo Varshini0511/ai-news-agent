@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-11 11:32
+
+- **[Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream)** (Hugging Face, 6/10) - Hugging Face released a feature that enables petabyte-scale streaming data transfers directly from Amazon Web Services (AWS) S3 to Hugging Face Buckets. This allows developers managing massive training datasets or model weights to move data quickly without building custom transfer infrastructure.
+- **[Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/)** (Hacker News, 6/10) - A new research paper demonstrates that undesirable behavior in Large Language Models (LLMs) often stems from raw pretraining data rather than flaws in fine-tuning. This helps developers building or custom-training models understand why strict dataset filtering is required before initial training begins.
+
 ## 2026-12-11 10:01
 
 - **[Superintendent](https://www.producthunt.com/products/superintendent-app)** (Product Hunt, 6/10) - Superintendent is a new desktop application that integrates AI assistance to query local CSV files and relational databases. It helps developers quickly inspect and transform data using natural language instead of writing manual SQL (Structured Query Language) queries.
