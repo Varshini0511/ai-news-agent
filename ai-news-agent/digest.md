@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 09:02
+
+- **[T3 Code Nightly 0.1.16-nightly.20261211.6055 (24a511903371)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261211.6055)** (T3 Code releases, 6/10) - The T3 Code tool added gate scripts that run local code checks before executing scheduled background tasks. This allows developers to prevent unnecessary API token usage when setting up automated LLM agent tasks.
+
 ## 2026-12-11 08:31
 
 - **[Koyal TTS by Plivo](https://www.producthunt.com/products/plivo)** (Product Hunt, 7/10) - Plivo introduced Koyal TTS, a text-to-speech API delivering under 200 milliseconds of latency across more than 14 native languages. It helps developers building real-time voice agents achieve human-like response speeds without noticeable audio delay.
