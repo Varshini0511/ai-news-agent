@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 07:01
+
+- **[How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)** (Hacker News, 7/10) - A step‑by‑step guide showed how to generate authentic‑looking pixel‑art sprites and backgrounds using text‑to‑image AI models, then integrate them into a game engine. This lets developers prototype visual assets quickly without hiring an artist, speeding up small‑scale game projects.
+
 ## 2026-12-11 06:02
 
 - **[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631)** (arXiv cs.AI, 8/10) - Qwen‑SVG is a new multimodal model that generates images, video, and audio from text by representing all outputs as code. It lets developers build apps that produce rich media without handling separate generation pipelines.
