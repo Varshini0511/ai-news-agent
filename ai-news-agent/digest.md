@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 13:32
+
+- **[Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2)** (Hugging Face, 7/10) - Hugging Face published an empirical study analyzing when multi-agent communication architectures actually improve task performance compared to single-agent setups. This helps developers design efficient agent workflows by avoiding unnecessary inter-agent chatter that increases latency and API costs.
+
 ## 2026-12-11 12:31
 
 - **[OpenFace – a permanent archive for open-source AI models](https://openface.co/)** (Hacker News, 6/10) - OpenFace launched as a permanent archiving platform for open-source AI model weights and code. It helps developers ensure their application dependencies remain reproducible even if original host repositories go offline.
