@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 18:02
+
+- **[How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)** (OpenAI Blog, 6/10) - Mozilla utilized an OpenAI security-focused model to automatically identify 146 vulnerabilities in the Firefox codebase over three weeks. This provides a practical case study for developers looking to integrate large language models into automated code auditing and testing pipelines.
+
 ## 2026-12-11 15:34
 
 - **[T3 Code Nightly 0.1.16-nightly.20261211.6068 (98a435d24258)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261211.6068)** (T3 Code releases, 6/10) - The T3 Code tool released a nightly build featuring automated agent thread notifications and quick pull request approvals. This is useful for AI engineers who need to monitor background agent workflows and manage automated code changes.
