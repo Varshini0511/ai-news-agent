@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 03:01
+
+- **[rust-v0.177.1](https://github.com/openai/codex/releases/tag/rust-v0.177.1)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.177.1 of the Rust bindings for Codex, updating the library and fixing bugs. This lets developers who write Rust programs call the Codex code‑completion model more reliably, reducing integration work.
+
 ## 2026-12-11 02:01
 
 - **[rust-v0.178.0-alpha.3](https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.178.0‑alpha.3 of its Codex client library for the Rust programming language. The update adds bug fixes and small performance tweaks, so Rust developers can call Codex more reliably when generating code.
