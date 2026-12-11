@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-11 20:01
+
+- **[Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)** (OpenAI Blog, 9/10) - OpenAI announced a new model called GPT‑6.3 Astra, a Generative Pre‑trained Transformer designed for very hard tasks. It offers higher accuracy, so developers can get better results without extra prompting.
+- **[v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)** (Claude Code releases, 6/10) - Anthropic released Claude Code version 2.1.346, adding a setting that lets sandboxed commands create or clone git repositories on macOS. This makes automated code generation that works with a project’s repository easier to use.
+- **[rust-v0.177.2](https://github.com/openai/codex/releases/tag/rust-v0.177.2)** (OpenAI Codex releases, 6/10) - OpenAI updated its Codex Rust client library to version 0.177.2. The update adds compatibility with the latest Rust compiler, helping Rust developers embed code‑completion features in their tools.
+
 ## 2026-12-11 19:31
 
 - **[We May Not Need Backpropagation to Fine-Tune LLMs Anymore](https://arxiv.org/abs/2509.24372)** (Hacker News, 7/10) - New research explores alternative techniques to fine-tune Large Language Models (LLMs) without relying on traditional, memory-heavy backpropagation. This is useful for builders because it could drastically lower the hardware and GPU memory required to customize models.
