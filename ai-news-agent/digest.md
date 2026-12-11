@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-11 03:31
+
+- **[rust-v0.176.1](https://github.com/openai/codex/releases/tag/rust-v0.176.1)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.176.1, a code‑generation model specifically fine‑tuned for the Rust language. It provides Rust auto‑completion and code suggestions, making it faster and easier for developers to write correct Rust code.
+
 ## 2026-12-11 03:01
 
 - **[rust-v0.177.1](https://github.com/openai/codex/releases/tag/rust-v0.177.1)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.177.1 of the Rust bindings for Codex, updating the library and fixing bugs. This lets developers who write Rust programs call the Codex code‑completion model more reliably, reducing integration work.
