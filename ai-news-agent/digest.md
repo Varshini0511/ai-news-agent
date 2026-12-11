@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-11 02:01
+
+- **[rust-v0.178.0-alpha.3](https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.178.0‑alpha.3 of its Codex client library for the Rust programming language. The update adds bug fixes and small performance tweaks, so Rust developers can call Codex more reliably when generating code.
+- **[Release v0.75.0-nightly.20261211.g3b93d2ada](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada)** (Gemini CLI releases, 6/10) - Google released a nightly build of the Gemini command‑line tool, version 0.75.0, with fixes for error reporting, path handling, and Git safety checks. These changes make the CLI more stable for developers who run Gemini locally in their workflows.
+
 ## 2026-12-11 01:01
 
 - **[Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX)** (Hacker News, 7/10) - Artex is an AI‑driven autonomous penetration‑testing system that can scan codebases and live services for security flaws without human direction. It can be added to CI/CD pipelines, giving developers an automated way to catch vulnerabilities early in the development process.
