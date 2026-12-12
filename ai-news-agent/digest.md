@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-12 03:31
+
+- **[T3 Code Nightly 0.1.16-nightly.20261212.6091 (59f7df5494f4)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261212.6091)** (T3 Code releases, 7/10) - The T3 Code nightly build 0.1.16 adds pop‑out workspaces, integrated terminal search, and other UI tweaks, letting you view files, diffs and a terminal side‑by‑side. These enhancements make it easier for developers to edit, run, and debug code when building AI‑powered applications.
+
 ## 2026-12-12 03:01
 
 - **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - A recent paper demonstrates using evolution strategies, a type of population‑based optimization, to fine‑tune large language models instead of the usual reinforcement‑learning‑from‑human‑feedback. The approach can improve model performance without needing large amounts of labeled feedback, offering a new tool for developers who want to adapt models to niche domains.
