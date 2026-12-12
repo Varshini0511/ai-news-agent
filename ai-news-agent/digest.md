@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-12 23:01
+
+- **[T3 Code Nightly 0.1.17-nightly.20261212.6133 (12b85feed0ca)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261212.6133)** (T3 Code releases, 7/10) - T3 Code shipped a nightly build that automatically runs Claude, the Anthropic coding model, inside Chrome without extra launch flags and adds support for more parallel Codex sub‑agents. This lets developers invoke Claude for code help straight from the browser and scale larger workflows with less configuration.
+
 ## 2026-12-12 22:01
 
 - **[Claude Ultra Plan now only 10x Pro](https://claude.com/pricing)** (Hacker News, 7/10) - Anthropic announced that the Claude Ultra subscription is now priced at ten times the cost of the Pro tier, effectively ending the ultra‑high‑capacity plan. Builders who use Claude need to adjust their budgets or switch to the cheaper Pro tier.
