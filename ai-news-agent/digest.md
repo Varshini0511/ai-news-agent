@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-12 12:31
+
+- **[T3 Code v0.1.16](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16)** (T3 Code releases, 6/10) - The open-source AI coding environment T3 Code released version 0.1.16, introducing detachable thread windows and a dedicated panel for tracking subagents. This update provides developers using AI coding tools better organization and visibility when orchestrating complex, multi-task agent workflows.
+
 ## 2026-12-12 10:01
 
 - **[T3 Code Nightly 0.1.16-nightly.20261212.6106 (64fe9a63cd58)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261212.6106)** (T3 Code releases, 6/10) - T3 Code released a new nightly build (v0.1.16) that adds the ability to quote lines directly from the file viewer and to reorder queued messages before they run, plus a shortcut to stop a turn with Esc. These features make it easier to edit code snippets and control multi‑step interactions, helping developers build and debug AI‑driven coding assistants more efficiently.
