@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-12 04:01
+
+- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 7/10) - Researchers released a paper showing how to fine‑tune large language models using evolution strategies, an optimization method that works without reward models. This gives developers a new, potentially cheaper way to adapt models when reinforcement learning is difficult to set up.
+- **[T3 Code Nightly 0.1.16-nightly.20261212.6093 (59f7df5494f4)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261212.6093)** (T3 Code releases, 6/10) - The T3 Code project published its nightly build v0.1.16, which adds updated language‑server features and fixes bugs in its AI‑assisted coding extensions. Upgrading lets developers use the latest auto‑completion and refactoring improvements powered by the tool’s model.
+
 ## 2026-12-12 03:33
 
 - **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - A new paper shows how to fine‑tune large language models using evolution strategies, a type of optimization that does not need reward models like reinforcement learning. This approach could let engineers improve model behavior with less engineering effort and potentially lower compute costs.
