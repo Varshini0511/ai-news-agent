@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-12 10:01
+
+- **[T3 Code Nightly 0.1.16-nightly.20261212.6106 (64fe9a63cd58)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16-nightly.20261212.6106)** (T3 Code releases, 6/10) - T3 Code released a new nightly build (v0.1.16) that adds the ability to quote lines directly from the file viewer and to reorder queued messages before they run, plus a shortcut to stop a turn with Esc. These features make it easier to edit code snippets and control multi‑step interactions, helping developers build and debug AI‑driven coding assistants more efficiently.
+
 ## 2026-12-12 05:31
 
 - **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - This technical article explores using Evolution Strategies (ES), a gradient-free optimization method, to fine-tune Large Language Models (LLMs) as an alternative to traditional reinforcement learning. It gives developers another approach to optimize custom models on complex tasks where standard gradient-based training struggles.
