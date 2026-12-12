@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-12 22:01
+
+- **[Claude Ultra Plan now only 10x Pro](https://claude.com/pricing)** (Hacker News, 7/10) - Anthropic announced that the Claude Ultra subscription is now priced at ten times the cost of the Pro tier, effectively ending the ultra‑high‑capacity plan. Builders who use Claude need to adjust their budgets or switch to the cheaper Pro tier.
+
 ## 2026-12-12 12:31
 
 - **[T3 Code v0.1.16](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16)** (T3 Code releases, 6/10) - The open-source AI coding environment T3 Code released version 0.1.16, introducing detachable thread windows and a dedicated panel for tracking subagents. This update provides developers using AI coding tools better organization and visibility when orchestrating complex, multi-task agent workflows.
