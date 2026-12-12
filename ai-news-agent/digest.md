@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-12 01:31
+
+- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - A new research article describes using evolution strategies—a type of optimization algorithm—to fine‑tune large language models without reinforcement learning. This approach could let engineers improve model behavior with fewer data labeling steps and lower compute cost.
+- **[Release v0.75.0-nightly.20261212.g2ecf9dce4](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4)** (Gemini CLI releases, 6/10) - Google released version 0.75.0 of the Gemini command‑line interface, fixing several bugs around streaming responses and handling of agent markdown files. The fixes make it easier for developers to run Gemini‑based agents locally and integrate them into automation pipelines.
+
 ## 2026-12-12 01:02
 
 - **[datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/)** (Simon Willison, 6/10) - Simon Willison released version 3.2a0 of datasette-graphql, adding optional integration with Datasette Agent. This provides AI agents with dedicated tools to automatically compose and test GraphQL database queries.
