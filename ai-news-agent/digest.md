@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-12 05:01
+
+- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 8/10) - Researchers published a technique that applies evolution strategies—a kind of optimization—to fine‑tune large language models without using reinforcement learning. This can let engineers improve models when designing reward functions is difficult, potentially saving compute and time.
+- **[TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/)** (Hacker News, 7/10) - TensorFlow announced it will enter maintenance mode, so only bug fixes will be released and no new features will be added. Developers can still run existing TensorFlow code, but should evaluate newer frameworks for future projects.
+
 ## 2026-12-12 04:31
 
 - **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - A technical article explores using evolution strategies to fine-tune Large Language Models (LLMs) as an alternative to traditional reinforcement learning. This approach offers developers a potentially simpler, gradient-free method to optimize custom models at scale.
