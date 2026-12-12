@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-12 01:02
+
+- **[datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/)** (Simon Willison, 6/10) - Simon Willison released version 3.2a0 of datasette-graphql, adding optional integration with Datasette Agent. This provides AI agents with dedicated tools to automatically compose and test GraphQL database queries.
+- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - This post highlights research on using Evolution Strategies (ES) as an alternative to traditional Reinforcement Learning (RL) for fine-tuning large language models. It gives developers building custom models another technique for optimization and alignment that avoids complex gradient calculations.
+
 ## 2026-12-12 00:31
 
 - **[Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)** (Simon Willison, 6/10) - Simon Willison updated the datasette-graphql plugin to enable querying SQLite databases via GraphQL using an AI agent. This provides a practical pattern for building AI agents that can auto-generate and execute structured database queries.
