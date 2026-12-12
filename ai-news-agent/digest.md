@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-12 03:01
+
+- **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - A recent paper demonstrates using evolution strategies, a type of population‑based optimization, to fine‑tune large language models instead of the usual reinforcement‑learning‑from‑human‑feedback. The approach can improve model performance without needing large amounts of labeled feedback, offering a new tool for developers who want to adapt models to niche domains.
+
 ## 2026-12-12 02:31
 
 - **[Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372)** (Hacker News, 6/10) - Researchers demonstrated a scalable approach using evolution strategies to fine-tune Large Language Models (LLMs) without traditional reinforcement learning. This provides developers with an alternative optimization method to fine-tune model behavior using non-differentiable reward functions.
