@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-13 19:31
+
+- **[AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud)** (Hacker News, 6/10) - Security researchers identified an active malicious campaign named AI Hulud that specifically targets AI agent runtimes and context pipelines. It is useful for developers to understand these attack vectors so they can properly sanitize inputs and secure their autonomous agent workflows.
+
 ## 2026-12-13 18:31
 
 - **[T3 Code Nightly 0.1.17-nightly.20261213.6171 (39f58555b65f)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261213.6171)** (T3 Code releases, 6/10) - T3 Code released a nightly update that lets developers steer Claude prompts mid-execution without waiting for long commands to finish. This improves developer productivity when using AI coding assistants on complex terminal tasks.
