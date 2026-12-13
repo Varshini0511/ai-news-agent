@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-13 05:31
+
+- **[T3 Code Nightly 0.1.17-nightly.20261213.6145 (4686cc9ca941)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261213.6145)** (T3 Code releases, 7/10) - T3 Code released a nightly build (v0.1.17) that adds support for sending MP3, M4A, Ogg and audio‑only WebM files to Codex models, and introduces pinch‑to‑zoom on trackpads for image previews while fixing a worktree setup issue. This lets developers feed audio recordings directly to Codex for code suggestions and improves the interface for reviewing images, making AI‑assisted coding smoother.
+
 ## 2026-12-13 01:31
 
 - **[Release v0.75.0-nightly.20261213.g2ecf9dce4](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4)** (Gemini CLI releases, 7/10) - Google released Gemini CLI version 0.75.0‑nightly, adding streaming response support and smoother authentication for the Gemini model API. The update makes it simpler to call Gemini from scripts and integrate the model into automation or tooling pipelines.
