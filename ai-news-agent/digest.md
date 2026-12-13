@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-13 01:31
+
+- **[Release v0.75.0-nightly.20261213.g2ecf9dce4](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4)** (Gemini CLI releases, 7/10) - Google released Gemini CLI version 0.75.0‑nightly, adding streaming response support and smoother authentication for the Gemini model API. The update makes it simpler to call Gemini from scripts and integrate the model into automation or tooling pipelines.
+
 ## 2026-12-12 23:01
 
 - **[T3 Code Nightly 0.1.17-nightly.20261212.6133 (12b85feed0ca)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261212.6133)** (T3 Code releases, 7/10) - T3 Code shipped a nightly build that automatically runs Claude, the Anthropic coding model, inside Chrome without extra launch flags and adds support for more parallel Codex sub‑agents. This lets developers invoke Claude for code help straight from the browser and scale larger workflows with less configuration.
