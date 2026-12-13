@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-13 18:31
+
+- **[T3 Code Nightly 0.1.17-nightly.20261213.6171 (39f58555b65f)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261213.6171)** (T3 Code releases, 6/10) - T3 Code released a nightly update that lets developers steer Claude prompts mid-execution without waiting for long commands to finish. This improves developer productivity when using AI coding assistants on complex terminal tasks.
+
 ## 2026-12-13 16:01
 
 - **[Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)** (Hacker News, 6/10) - The discussion explains a way to create deterministic BitTorrent infohashes for open‑weight model files, letting the same model always produce the same torrent identifier. This makes it easier for developers to share, cache, and verify exact model versions using peer‑to‑peer distribution.
