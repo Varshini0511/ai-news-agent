@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-13 10:01
+
+- **[Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash)** (Hacker News, 6/10) - Ace Music V1 Flash released a local text‑to‑song model that runs with open weights, letting you generate music from prompts on your own machine. This lets developers experiment with audio generation without needing cloud APIs or paying for usage.
+
 ## 2026-12-13 05:31
 
 - **[T3 Code Nightly 0.1.17-nightly.20261213.6145 (4686cc9ca941)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261213.6145)** (T3 Code releases, 7/10) - T3 Code released a nightly build (v0.1.17) that adds support for sending MP3, M4A, Ogg and audio‑only WebM files to Codex models, and introduces pinch‑to‑zoom on trackpads for image previews while fixing a worktree setup issue. This lets developers feed audio recordings directly to Codex for code suggestions and improves the interface for reviewing images, making AI‑assisted coding smoother.
