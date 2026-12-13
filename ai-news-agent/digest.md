@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-13 16:01
+
+- **[Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)** (Hacker News, 6/10) - The discussion explains a way to create deterministic BitTorrent infohashes for open‑weight model files, letting the same model always produce the same torrent identifier. This makes it easier for developers to share, cache, and verify exact model versions using peer‑to‑peer distribution.
+
 ## 2026-12-13 12:03
 
 - **[T3 Code Nightly 0.1.17-nightly.20261213.6158 (96c6ba208955)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261213.6158)** (T3 Code releases, 7/10) - T3 Code published a new nightly build (v0.1.17) that adds cross‑machine worktree support, letting agents hand off tasks to linked environments without manually pulling Git references. This makes it easier for developers to build AI agents that work across multiple code bases or machines, speeding up automated coding workflows.
