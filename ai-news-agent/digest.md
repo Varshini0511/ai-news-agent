@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-14 15:02
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1 Flash, a new language model that can process up to 12,000 tokens and runs noticeably faster than the prior version. Developers can use it to build cheaper, higher‑throughput chat or text‑analysis applications.
+
 ## 2026-12-14 14:32
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek announced the v4.1‑Flash model, a lightweight version of its latest large language model that runs up to twice as fast while keeping most of the original accuracy. Developers can use it to build chatbots, code assistants, or any AI service that needs low‑latency responses without paying for high‑end GPU hardware.
