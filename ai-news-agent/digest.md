@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-14 01:01
+
+- **[T3 Code Nightly 0.1.17-nightly.20261214.6183 (9399eccfe407)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261214.6183)** (T3 Code releases, 6/10) - The T3 Code nightly build 0.1.17 adds a feature that logs "thinking" token usage separately from normal output. This helps developers of AI‑assisted coding tools track and optimise the cost and efficiency of language‑model reasoning steps.
+
 ## 2026-12-14 00:31
 
 - **[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)** (Simon Willison, 7/10) - Simon Willison updated the open-source command line tool shot-scraper to let users programmatically record videos of automated browser interactions. This enables AI agents to create video recordings of their web tasks, making it easier for developers to debug and audit agent actions.
