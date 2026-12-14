@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-14 14:32
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek announced the v4.1‑Flash model, a lightweight version of its latest large language model that runs up to twice as fast while keeping most of the original accuracy. Developers can use it to build chatbots, code assistants, or any AI service that needs low‑latency responses without paying for high‑end GPU hardware.
+
 ## 2026-12-14 14:01
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 9/10) - DeepSeek released version 4.1‑Flash‑1214, a new language model that runs faster and uses fewer compute resources than its predecessor. Faster inference means you can integrate a powerful assistant into apps or services without paying for expensive cloud GPUs.
