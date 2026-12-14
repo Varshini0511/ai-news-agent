@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-14 16:03
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash, a language model tuned for faster inference. Developers can run it on modest hardware to get quick text generation without paying for large cloud instances.
+- **[Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)** (Hacker News, 7/10) - AgentJam was launched as a framework that lets an AI agent call any other public agent over the web. It simplifies building multi‑agent systems by handling the communication layer for you.
+- **[rust-v0.178.0-alpha.6](https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6)** (OpenAI Codex releases, 6/10) - OpenAI updated its Codex model for Rust to version 0.178.0‑alpha.6, adding newer language support and bug fixes. Rust programmers can now get more accurate AI‑generated code suggestions inside their IDE.
+
 ## 2026-12-14 15:32
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash‑1214, a new language model that uses flash‑attention and handles up to 12 k tokens per request. Developers can run longer prompts or conversations with lower latency, making it easier to build document‑level assistants.
