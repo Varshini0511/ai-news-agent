@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-14 17:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash, a 12‑billion‑parameter language model tuned for faster inference while keeping quality. Builders can use it for cheap, low‑latency chat or generation tasks, especially when running on modest GPU hardware.
+- **[Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)** (Hacker News, 7/10) - AgentJam launched a toolkit that lets an AI agent call any other agent exposed on the web via a simple API. This makes it easy to compose multi‑agent workflows without writing custom networking code, speeding up prototyping of complex agent systems.
+
 ## 2026-12-14 17:02
 
 - **[Google’s new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)** (TechCrunch AI, 9/10) - Google launched a new Gemini agent that combines its Gemini large model with built‑in tool use and memory, now available in the US, Canada, Australia, and South Korea. The agent can browse, summarize, and extract data, giving builders a ready‑to‑use AI assistant without building their own pipelines.
