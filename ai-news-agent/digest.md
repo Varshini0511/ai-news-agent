@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-14 20:01
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash‑1214, a new open‑source language model that runs faster and uses less memory than the previous release. Developers can experiment with a more responsive model on‑premise or in the cloud without paying for a commercial API.
+- **[OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)** (TechCrunch AI, 6/10) - OpenAI announced Skydive, a feature that lets users control their computer by speaking to OpenAI’s models. It lets engineers run commands, edit code, or browse files hands‑free, which can speed up workflows and aid accessibility.
+- **[v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)** (Claude Code releases, 6/10) - Claude Code updated to version 2.1.347, adding an /eval‑builder tool that can automatically run code‑review checks on past pull requests. This helps developers get quick, AI‑driven feedback on code quality without leaving their repository.
+
 ## 2026-12-14 19:31
 
 - **[Meet Skydive](https://openai.com/index/meet-skydive)** (OpenAI Blog, 9/10) - OpenAI launched Skydive, a feature that lets ChatGPT watch and control your Mac desktop in real time using typed or spoken commands. This lets developers automate repetitive tasks or prototype UI workflows directly from the chat interface.
