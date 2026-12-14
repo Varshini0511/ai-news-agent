@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-14 18:01
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 9/10) - DeepSeek released v4.1‑Flash‑1214, a new open‑source large language model that uses flash‑attention to run faster and cheaper on consumer GPUs. Engineers can now run a strong LLM locally with lower latency and cost, which is handy for prototyping or embedding AI in apps without paying cloud fees.
+- **[Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)** (Hacker News, 8/10) - AgentJam is a new framework that lets an AI agent call any other agent on the web via standard APIs, enabling multi‑agent collaboration and orchestration. This makes it easier to build complex agent‑based systems that can delegate tasks to specialized services without writing custom integration code.
+- **[Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)** (Hacker News, 7/10) - Grad is an open‑source post‑training stack that lets developers clean data, fine‑tune, and evaluate large language models with a few simple commands. It saves time and infrastructure by handling the whole fine‑tuning pipeline, so builders can quickly create a custom model for their product.
+
 ## 2026-12-14 17:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash, a 12‑billion‑parameter language model tuned for faster inference while keeping quality. Builders can use it for cheap, low‑latency chat or generation tasks, especially when running on modest GPU hardware.
