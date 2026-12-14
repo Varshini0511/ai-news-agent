@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-14 21:02
+
+- **[Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)** (Hacker News, 7/10) - AgentJam introduced a tool that allows AI agents to discover, authenticate, and talk to other agents across the web. This helps developers build interoperable, multi-agent workflows that span different web services.
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 6/10) - DeepSeek released a lightweight model variant titled DeepSeek-v4.1-Flash-1214. This gives developers a low-latency, open-weights option for building fast AI applications.
+
 ## 2026-12-14 20:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash‑1214, a compact language model that runs quickly on a single GPU. It lets developers add fast, low‑cost text generation to apps without needing large hardware.
