@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-14 20:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash‑1214, a compact language model that runs quickly on a single GPU. It lets developers add fast, low‑cost text generation to apps without needing large hardware.
+- **[rust-v0.179.0-alpha.2](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2)** (OpenAI Codex releases, 7/10) - OpenAI published rust‑v0.179.0‑alpha.2, an updated Rust client for the Codex coding model. The new version fixes bugs and adds support for the latest API endpoints, making it easier for Rust developers to embed code‑generation features.
+
 ## 2026-12-14 20:01
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash‑1214, a new open‑source language model that runs faster and uses less memory than the previous release. Developers can experiment with a more responsive model on‑premise or in the cloud without paying for a commercial API.
