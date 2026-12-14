@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-14 14:01
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 9/10) - DeepSeek released version 4.1‑Flash‑1214, a new language model that runs faster and uses fewer compute resources than its predecessor. Faster inference means you can integrate a powerful assistant into apps or services without paying for expensive cloud GPUs.
+- **[T3 Code Nightly 0.1.17-nightly.20261214.6214 (150eccf13a17)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261214.6214)** (T3 Code releases, 7/10) - T3 Code posted a nightly build (0.1.17) that adds automatic next‑prompt suggestions for Pi and ACP agents and lets you reopen conversation threads at the last message. These features help developers prototype multi‑turn AI agents more quickly, reducing the amount of manual prompt engineering needed.
+
 ## 2026-12-14 13:03
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash, a lightweight large language model that runs faster on consumer GPUs thanks to optimized flash attention. It lets developers experiment with a capable, open‑source model without needing expensive hardware, making it easier to prototype AI features locally.
