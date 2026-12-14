@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-14 18:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash, a new open‑source language model that runs faster and gives higher accuracy. Builders can download and run the model for free to improve the performance of their AI services.
+- **[Gemini Agent](https://gemini.google/overview/agent/)** (Hacker News, 7/10) - Google announced Gemini Agent, an API that adds autonomous reasoning capabilities to Gemini models. It lets developers create agents that can plan and act without writing extensive prompt‑engineering code.
+- **[Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)** (Hacker News, 6/10) - AgentJam launched a platform that lets an AI agent talk to any other web‑based agent through simple calls. This can simplify building multi‑agent workflows without writing custom integration code.
+- **[rust-v0.178.0-alpha.7](https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7)** (OpenAI Codex releases, 6/10) - OpenAI updated the Rust client library for Codex to version 0.178.0‑alpha.7, adding new API calls and fixing bugs. Rust developers can now more easily call Codex from their applications.
+
 ## 2026-12-14 18:01
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 9/10) - DeepSeek released v4.1‑Flash‑1214, a new open‑source large language model that uses flash‑attention to run faster and cheaper on consumer GPUs. Engineers can now run a strong LLM locally with lower latency and cost, which is handy for prototyping or embedding AI in apps without paying cloud fees.
