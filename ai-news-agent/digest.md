@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-14 15:32
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash‑1214, a new language model that uses flash‑attention and handles up to 12 k tokens per request. Developers can run longer prompts or conversations with lower latency, making it easier to build document‑level assistants.
+- **[GPUI Kit 1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0)** (Hacker News, 6/10) - GPUI Kit 1.0 is a library that simplifies building graphical user interfaces that run directly on the GPU. It lets AI developers add real‑time visual output to their apps without writing low‑level GPU code.
+
 ## 2026-12-14 15:02
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1 Flash, a new language model that can process up to 12,000 tokens and runs noticeably faster than the prior version. Developers can use it to build cheaper, higher‑throughput chat or text‑analysis applications.
