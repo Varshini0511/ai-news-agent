@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-14 21:31
+
+- **[Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)** (Hacker News, 8/10) - AgentJam launched, a framework that lets an AI agent talk to any other agent on the web via standard APIs. It simplifies building multi‑agent systems where components can exchange tasks and data automatically.
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash‑1214, a smaller, faster variant of its large language model. It lets developers run the model locally with lower latency, which is handy for edge‑or‑on‑device AI applications.
+- **[mobile-ios-build/production/2.6.1/a5bde4e101b6b4ba7fdf14cc9d854ec0d088bbaa: perf(server): skip unchanged index writes while replies stream (#54744)](https://github.com/pingdotgg/t3code/releases/tag/mobile-ios-build%2Fproduction%2F2.6.1%2Fa5bde4e101b6b4ba7fdf14cc9d854ec0d088bbaa)** (T3 Code releases, 6/10) - The T3 codebase was updated to skip writing unchanged index entries while streaming AI replies, cutting unnecessary I/O and reducing latency. This improvement helps developers deliver faster, more efficient chat‑style applications.
+
 ## 2026-12-14 21:02
 
 - **[Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)** (Hacker News, 7/10) - AgentJam introduced a tool that allows AI agents to discover, authenticate, and talk to other agents across the web. This helps developers build interoperable, multi-agent workflows that span different web services.
