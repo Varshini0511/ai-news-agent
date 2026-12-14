@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-14 08:31
+
+- **[Enio](https://www.producthunt.com/products/enio)** (Product Hunt, 6/10) - Enio was launched as a locally run AI agent that automates tasks directly on your computer desktop. It provides a privacy-focused reference implementation for developers building computer-use automation workflows.
+- **[Google Antigravity v2.39.0](https://www.producthunt.com/products/google-antigravity)** (Product Hunt, 6/10) - Google Antigravity released version 2.39.0, enabling users to fork chat conversations and connect their own Gemini API key. It provides developers with an easy interface to test and iterate on Gemini prompts without writing custom client code.
+
 ## 2026-12-14 08:01
 
 - **[An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks](https://github.com/Generated-Computers/GCPU)** (Hacker News, 6/10) - Engineers demonstrated running an operating system environment entirely inside a single CUDA graph on a GPU without relying on CPU cores. This approach helps developers understand how to bypass CPU bottleneck overhead to achieve ultra-low latency in high-performance AI inference pipelines.
