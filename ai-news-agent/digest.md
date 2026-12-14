@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-14 05:01
+
+- **[When Should Agents Build Reusable Tools?](https://arxiv.org/abs/2612.17463)** (arXiv cs.AI, 8/10) - The authors study when an autonomous agent should spend effort creating a reusable tool versus solving a task directly. Their cost‑benefit framework guides developers in deciding when to let agents build libraries of helper functions.
+- **[ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents](https://arxiv.org/abs/2612.17637)** (arXiv cs.AI, 8/10) - ToolVisor creates a virtual layer that lets AI agents test tool calls without causing real side effects, by simulating the result first. This safety net is useful for developers who want agents to experiment with APIs during planning.
+- **[Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards](https://arxiv.org/abs/2612.17422)** (arXiv cs.AI, 7/10) - The study separates two aspects of retrieval‑augmented generation (RAG): whether the answer is correct and whether the cited source can be verified. This helps engineers build RAG tools that not only give right answers but also provide reliable references for standards work.
+
 ## 2026-12-14 01:01
 
 - **[T3 Code Nightly 0.1.17-nightly.20261214.6183 (9399eccfe407)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261214.6183)** (T3 Code releases, 6/10) - The T3 Code nightly build 0.1.17 adds a feature that logs "thinking" token usage separately from normal output. This helps developers of AI‑assisted coding tools track and optimise the cost and efficiency of language‑model reasoning steps.
