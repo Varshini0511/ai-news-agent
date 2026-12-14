@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-14 23:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash, a new open‑source large language model that runs faster and uses less memory than previous releases. Builders can experiment with a high‑performance model locally or in the cloud without paying for commercial APIs.
+
 ## 2026-12-14 23:02
 
 - **[rust-v0.178.0-alpha.5.2](https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2)** (OpenAI Codex releases, 8/10) - OpenAI Codex released rust‑v0.178.0‑alpha.5.2, adding updated support for the Rust programming language. Rust developers can now get AI‑generated code suggestions directly in their editors, speeding up coding tasks.
