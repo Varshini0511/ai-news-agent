@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-14 09:31
+
+- **[Ralio](https://www.producthunt.com/products/ralio)** (Product Hunt, 7/10) - Ralio launched a service that adds identity checks, spending limits, and audit logs to any AI agent that can make payments. It lets developers protect users from unexpected charges and meet compliance requirements when building agents that handle money.
+
 ## 2026-12-14 08:31
 
 - **[Enio](https://www.producthunt.com/products/enio)** (Product Hunt, 6/10) - Enio was launched as a locally run AI agent that automates tasks directly on your computer desktop. It provides a privacy-focused reference implementation for developers building computer-use automation workflows.
