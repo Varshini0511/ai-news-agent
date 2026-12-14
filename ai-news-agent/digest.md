@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-14 08:01
+
+- **[An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks](https://github.com/Generated-Computers/GCPU)** (Hacker News, 6/10) - Engineers demonstrated running an operating system environment entirely inside a single CUDA graph on a GPU without relying on CPU cores. This approach helps developers understand how to bypass CPU bottleneck overhead to achieve ultra-low latency in high-performance AI inference pipelines.
+- **[T3 Code Nightly 0.1.17-nightly.20261214.6195 (939a15fda5bc)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261214.6195)** (T3 Code releases, 6/10) - The T3 Code tool released a nightly update that adds direct microphone recording for prompts and memory usage tracking for local agents. This helps developers test audio-capable AI models directly in their workflow while monitoring resource consumption on their machine.
+
 ## 2026-12-14 06:31
 
 - **[Satellite](https://www.producthunt.com/products/satellite-4)** (Product Hunt, 7/10) - Satellite was released as a cloud‑based development environment built specifically for creating and testing AI agents, with ready‑made integrations for popular agent frameworks and Azure AI services. It lets developers write, debug, and iterate on agent code in one place, reducing setup time and simplifying the workflow for building intelligent assistants.
