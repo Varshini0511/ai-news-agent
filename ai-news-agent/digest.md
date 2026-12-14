@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-14 19:31
+
+- **[Meet Skydive](https://openai.com/index/meet-skydive)** (OpenAI Blog, 9/10) - OpenAI launched Skydive, a feature that lets ChatGPT watch and control your Mac desktop in real time using typed or spoken commands. This lets developers automate repetitive tasks or prototype UI workflows directly from the chat interface.
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash, a new 1214‑token context language model that runs faster on consumer GPUs. Builders can use it for chat or code generation when they need a free, high‑throughput alternative to larger services.
+- **[rust-v0.180.0-alpha.1](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1)** (OpenAI Codex releases, 6/10) - OpenAI updated its Codex tool for Rust to version 0.180.0‑alpha.1, adding more language coverage and bug fixes. Rust developers can now get AI‑generated code suggestions and completions inside their editors.
+
 ## 2026-12-14 19:03
 
 - **[OpenAI Agents SDK v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7)** (OpenAI Agents SDK, 8/10) - OpenAI announced Agents SDK v1.0.0‑alpha.7 for Python, adding a code‑mode that stores function responses, a temporal adapter for specialist and concurrent child agents, and a searchable tool catalog. This makes it easier to stitch together multiple tools and run complex, multi‑step AI agents directly from code.
