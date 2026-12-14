@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-14 13:03
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash, a lightweight large language model that runs faster on consumer GPUs thanks to optimized flash attention. It lets developers experiment with a capable, open‑source model without needing expensive hardware, making it easier to prototype AI features locally.
+
 ## 2026-12-14 09:31
 
 - **[Ralio](https://www.producthunt.com/products/ralio)** (Product Hunt, 7/10) - Ralio launched a service that adds identity checks, spending limits, and audit logs to any AI agent that can make payments. It lets developers protect users from unexpected charges and meet compliance requirements when building agents that handle money.
