@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-14 19:03
+
+- **[OpenAI Agents SDK v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7)** (OpenAI Agents SDK, 8/10) - OpenAI announced Agents SDK v1.0.0‑alpha.7 for Python, adding a code‑mode that stores function responses, a temporal adapter for specialist and concurrent child agents, and a searchable tool catalog. This makes it easier to stitch together multiple tools and run complex, multi‑step AI agents directly from code.
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash‑1214, a 1.2‑trillion‑parameter model that is tuned for faster inference on common GPUs. Developers can download the weights and run the model locally, giving them a high‑capacity, low‑latency option for building chat or generation apps without paying API fees.
+
 ## 2026-12-14 18:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash, a new open‑source language model that runs faster and gives higher accuracy. Builders can download and run the model for free to improve the performance of their AI services.
