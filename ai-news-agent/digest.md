@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-14 00:31
+
+- **[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)** (Simon Willison, 7/10) - Simon Willison updated the open-source command line tool shot-scraper to let users programmatically record videos of automated browser interactions. This enables AI agents to create video recordings of their web tasks, making it easier for developers to debug and audit agent actions.
+
 ## 2026-12-13 19:31
 
 - **[AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud)** (Hacker News, 6/10) - Security researchers identified an active malicious campaign named AI Hulud that specifically targets AI agent runtimes and context pipelines. It is useful for developers to understand these attack vectors so they can properly sanitize inputs and secure their autonomous agent workflows.
