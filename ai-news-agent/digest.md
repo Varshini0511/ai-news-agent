@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-14 06:31
+
+- **[Satellite](https://www.producthunt.com/products/satellite-4)** (Product Hunt, 7/10) - Satellite was released as a cloud‑based development environment built specifically for creating and testing AI agents, with ready‑made integrations for popular agent frameworks and Azure AI services. It lets developers write, debug, and iterate on agent code in one place, reducing setup time and simplifying the workflow for building intelligent assistants.
+
 ## 2026-12-14 05:01
 
 - **[When Should Agents Build Reusable Tools?](https://arxiv.org/abs/2612.17463)** (arXiv cs.AI, 8/10) - The authors study when an autonomous agent should spend effort creating a reusable tool versus solving a task directly. Their cost‑benefit framework guides developers in deciding when to let agents build libraries of helper functions.
