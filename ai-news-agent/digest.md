@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-14 22:02
+
+- **[Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference)** (Hugging Face, 7/10) - Hugging Face detailed programmatic inference, a method that compiles LLM (Large Language Model) prompts into self-verifying executable program loops. This design pattern helps developers build more reliable agents by validating generated code and structured outputs at runtime.
+
 ## 2026-12-14 21:31
 
 - **[Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)** (Hacker News, 8/10) - AgentJam launched, a framework that lets an AI agent talk to any other agent on the web via standard APIs. It simplifies building multi‑agent systems where components can exchange tasks and data automatically.
