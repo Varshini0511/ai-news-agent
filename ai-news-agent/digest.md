@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-14 22:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released details on DeepSeek-v4.1-Flash-1214, an updated lightweight open-weights language model checkpoint. It gives developers a faster, low-latency option for tasks like streaming agent responses or text classification.
+
 ## 2026-12-14 22:02
 
 - **[Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference)** (Hugging Face, 7/10) - Hugging Face detailed programmatic inference, a method that compiles LLM (Large Language Model) prompts into self-verifying executable program loops. This design pattern helps developers build more reliable agents by validating generated code and structured outputs at runtime.
