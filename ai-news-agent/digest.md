@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-14 17:02
+
+- **[Google’s new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)** (TechCrunch AI, 9/10) - Google launched a new Gemini agent that combines its Gemini large model with built‑in tool use and memory, now available in the US, Canada, Australia, and South Korea. The agent can browse, summarize, and extract data, giving builders a ready‑to‑use AI assistant without building their own pipelines.
+- **[Gemini AI is getting a Muse-like agentic makeover](https://www.theverge.com/tech/1055733/google-gemini-ai-agent)** (The Verge AI, 8/10) - The Gemini AI suite received an upgrade that adds a Muse‑style agentic interface, letting users give multi‑step commands and see a visual plan. This UI change helps developers prototype agent workflows quickly and test tool integration without deep code changes.
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1 Flash, a 1214‑parameter language model tuned for speed and lower compute. It lets developers run a strong model on cheaper hardware, useful for low‑latency apps and edge deployments.
+- **[Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)** (Hacker News, 7/10) - AgentJam is a lightweight framework that lets a custom AI agent call any other public agent on the web via a simple API. This makes building multi‑agent workflows easier without writing custom connector code.
+- **[Fable 5 distilled into Qwen4 called a "coding beast"](https://www.davidborish.com/post/fable-5-distilled-into-open-weight-qwen4-lands-on-hugging-face)** (Hacker News, 6/10) - Researchers distilled the Fable‑5 model into the Qwen‑4 architecture, creating a compact "coding beast" that retains strong programming ability. Developers can now get high‑quality code generation from a smaller model that runs faster on typical GPUs.
+
 ## 2026-12-14 16:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1 Flash, a decoder‑only language model with a 12‑kilotoken context window and roughly twice the inference speed of its predecessor. This makes it cheaper and faster for developers building long‑document processing, code generation, or chat assistants that need to handle large inputs.
