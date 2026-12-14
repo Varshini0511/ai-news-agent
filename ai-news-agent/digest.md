@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-14 16:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1 Flash, a decoder‑only language model with a 12‑kilotoken context window and roughly twice the inference speed of its predecessor. This makes it cheaper and faster for developers building long‑document processing, code generation, or chat assistants that need to handle large inputs.
+- **[Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://agentjam.com)** (Hacker News, 7/10) - AgentJam, a YC‑backed platform, lets a custom AI agent communicate directly with any other public agent on the web via a unified API. Builders can stitch together specialized agents (e.g., search, booking, data retrieval) without writing glue code, speeding up multi‑agent workflows and prototypes.
+
 ## 2026-12-14 16:03
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash, a language model tuned for faster inference. Developers can run it on modest hardware to get quick text generation without paying for large cloud instances.
