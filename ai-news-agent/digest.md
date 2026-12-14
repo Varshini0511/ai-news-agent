@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-14 23:02
+
+- **[rust-v0.178.0-alpha.5.2](https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2)** (OpenAI Codex releases, 8/10) - OpenAI Codex released rust‑v0.178.0‑alpha.5.2, adding updated support for the Rust programming language. Rust developers can now get AI‑generated code suggestions directly in their editors, speeding up coding tasks.
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek announced version 4.1 Flash, a 1.2 billion‑parameter language model tuned for fast response. It gives developers a quick, open‑source option for chat or text‑generation features that need low latency.
+
 ## 2026-12-14 22:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released details on DeepSeek-v4.1-Flash-1214, an updated lightweight open-weights language model checkpoint. It gives developers a faster, low-latency option for tasks like streaming agent responses or text classification.
