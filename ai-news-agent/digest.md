@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 04:01
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1 Flash, a 1.2‑billion‑parameter language model built for fast inference on consumer GPUs. It lets developers run a capable model locally with lower latency and cost, which is useful for building retrieval‑augmented generation or chat agents without relying on cloud APIs.
+
 ## 2026-12-15 03:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek announced the 4.1‑Flash model, an updated version that runs faster thanks to a new attention implementation. Developers can use this free, open‑source model on modest hardware to build chat or retrieval‑augmented generation applications more cheaply.
