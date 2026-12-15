@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 00:01
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1 of its Flash model, a 12‑billion‑parameter language model optimized for fast inference. It gives developers a strong, open‑source alternative for building chatbots, code assistants, or any app that needs quick, high‑quality language generation.
+
 ## 2026-12-14 23:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash, a new open‑source large language model that runs faster and uses less memory than previous releases. Builders can experiment with a high‑performance model locally or in the cloud without paying for commercial APIs.
