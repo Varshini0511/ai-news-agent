@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 21:31
+
+- **[CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)** (Hacker News, 7/10) - Google's Gemini command‑line interface (CLI) was updated to version 0.75.0‑preview.0, adding a warning for unsupported SessionStart calls and other minor fixes. This makes it easier and safer for developers to run Gemini model commands from the terminal and catch unsupported features early.
+
 ## 2026-12-15 21:01
 
 - **[A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)** (TechCrunch AI, 7/10) - A new cybersecurity vulnerability targets AI coding agents by injecting malicious instructions into local configuration files loaded at startup. Developers building or using AI agents must secure local workspace settings to prevent context poisoning and unintended code execution.
