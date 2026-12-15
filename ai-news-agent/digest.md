@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 09:32
+
+- **[Krisp Voice Isolation API](https://www.producthunt.com/products/krisp)** (Product Hunt, 6/10) - Krisp released a new Voice Isolation API specifically designed to filter out background noise for interactive voice AI agents. This helps developers build more accurate voice applications and speech-to-text pipelines that perform reliably in noisy real-world environments.
+
 ## 2026-12-15 09:03
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash‑1214, a new model optimized for very fast inference. Developers can run larger language‑model workloads on modest hardware or lower latency services.
