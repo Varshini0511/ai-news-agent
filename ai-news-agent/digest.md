@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 23:02
+
+- **[Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/)** (.NET Blog, 7/10) - Microsoft introduced `IDecisionClient`, an experimental .NET interface for querying AI models to get probability scores across a fixed set of choices. It provides .NET developers with a standardized way to get structured classification and decision-making outputs from local or hosted models.
+
 ## 2026-12-15 22:01
 
 - **[Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)** (Google DeepMind, 8/10) - Google DeepMind announced Gemini Decision 2, a specialized frontier model optimized for sequential decision-making and logic. It provides builders with a dedicated base model designed to improve the stability and planning capabilities of complex AI agents.
