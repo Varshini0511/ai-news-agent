@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 05:32
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek announced the v4.1‑Flash model, which supports a 12‑14 k token context window and runs faster than previous versions. This gives developers a cheaper, higher‑throughput option for building chat or retrieval‑augmented generation apps.
+
 ## 2026-12-15 05:01
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash, an open‑source large language model that runs faster because it uses a speed‑optimised attention technique. Developers can use it to get strong generation quality while keeping inference costs and latency low for their applications.
