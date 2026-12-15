@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 13:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - Hacker News users are discussing DeepSeek-v4.1-Flash-1214, a fast and lightweight open-source model variant. This is useful for developers looking for lower latency and lower cost when running LLM (large language model) inference.
+
 ## 2026-12-15 12:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash‑1214, an open‑source large language model optimized for faster inference. It gives developers a free, high‑performance model they can run locally or in the cloud for chat or text‑generation tasks.
