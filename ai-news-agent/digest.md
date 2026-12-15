@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 10:55
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash, a 1,214‑parameter language model that runs faster than its predecessors. It gives developers a quick‑response model they can embed in apps without needing a large server.
+
 ## 2026-12-15 10:02
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1 Flash, a 12‑billion‑parameter large language model tuned for fast inference. It gives developers a free, open‑weight alternative that runs on modest hardware.
