@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-15 01:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 9/10) - DeepSeek launched version 4.1 of its Flash model, a lightweight chat model that runs faster while keeping accuracy high. Developers can run it on a single GPU or even a CPU, making it easier to add conversational AI to apps without big hardware costs.
+- **[Release v0.75.0-nightly.20261215.ga637190d5](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261215.ga637190d5)** (Gemini CLI releases, 6/10) - The Gemini command‑line interface was updated to version 0.75.0‑nightly, fixing how background processes are reported and tightening safety checks for file paths. These fixes make it more reliable for scripts that call Google’s Gemini models from the terminal.
+
 ## 2026-12-15 01:01
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1 of its Flash model, a 1,214‑parameter transformer tuned for very fast inference on consumer‑grade GPUs. Engineers can now run a capable language model locally with lower cost and latency for prototypes or edge applications.
