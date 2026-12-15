@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 07:31
+
+- **[[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/)** (Latent Space, 7/10) - OpenAI detailed Skydive, a system that speeds up real-time computer control by AI models up to 26 times. This allows developers to build responsive desktop agents that can interact with macOS applications alongside human users.
+
 ## 2026-12-15 06:01
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash of its open‑source language model, boosting the amount of text it can process at once and making inference quicker. This lets developers build longer‑context or more responsive AI features without needing a paid cloud service.
