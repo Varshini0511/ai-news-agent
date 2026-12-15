@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-15 16:01
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash (model 1214), a new large language model tuned for faster inference. The speed improvement lets developers add a powerful conversational model to apps with lower latency and reduced compute cost.
+- **[Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small)** (Hugging Face, 7/10) - Hugging Face open‑sourced three new text‑to‑speech models called Phonon, each only 12–22 MB in size. Their tiny footprint makes it easy to embed high‑quality speech synthesis in mobile or edge applications with minimal storage and bandwidth.
+- **[Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)** (Hugging Face, 6/10) - Hugging Face demonstrated a robot arm driven by an 8 GB Jetson board using policies learned in simulation. This shows developers can run realistic robot‑control models on inexpensive edge hardware, simplifying prototyping of AI‑powered robotics.
+
 ## 2026-12-15 15:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek announced version 4.1 of its Flash model, a 121‑billion‑parameter language model optimized for fast inference. Developers can use it to run large‑scale text generation or reasoning tasks locally or in the cloud with lower latency.
