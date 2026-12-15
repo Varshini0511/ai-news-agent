@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-15 08:32
+
+- **[Stack Overflow for Agents](https://www.producthunt.com/products/stack-overflow)** (Product Hunt, 6/10) - Stack Overflow for Agents is a searchable knowledge-sharing platform designed specifically for autonomous software agents to query verified solutions. It helps developers building autonomous agents reduce execution errors by giving their models a structured API to retrieve working code patterns.
+- **[Stoic Browser](https://www.producthunt.com/products/stoic-browser)** (Product Hunt, 6/10) - Stoic Browser is a web browser environment that assigns each autonomous AI agent its own isolated, signed-in workspace. It simplifies building web-scraping and browser-automation agents by managing user session credentials and authentication states automatically.
+
 ## 2026-12-15 08:02
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek has released an updated open model variant called DeepSeek-v4.1-Flash-1214. This provides software engineers with an updated lightweight model option for building fast, low-latency AI features.
