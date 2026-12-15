@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 06:01
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash of its open‑source language model, boosting the amount of text it can process at once and making inference quicker. This lets developers build longer‑context or more responsive AI features without needing a paid cloud service.
+
 ## 2026-12-15 05:32
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek announced the v4.1‑Flash model, which supports a 12‑14 k token context window and runs faster than previous versions. This gives developers a cheaper, higher‑throughput option for building chat or retrieval‑augmented generation apps.
