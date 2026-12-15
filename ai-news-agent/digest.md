@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 12:02
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash, a faster, more efficient variant of its large language model. The speed boost makes it cheaper and easier to use for real‑time coding assistants, chatbots, and other developer‑focused AI tools.
+
 ## 2026-12-15 11:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released the v4.1‑Flash model, a smaller version that runs faster and costs less to use. It lets developers add quick language‑understanding features to apps without paying for large, heavyweight models.
