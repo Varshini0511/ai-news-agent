@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 03:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek announced the 4.1‑Flash model, an updated version that runs faster thanks to a new attention implementation. Developers can use this free, open‑source model on modest hardware to build chat or retrieval‑augmented generation applications more cheaply.
+
 ## 2026-12-15 03:01
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash‑1214, a faster, more instruction‑following large language model that uses flash attention to reduce latency. It lets developers add quick, high‑quality text generation to apps without needing extra compute resources.
