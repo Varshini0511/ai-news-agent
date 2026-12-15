@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-15 16:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version v4.1‑Flash‑1214, a large language model tuned for faster inference and a 12‑kilotoken context window. Developers can use it to build chatbots or code‑assistant tools that need lower latency and can keep more of the conversation in memory without expensive hardware.
+- **[Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)** (The Verge AI, 6/10) - Galileo is a new AI chat application that pulls together conversations from different messaging services into a single interface. It gives builders a ready‑made example of how to unify multiple chat streams, which can speed up prototyping of cross‑platform assistant experiences.
+
 ## 2026-12-15 16:01
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash (model 1214), a new large language model tuned for faster inference. The speed improvement lets developers add a powerful conversational model to apps with lower latency and reduced compute cost.
