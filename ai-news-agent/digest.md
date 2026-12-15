@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-15 14:32
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released DeepSeek-v4.1-Flash-1214, an updated lightweight Large Language Model (LLM) optimized for speed. It gives developers building open-source AI apps a faster, lower-cost option for high-throughput or low-latency tasks.
+- **[T3 Code Nightly 0.1.17-nightly.20261215.6275 (490be6eb81b2)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261215.6275)** (T3 Code releases, 6/10) - The open-source T3 Code editor released a nightly build allowing simultaneous dictation and typing, along with streamlined approvals for built-in OpenAI Codex tools. This gives engineers using AI coding assistants a faster, multimodal user interface.
+
 ## 2026-12-15 14:01
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - A new release listing was posted for DeepSeek-v4.1-Flash-1214, a fast and lightweight model variant. High-speed Flash models help developers run latency-sensitive AI agent tasks at a lower computational cost.
