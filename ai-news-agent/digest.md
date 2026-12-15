@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-15 01:01
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1 of its Flash model, a 1,214‑parameter transformer tuned for very fast inference on consumer‑grade GPUs. Engineers can now run a capable language model locally with lower cost and latency for prototypes or edge applications.
+- **[Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api)** (OpenAI Blog, 7/10) - Ollive AI introduced a Decisions API that scans AI agent outputs for possible policy violations and uses OpenAI Codex to propose corrective code. This gives developers a ready‑made safety net they can add to any agent without building their own monitoring system.
+- **[Release v0.74.0-preview.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.1)** (Gemini CLI releases, 6/10) - Google’s Gemini command‑line interface was updated to version 0.74.0‑preview.1, fixing several bugs and improving prompt handling. The smoother CLI makes it easier for engineers to script Gemini calls in local tests and CI pipelines.
+
 ## 2026-12-15 00:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek announced version 4.1‑Flash, a 1,214‑parameter open‑source language model tuned for fast inference. Engineers can run this free model locally to experiment or serve low‑latency AI features without paying for cloud APIs.
