@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-15 18:02
+
+- **[Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs)** (Hugging Face, 8/10) - Hugging Face introduced Diffusers.js, a JavaScript library for running image, video, and audio generation models locally inside web browsers using WebGPU. This enables web developers to build media generation applications that run completely client-side without backend API costs.
+- **[NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)** (Hugging Face, 7/10) - NVIDIA and Kumo Labs released a open-source model designed for tabular in-context learning using Large Language Models (LLMs). This allows developers to query and make predictions on structured database tables and spreadsheets directly within LLM prompts.
+- **[Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)** (Google DeepMind, 6/10) - Google DeepMind detailed Lyria, an AI model focused on interactive music generation and multi-track co-production. It provides a look at modern audio control mechanisms for developers interested in generative music and sound synthesis.
+
 ## 2026-12-15 17:02
 
 - **[HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018)** (Hacker News, 7/10) - Researchers released HarnessKG, a hypergraph‑based memory system that helps large language models maintain complex context over long interactions. Builders can use it to improve memory handling in agents and retrieval‑augmented generation pipelines.
