@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-15 08:02
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek has released an updated open model variant called DeepSeek-v4.1-Flash-1214. This provides software engineers with an updated lightweight model option for building fast, low-latency AI features.
+- **[Rook-1](https://www.producthunt.com/products/staysecure-2)** (Product Hunt, 6/10) - Rook-1 launched an autonomous AI security agent designed to continuously scan code repositories and fix security flaws. It gives developers a real-world example of using agentic workflows to automate routine software maintenance.
+- **[postmote](https://www.producthunt.com/products/postmote)** (Product Hunt, 6/10) - Postmote launched a developer platform that equips AI agents with dedicated email inboxes for sending and receiving messages. This makes it easier for builders to integrate email capabilities into asynchronous agent workflows without building custom mail infrastructure.
+
 ## 2026-12-15 07:31
 
 - **[[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/)** (Latent Space, 7/10) - OpenAI detailed Skydive, a system that speeds up real-time computer control by AI models up to 26 times. This allows developers to build responsive desktop agents that can interact with macOS applications alongside human users.
