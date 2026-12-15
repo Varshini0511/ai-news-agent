@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-15 10:02
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1 Flash, a 12‑billion‑parameter large language model tuned for fast inference. It gives developers a free, open‑weight alternative that runs on modest hardware.
+- **[CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](https://arxiv.org/abs/2612.19067)** (arXiv cs.AI, 7/10) - A simulated environment called CloudGym lets AI agents manage shared cloud resources and coordinate with other agents. It provides a playground for building and testing cloud‑automation assistants.
+- **[Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](https://arxiv.org/abs/2612.19228)** (arXiv cs.AI, 7/10) - Sphota‑240M is a new 240‑million‑parameter language model that keeps an explicit meaning state while generating text. Because it is small and open‑source, developers can run it locally for experiments.
+- **[Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance](https://arxiv.org/abs/2612.19310)** (arXiv cs.AI, 7/10) - The authors outline three safeguards—single‑hop retrieval, deterministic computation, and a single source of truth—to keep analytics agents accurate over time. Builders can adopt these checks to prevent silent errors in business dashboards.
+- **[Sakana Code](https://www.producthunt.com/products/sakana-fugu)** (Product Hunt, 6/10) - Product Hunt announced Sakana Code, an AI‑driven coding assistant designed for the Sakana Fugu Max discussion. It lets developers ask for code examples or fixes directly in chat, speeding up prototyping and debugging.
+
 ## 2026-12-15 09:32
 
 - **[Krisp Voice Isolation API](https://www.producthunt.com/products/krisp)** (Product Hunt, 6/10) - Krisp released a new Voice Isolation API specifically designed to filter out background noise for interactive voice AI agents. This helps developers build more accurate voice applications and speech-to-text pipelines that perform reliably in noisy real-world environments.
