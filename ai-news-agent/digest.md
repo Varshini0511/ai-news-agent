@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 20:31
+
+- **[v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348)** (Claude Code releases, 7/10) - Anthropic released Claude Code version 2.1.348, adding support for attaching images and documents to prompts and new keyboard shortcuts for selecting text and opening links. These features let developers provide visual context to the coding assistant and work more efficiently.
+
 ## 2026-12-15 20:02
 
 - **[OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)** (Hacker News, 6/10) - OpenPilot, an open-source driver assistance system that uses deep learning for automated driving, has officially released version 1.0. It provides developers with a production-grade reference architecture for real-time computer vision and control systems on edge hardware.
