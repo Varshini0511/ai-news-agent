@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-15 00:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek announced version 4.1‑Flash, a 1,214‑parameter open‑source language model tuned for fast inference. Engineers can run this free model locally to experiment or serve low‑latency AI features without paying for cloud APIs.
+- **[How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex)** (OpenAI Blog, 6/10) - OpenAI posted a blog about MIXI using Codex, a code‑generation model, to let a non‑programmer hook a robot sensor up in about a week. This shows how developers can use Codex to let teammates without coding skills build and test tools quickly.
+- **[LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/)** (Hacker News, 6/10) - A community‑posted LLM Memory Calculator estimates the RAM needed for a language model given prompt length and batch size. Builders can use it to size hardware correctly before deploying models, avoiding crashes or wasted resources.
+
 ## 2026-12-15 00:01
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1 of its Flash model, a 12‑billion‑parameter language model optimized for fast inference. It gives developers a strong, open‑source alternative for building chatbots, code assistants, or any app that needs quick, high‑quality language generation.
