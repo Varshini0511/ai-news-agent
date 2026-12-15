@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 11:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released the v4.1‑Flash model, a smaller version that runs faster and costs less to use. It lets developers add quick language‑understanding features to apps without paying for large, heavyweight models.
+
 ## 2026-12-15 11:02
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released a new lightweight model iteration called DeepSeek-v4.1-Flash-1214. It offers developers a faster, low-latency open-weights option for real-time LLM applications and agentic workflows.
