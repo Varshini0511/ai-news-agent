@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 14:01
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - A new release listing was posted for DeepSeek-v4.1-Flash-1214, a fast and lightweight model variant. High-speed Flash models help developers run latency-sensitive AI agent tasks at a lower computational cost.
+
 ## 2026-12-15 13:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - Hacker News users are discussing DeepSeek-v4.1-Flash-1214, a fast and lightweight open-source model variant. This is useful for developers looking for lower latency and lower cost when running LLM (large language model) inference.
