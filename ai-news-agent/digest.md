@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 17:02
+
+- **[HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018)** (Hacker News, 7/10) - Researchers released HarnessKG, a hypergraph‑based memory system that helps large language models maintain complex context over long interactions. Builders can use it to improve memory handling in agents and retrieval‑augmented generation pipelines.
+
 ## 2026-12-15 16:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version v4.1‑Flash‑1214, a large language model tuned for faster inference and a 12‑kilotoken context window. Developers can use it to build chatbots or code‑assistant tools that need lower latency and can keep more of the conversation in memory without expensive hardware.
