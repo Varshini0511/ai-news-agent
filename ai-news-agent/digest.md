@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-15 12:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek released version 4.1‑Flash‑1214, an open‑source large language model optimized for faster inference. It gives developers a free, high‑performance model they can run locally or in the cloud for chat or text‑generation tasks.
+- **[Claude now lets you create widgets on iOS and Android](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)** (TechCrunch AI, 6/10) - Anthropic added a feature that lets Claude create custom widgets for iOS and Android devices. Developers can now put AI‑generated answers or actions directly on a phone’s home screen without building a full app, making rapid prototyping easier.
+- **[Neuralwatt says it can double inference capacity without new power plants — here’s how](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/)** (TechCrunch AI, 6/10) - Neuralwatt introduced software that claims to double inference capacity in existing data‑center hardware without extra power. If it works as advertised, engineers can run larger models or more requests on the same servers, reducing cost and energy use.
+
 ## 2026-12-15 12:02
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1‑Flash, a faster, more efficient variant of its large language model. The speed boost makes it cheaper and easier to use for real‑time coding assistants, chatbots, and other developer‑focused AI tools.
