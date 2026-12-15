@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 23:31
+
+- **[CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](https://arxiv.org/abs/2612.19067)** (arXiv cs.AI, 6/10) - Researchers released CloudGym, an open evaluation environment designed to test how AI agents handle real-world cloud management and resource allocation. It provides a useful benchmark for developers building autonomous agents aimed at automating cloud infrastructure tasks.
+
 ## 2026-12-15 23:02
 
 - **[Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/)** (.NET Blog, 7/10) - Microsoft introduced `IDecisionClient`, an experimental .NET interface for querying AI models to get probability scores across a fixed set of choices. It provides .NET developers with a standardized way to get structured classification and decision-making outputs from local or hosted models.
