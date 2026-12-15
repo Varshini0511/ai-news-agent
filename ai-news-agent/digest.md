@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-15 22:01
+
+- **[Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)** (Google DeepMind, 8/10) - Google DeepMind announced Gemini Decision 2, a specialized frontier model optimized for sequential decision-making and logic. It provides builders with a dedicated base model designed to improve the stability and planning capabilities of complex AI agents.
+- **[How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](https://latent.space/p/harbor/)** (Latent Space, 7/10) - Latent Space published a deep dive on Harbor, an open-source evaluation framework for AI coding and terminal agents. It provides developers with practical methodologies to reliably benchmark and test autonomous agent workflows in real terminal environments.
+- **[Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)** (TechCrunch AI, 6/10) - Nvidia released its first open-weight decision model tailored for complex planning and reinforcement learning tasks. Developers can use these open weights to build and fine-tune localized agents that execute multi-step logic without relying on third-party APIs.
+
 ## 2026-12-15 21:31
 
 - **[CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)** (Hacker News, 7/10) - Google's Gemini command‑line interface (CLI) was updated to version 0.75.0‑preview.0, adding a warning for unsupported SessionStart calls and other minor fixes. This makes it easier and safer for developers to run Gemini model commands from the terminal and catch unsupported features early.
