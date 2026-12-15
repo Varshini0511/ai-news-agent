@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-15 15:02
+
+- **[OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡](https://tldr.tech/ai/2026-12-15)** (TLDR AI, 8/10) - OpenAI announced “Skydive,” a new free‑tier credit program for developers to experiment with its APIs, and Google introduced a “Gemini agent” that lets apps automate tasks using Gemini’s reasoning. The credits lower entry cost, and the Gemini agent provides a ready‑made framework for building autonomous assistants.
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released version 4.1 Flash, a lightweight language model optimized for fast inference on consumer GPUs. Builders can run a capable chat model locally without needing large cloud resources.
+
 ## 2026-12-15 14:32
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek released DeepSeek-v4.1-Flash-1214, an updated lightweight Large Language Model (LLM) optimized for speed. It gives developers building open-source AI apps a faster, lower-cost option for high-throughput or low-latency tasks.
