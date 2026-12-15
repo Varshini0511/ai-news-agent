@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-15 15:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 8/10) - DeepSeek announced version 4.1 of its Flash model, a 121‑billion‑parameter language model optimized for fast inference. Developers can use it to run large‑scale text generation or reasoning tasks locally or in the cloud with lower latency.
+- **[Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)** (Hugging Face, 7/10) - Hugging Face released a guide showing how to train tabular foundation models that are both robust and adapted to specific data domains. This helps engineers quickly build accurate prediction models for spreadsheets, databases, or business metrics without starting from scratch.
+- **[Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)** (Hacker News, 7/10) - Perplexity introduced a “browser” feature inside its Agent API that lets agents retrieve up‑to‑date web information during a conversation. This lets developers add live search results to AI assistants without building a separate web‑scraping pipeline.
+
 ## 2026-12-15 15:02
 
 - **[OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡](https://tldr.tech/ai/2026-12-15)** (TLDR AI, 8/10) - OpenAI announced “Skydive,” a new free‑tier credit program for developers to experiment with its APIs, and Google introduced a “Gemini agent” that lets apps automate tasks using Gemini’s reasoning. The credits lower entry cost, and the Gemini agent provides a ready‑made framework for building autonomous assistants.
