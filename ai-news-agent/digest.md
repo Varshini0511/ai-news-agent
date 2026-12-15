@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-15 21:01
+
+- **[A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)** (TechCrunch AI, 7/10) - A new cybersecurity vulnerability targets AI coding agents by injecting malicious instructions into local configuration files loaded at startup. Developers building or using AI agents must secure local workspace settings to prevent context poisoning and unintended code execution.
+- **[T3 Code Nightly 0.1.17-nightly.20261215.6288 (4486ca246268)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261215.6288)** (T3 Code releases, 6/10) - The latest T3 Code update adds a CLI tool to inspect active Model Context Protocol (MCP) server endpoints over SSH connections. This makes it easier to connect remote AI coding agents to your environment using MCP, an open protocol for sharing context with large language models.
+
 ## 2026-12-15 20:31
 
 - **[v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348)** (Claude Code releases, 7/10) - Anthropic released Claude Code version 2.1.348, adding support for attaching images and documents to prompts and new keyboard shortcuts for selecting text and opening links. These features let developers provide visual context to the coding assistant and work more efficiently.
