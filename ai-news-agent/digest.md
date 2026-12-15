@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 02:31
+
+- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 7/10) - DeepSeek announced version 4.1‑Flash, a new open‑source language model that runs quickly on a single consumer‑grade GPU. Developers can use it for free to prototype chatbots or add language features without paying for cloud API calls.
+
 ## 2026-12-15 01:31
 
 - **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)** (Hacker News, 9/10) - DeepSeek launched version 4.1 of its Flash model, a lightweight chat model that runs faster while keeping accuracy high. Developers can run it on a single GPU or even a CPU, making it easier to add conversational AI to apps without big hardware costs.
