@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-15 20:02
+
+- **[OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)** (Hacker News, 6/10) - OpenPilot, an open-source driver assistance system that uses deep learning for automated driving, has officially released version 1.0. It provides developers with a production-grade reference architecture for real-time computer vision and control systems on edge hardware.
+
 ## 2026-12-15 18:02
 
 - **[Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs)** (Hugging Face, 8/10) - Hugging Face introduced Diffusers.js, a JavaScript library for running image, video, and audio generation models locally inside web browsers using WebGPU. This enables web developers to build media generation applications that run completely client-side without backend API costs.
