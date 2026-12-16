@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-16 16:32
+
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a specialized model tailored specifically for cyber defense, threat detection, and vulnerability analysis. It provides security engineers with AI capabilities optimized for automated code auditing and system defense.
+- **[T3 Code Nightly 0.1.17-nightly.20261216.6329 (9bb27ecf608b)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261216.6329)** (T3 Code releases, 7/10) - T3 Code Nightly 0.1.17 was released, adding keyboard shortcuts for navigating conversation turns, hiding the terminal pane, and better steering of the OpenCode assistant. The update makes AI‑assisted coding faster and less interruptive for developers who use T3.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - SkillRefiner introduces a technique to optimize procedural instructions for AI agents using historical execution logs rather than running expensive live environments. This helps agent developers iteratively improve tool-use prompts offline without incurring heavy API or simulation costs.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 6/10) - Researchers showed that a frozen small language model can solve complex constraint problems purely by outputting probability distributions over predefined options, without generating any text. This provides a low-cost, fast architectural alternative to standard token generation for discrete decision-making agents.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 6/10) - Microsoft announced new Azure AI infrastructure features that let you track spend, optimize model deployments, and integrate with existing pipelines, as shown at Ignite. .NET and Azure developers can use these tools to control costs and streamline production AI workloads.
+
 ## 2026-12-16 16:03
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)** (Google DeepMind, 8/10) - DeepMind introduced Gemini Titanium, a model designed to detect and respond to cyber‑security threats using AI. Security‑focused developers can experiment with the model to build better defenses for their services.
