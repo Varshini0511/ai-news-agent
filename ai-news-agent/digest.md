@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 23:32
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a new multi‑agent framework that lets large language model agents use external tools while checking that the information they retrieve meets required conditions. This helps developers build more reliable design automation pipelines that can verify mechanical designs automatically.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - A paper introduces SkillRefiner, a method for improving the step‑by‑step instructions (skills) agents use by learning from past execution logs without running new simulations. Builders can reuse existing run data to make agents act more efficiently and safely.
+- **[Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981)** (arXiv cs.AI, 7/10) - The authors propose separating what an AI agent accomplishes from how it perceives and interacts with a visual interface, showing that failures can be diagnosed more clearly. This makes it easier to debug agents that control computers or apps by pinpointing whether the problem is perception or planning.
+
 ## 2026-12-16 23:01
 
 - **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 7/10) - A new research paper introduces "guard models" that watch conversations between AI agents and a benchmark to measure how well they detect unsafe behavior in real time. This helps developers building multi‑agent systems to test and improve safety before deployment.
