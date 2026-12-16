@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-16 03:31
+
+- **[CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](https://arxiv.org/abs/2612.19067)** (arXiv cs.AI, 7/10) - CloudGym is a simulated environment where AI agents learn to manage shared cloud resources and cooperate with other users. It provides a testbed for building and evaluating cloud‑automation agents.
+- **[Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](https://arxiv.org/abs/2612.19200)** (arXiv cs.AI, 7/10) - The Reflect‑Abstract‑Integrate (RAI) design lets an agent record its failures, turn them into abstract lessons, and update its behavior without new parameters. Builders can use this to create agents that improve from production errors.
+- **[Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](https://arxiv.org/abs/2612.19294)** (arXiv cs.AI, 7/10) - The paper shows that LLM‑driven compiler optimizations can silently change program behavior and proposes pairing the model with a formal verifier to catch errors. This is vital for developers integrating code‑generation AI into build tools.
+- **[rust-v0.180.0-alpha.2](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2)** (OpenAI Codex releases, 6/10) - OpenAI published version 0.180.0-alpha.2 of its Codex model for Rust, improving the code‑generation output for that language. Developers can use the newer model to get more accurate Rust suggestions in IDEs or automation scripts.
+- **[T3 Code Nightly 0.1.17-nightly.20261216.6303 (05f5f232e6c0)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261216.6303)** (T3 Code releases, 6/10) - T3 Code nightly 0.1.17 introduces terminal‑based links that display web pages inside the terminal and lets AI agents build and merge native pull‑request stacks. This lets engineers automate browsing and code‑review workflows directly from their command line.
+
 ## 2026-12-16 02:31
 
 - **[Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](https://arxiv.org/abs/2612.19228)** (arXiv cs.AI, 8/10) - Sphota‑240M is a 240‑million‑parameter open‑source language model that keeps an explicit “meaning state” during generation. Developers can experiment with a smaller, transparent model for edge or .NET applications.
