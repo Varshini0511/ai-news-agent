@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-16 20:01
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that lets large language models use retrieved design data as hard constraints during mechanical design. This helps developers build agents that reliably follow engineering rules instead of just guessing.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - A new method called SkillRefiner learns to improve an agent’s procedural skills from previously recorded runs, without needing expensive new simulations. Builders can upgrade existing agents using only their own logged data, saving compute time.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 7/10) - Authors introduced a technique that translates natural‑language problems into formal proofs and then solves them with symbolic solvers. This lets developers combine language understanding with exact reasoning for tasks like math or verification.
+- **[v2.1.350](https://github.com/anthropics/claude-code/releases/tag/v2.1.350)** (Claude Code releases, 7/10) - Anthropic released Claude Code version 2.1.350, which includes bug fixes and reliability improvements for the code‑generation model. Developers get a more stable AI coding assistant, reducing interruptions while writing or reviewing code.
+
 ## 2026-12-16 19:32
 
 - **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a new multi‑agent framework that lets large language model (LLM) agents work together on mechanical design tasks while checking each step with a verification loop. This helps developers build more reliable AI‑driven design tools that can automatically validate their own suggestions.
