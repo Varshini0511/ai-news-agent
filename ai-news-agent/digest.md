@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-16 16:03
+
+- **[Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)** (Google DeepMind, 8/10) - DeepMind introduced Gemini Titanium, a model designed to detect and respond to cyber‑security threats using AI. Security‑focused developers can experiment with the model to build better defenses for their services.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that lets large language model agents use retrieved information as hard constraints during mechanical design. This helps developers build agents that produce designs that are provably valid before costly simulations run.
+- **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 7/10) - OPTAgent is a toolkit that treats optimization solvers as services that can be discovered, composed, and monitored in production. It helps developers build scalable pipelines that automatically pick the best solver for a given problem.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 7/10) - The work shows how a small frozen decision model can be used together with a symbolic controller to solve multi‑step constraints without generating any text. This enables low‑latency, cost‑effective reasoning components for edge or real‑time apps.
+
 ## 2026-12-16 15:46
 
 - **[tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release)** (Hugging Face, 7/10) - Hugging Face released version 1.0.0 of its core tokenizers library, delivering faster performance and cross-platform consistency. This is useful for developers who need reliable, high-throughput text preprocessing in open-source AI pipelines.
