@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 07:03
+
+- **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 7/10) - The paper introduces a platform that treats optimization solvers as interchangeable services aware of deployment constraints like latency and resources. Developers can plug different solvers into pipelines and select the best one at runtime.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 7/10) - The authors keep a small language model fixed as a decision engine and add a symbolic controller to perform multi‑step reasoning without any text output. This lets engineers build efficient reasoning systems that avoid costly generation.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 6/10) - Researchers introduced a new multi‑agent framework that uses large language models together with a verification loop to ensure mechanical designs meet computational constraints. This shows developers how to combine LLM reasoning with automated checks for safety‑critical design tasks.
+
 ## 2026-12-16 06:31
 
 - **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that forces knowledge retrieved via retrieval‑augmented generation to be treated as hard constraints during mechanical design. Builders can use this to create more reliable design‑verification agents that don’t skip essential computational steps.
