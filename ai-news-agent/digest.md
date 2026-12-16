@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-16 01:01
+
+- **[Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](https://arxiv.org/abs/2612.19228)** (arXiv cs.AI, 8/10) - Sphota‑240M is a 240‑million‑parameter language model that keeps an explicit meaning state while generating text. It offers an open‑source, meaning‑aware alternative for small‑scale experiments.
+- **[rust-v0.179.0-alpha.5](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5)** (OpenAI Codex releases, 8/10) - OpenAI Codex released version rust‑v0.179.0‑alpha.5 with updated Rust code suggestions and bug fixes. .NET and Azure developers can use it for better Rust autocomplete in their IDEs.
+- **[Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/)** (Simon Willison, 7/10) - Fly.io released Sprites 2.0, a sandbox that can run code isolated from the host system. It lets developers give a Datasette Agent a safe place to execute generated scripts.
+- **[datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/)** (Simon Willison, 7/10) - The datasette‑agent‑sandbox‑sprites 0.1a0 plugin connects a Datasette Agent to the new Fly Sprites sandbox. This makes adding secure code execution to data‑exploration bots much simpler.
+- **[datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/)** (Simon Willison, 6/10) - datasette‑agent‑sandbox 0.1a0 provides a generic sandbox layer that the sprites plugin builds on. Developers can use it to create their own sandboxed runtimes for agents.
+- **[The Last Mile of Model Safety: Targeted Model Repair](https://arxiv.org/abs/2612.19057)** (arXiv cs.AI, 6/10) - The paper “Targeted Model Repair” proposes a way to fix a single undesired behavior in a deployed model without full retraining. This gives engineers a quick method to patch safety issues in production.
+- **[CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](https://arxiv.org/abs/2612.19067)** (arXiv cs.AI, 6/10) - CloudGym is a simulated environment where AI agents practice managing shared cloud infrastructure. It can serve as a testbed for building agents that automate cloud operations.
+
 ## 2026-12-16 00:31
 
 - **[Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](https://arxiv.org/abs/2612.19200)** (arXiv cs.AI, 6/10) - A new architectural blueprint proposes letting autonomous agents automatically learn from production error logs to update their execution logic without model retraining. This offers developers a practical strategy for building self-healing agents that reduce repeating runtime errors.
