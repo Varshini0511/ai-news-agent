@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 17:03
+
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - The SkillRefiner paper introduces a way to improve agent skills offline by analyzing past execution traces, avoiding expensive new simulations. This lets developers refine procedural knowledge from logs without extra compute cost.
+- **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 7/10) - OPTAgent describes an ecosystem where optimization solvers are aware of deployment constraints such as latency and resource limits. This helps developers embed optimization components into production pipelines more effectively.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 7/10) - The work shows how a frozen 4‑billion‑parameter decision model that only returns probability scores can be combined with a symbolic controller to solve multi‑step constraints without generating text. This can reduce inference cost and improve reliability for agent pipelines.
+
 ## 2026-12-16 16:32
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a specialized model tailored specifically for cyber defense, threat detection, and vulnerability analysis. It provides security engineers with AI capabilities optimized for automated code auditing and system defense.
