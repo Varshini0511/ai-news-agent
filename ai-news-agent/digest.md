@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 06:31
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that forces knowledge retrieved via retrieval‑augmented generation to be treated as hard constraints during mechanical design. Builders can use this to create more reliable design‑verification agents that don’t skip essential computational steps.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - The paper introduces SkillRefiner, a method that improves agent skills by learning from past execution traces without needing new costly rollouts. This lets developers upgrade agent abilities using existing logs, saving compute and time.
+- **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 7/10) - OPTAgent presents a way to treat numerical solvers as deployment‑aware services that can be combined into ecosystems rather than used as isolated binaries. This helps engineers build flexible optimization pipelines that adapt to runtime constraints.
+
 ## 2026-12-16 06:01
 
 - **[datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/)** (Simon Willison, 7/10) - The open‑source tool Datasette released version 1.0a49, adding a feature that lets you copy selected columns from one table into a new table linked by a foreign key. This makes it easier to reorganise relational data without writing SQL, which helps engineers quickly prepare datasets for AI experiments.
