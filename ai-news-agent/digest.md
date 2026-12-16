@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 01:31
+
+- **[The Last Mile of Model Safety: Targeted Model Repair](https://arxiv.org/abs/2612.19057)** (arXiv cs.AI, 7/10) - The paper introduces a method to patch a specific unwanted behavior in a pre‑trained model without retraining the whole system. This targeted repair technique lets engineers fix safety issues quickly and cheaply.
+- **[Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](https://arxiv.org/abs/2612.19200)** (arXiv cs.AI, 7/10) - The authors propose the Reflect‑Abstract‑Integrate (RAI) loop, a framework that lets an AI agent learn from its own failures without extra parameters. Builders can use RAI to create agents that improve over time on real‑world tasks.
+- **[Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](https://arxiv.org/abs/2612.19228)** (arXiv cs.AI, 7/10) - Sphota‑240M is a 240‑million‑parameter language model that keeps an explicit “meaning” state while generating text. Its small size and open release make it a useful starting point for developers needing a controllable model.
+
 ## 2026-12-16 01:01
 
 - **[Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](https://arxiv.org/abs/2612.19228)** (arXiv cs.AI, 8/10) - Sphota‑240M is a 240‑million‑parameter language model that keeps an explicit meaning state while generating text. It offers an open‑source, meaning‑aware alternative for small‑scale experiments.
