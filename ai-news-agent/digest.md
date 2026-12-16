@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 09:03
+
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - Researchers introduced SkillRefiner, a framework that improves procedural instructions for AI agents by analyzing past execution logs rather than running new live trials. This allows developers to optimize agent tool-use prompts offline without incurring additional API costs or sandbox execution risks.
+- **[Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981)** (arXiv cs.AI, 6/10) - A new research study proposes evaluating computer-use agents by separating visual interface navigation from high-level logical reasoning failures. This framework helps developers building desktop or web automation agents debug whether failures stem from UI recognition errors or bad task planning.
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 6/10) - Researchers created specialized guardrail models and a benchmark designed to filter real-time traffic between interacting AI agents. This helps developers building multi-agent systems prevent cross-agent prompt injection attacks and unverified delegation.
+
 ## 2026-12-16 08:03
 
 - **[Zots](https://www.producthunt.com/products/zots)** (Product Hunt, 7/10) - Zots introduced a lightweight layer that lets coding agents talk to each other and pass tasks along. This simplifies building multi‑agent coding assistants, letting developers focus on the individual agents rather than the plumbing.
