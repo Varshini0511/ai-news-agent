@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 02:31
+
+- **[Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](https://arxiv.org/abs/2612.19228)** (arXiv cs.AI, 8/10) - Sphota‑240M is a 240‑million‑parameter open‑source language model that keeps an explicit “meaning state” during generation. Developers can experiment with a smaller, transparent model for edge or .NET applications.
+- **[The Last Mile of Model Safety: Targeted Model Repair](https://arxiv.org/abs/2612.19057)** (arXiv cs.AI, 7/10) - The authors introduce a technique called targeted model repair that edits a specific behavior of a foundation model without retraining the whole network. This lets teams quickly fix undesirable outputs while keeping performance and latency unchanged.
+- **[CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](https://arxiv.org/abs/2612.19067)** (arXiv cs.AI, 7/10) - CloudGym is a simulated environment where AI agents learn to allocate and manage shared cloud resources alongside other agents. It provides a testbed for building and evaluating autonomous cloud‑ops tools.
+
 ## 2026-12-16 01:31
 
 - **[The Last Mile of Model Safety: Targeted Model Repair](https://arxiv.org/abs/2612.19057)** (arXiv cs.AI, 7/10) - The paper introduces a method to patch a specific unwanted behavior in a pre‑trained model without retraining the whole system. This targeted repair technique lets engineers fix safety issues quickly and cheaply.
