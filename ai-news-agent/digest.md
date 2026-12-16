@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 23:01
+
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 7/10) - A new research paper introduces "guard models" that watch conversations between AI agents and a benchmark to measure how well they detect unsafe behavior in real time. This helps developers building multi‑agent systems to test and improve safety before deployment.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - SkillRefiner shows how to improve an agent’s procedural knowledge by analyzing past execution traces without running new simulations. This technique can help developers refine reusable skill libraries for chat‑based or robotic agents using only logged data.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 6/10) - Microsoft announced new Azure features that let companies track how much they spend on AI services and tie that spending to measurable business outcomes. Builders can use these tools to keep AI costs under control and prove the value of their models in production.
+
 ## 2026-12-16 22:51
 
 - **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - The paper presents a multi‑agent system that combines a large language model with a retrieval‑augmented generation step to enforce engineering constraints during mechanical design. Builders can use the approach to create AI assistants that check design rules while accessing external knowledge.
