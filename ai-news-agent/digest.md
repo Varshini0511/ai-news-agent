@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 10:33
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - A new multi‑agent framework lets large language model (LLM) agents work on mechanical design tasks while enforcing design constraints from a verification loop. Builders can use it to create agents that automatically check and refine designs, reducing errors in CAD pipelines.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - SkillRefiner learns to improve the step‑by‑step instructions (skills) that agents use by analyzing past execution traces, without needing costly new simulations. This helps developers upgrade agent capabilities from logged data alone.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 7/10) - A method combines a large language model that translates problem statements into a formal language with a symbolic solver that proves solutions, creating a tighter loop between natural language and rigorous reasoning. Builders can embed this bridge to add reliable proof checking to LLM‑based assistants.
+
 ## 2026-12-16 10:03
 
 - **[T3 Code Nightly 0.1.17-nightly.20261216.6316 (d0f809d4fd89)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261216.6316)** (T3 Code releases, 6/10) - T3 Code released a nightly update that lets developers manage project-level Model Context Protocol (MCP) servers and inline prompt skills. This makes it easier to connect custom developer tools and contextual data directly into an AI coding workspace.
