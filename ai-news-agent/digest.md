@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 14:33
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - A new multi‑agent framework lets large language model (LLM) agents work on mechanical design tasks while enforcing the retrieved knowledge as hard constraints. This helps engineers build agents that can reliably design parts without ignoring essential engineering rules.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - SkillRefiner introduces a way to improve reusable task‑specific skills by learning from past agent runs without needing to rerun expensive simulations. Builders can use it to automatically sharpen their agents’ instructions, saving time and compute.
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 7/10) - Researchers released a new benchmark and a set of guard models that evaluate safety of real‑time conversations between AI agents. Builders can use these tools to test and harden their own agents against harmful or unexpected interactions.
+
 ## 2026-12-16 14:03
 
 - **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - SkillRefiner is a new approach that improves an AI agent's procedural instructions by analyzing past execution traces instead of requiring expensive live interaction rollouts. This allows developers to optimize multi-step agent system prompts offline using historical run logs, saving API costs while boosting reliability.
