@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-16 08:03
+
+- **[Zots](https://www.producthunt.com/products/zots)** (Product Hunt, 7/10) - Zots introduced a lightweight layer that lets coding agents talk to each other and pass tasks along. This simplifies building multi‑agent coding assistants, letting developers focus on the individual agents rather than the plumbing.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - Researchers developed SkillRefiner, a method for improving LLM agent procedural skills offline using past execution logs rather than running new environment rollouts. This allows developers to iteratively optimize agent prompt instructions without incurring expensive real-time API or environment costs.
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 6/10) - Researchers released a paper describing a new safety model that watches conversations between AI agents and a benchmark to test it in real time. This helps developers detect risky behavior when multiple agents interact, which is important for building reliable multi‑agent systems.
+- **[Kea by Heard Labs](https://www.producthunt.com/products/kea-by-heard-labs)** (Product Hunt, 6/10) - Heard Labs launched Kea, a platform that lets developers deploy conversational agents that can run continuously and respond instantly. It provides a ready‑made infrastructure, so engineers can focus on the agent logic instead of server management.
+- **[Geekflare Crawl API](https://www.producthunt.com/products/geekflare-api)** (Product Hunt, 6/10) - Geekflare released a Crawl API that fetches an entire website and returns the content as Markdown with a single request. This makes it easy to gather fresh web data for retrieval‑augmented generation (search‑augmented AI) without writing a crawler.
+
 ## 2026-12-16 07:31
 
 - **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers introduced a multi‑agent framework that uses large language models to guide mechanical design while enforcing computational checks. This helps engineers build AI‑driven design tools that are more reliable and auditable.
