@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-16 13:05
+
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - The paper introduces SkillRefiner, a method that improves an agent’s procedural instructions by learning from past execution logs without needing new simulations. Builders can use it to tighten up their agents’ skills automatically, saving compute time.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft unveiled Azure tooling that links compute, storage and monitoring to help teams track AI spending and performance. This makes it easier for engineers to manage costs and get more value from AI workloads.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 6/10) - Researchers released a new multi‑agent framework that lets large language model agents use external calculations as hard requirements during mechanical design. This helps developers build agents that can reliably verify designs before moving on, reducing costly trial‑and‑error.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 6/10) - A new approach combines a large language model to translate problems into a formal language that a symbolic solver can handle, then feeds the solution back to the model. This lets developers add rigorous reasoning to language‑model based tools without writing custom solvers.
+
 ## 2026-12-16 12:33
 
 - **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 6/10) - A new paper introduces 'guard models' that watch real‑time conversations between AI agents and provides a multi‑label benchmark for measuring safety in those interactions. This lets developers add automated safety checks to agent systems, helping prevent harmful or unwanted behavior as agents communicate.
