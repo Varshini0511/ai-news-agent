@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-16 20:31
+
+- **[Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)** (Google DeepMind, 9/10) - DeepMind unveiled Gemini Live 1 and Gemini Live Duplex 1, new conversational AI models that can hold real‑time, multi‑turn dialogues with users and other agents. Builders can integrate these models to add high‑quality live chat or voice assistants to their applications.
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 6/10) - The authors release a safety‑focused guard model and a multi‑label benchmark for monitoring live conversations between AI agents. Developers can use these to test and harden their own agent systems against unwanted behavior.
+
 ## 2026-12-16 20:01
 
 - **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that lets large language models use retrieved design data as hard constraints during mechanical design. This helps developers build agents that reliably follow engineering rules instead of just guessing.
