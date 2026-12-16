@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 21:02
+
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 8/10) - Researchers show that a frozen decision model can answer multi‑step constraint problems when paired with a separate symbolic controller, eliminating the need for the model to generate text. This approach reduces latency and cost for agents that need fast, reliable reasoning over structured choices.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that lets large language model (LLM) agents work together on mechanical‑design projects while checking each step against real calculations. It helps builders create agents that can verify their own designs, reducing costly errors in long‑cycle engineering tasks.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - A new paper describes SkillRefiner, a method that improves an agent’s reusable skills by analysing past execution logs instead of running fresh simulations. This lets developers sharpen their agents’ abilities without expensive compute, speeding up iteration on complex workflows.
+
 ## 2026-12-16 20:31
 
 - **[Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)** (Google DeepMind, 9/10) - DeepMind unveiled Gemini Live 1 and Gemini Live Duplex 1, new conversational AI models that can hold real‑time, multi‑turn dialogues with users and other agents. Builders can integrate these models to add high‑quality live chat or voice assistants to their applications.
