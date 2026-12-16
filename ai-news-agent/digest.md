@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 04:32
+
+- **[Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance](https://arxiv.org/abs/2612.19310)** (arXiv cs.AI, 7/10) - This research outlines key system design rules for building reliable data analytics agents, including single-hop retrieval, deterministic code generation, and explicit metrics definition. It gives software engineers concrete architecture patterns to prevent hallucinated numbers in query-focused AI applications.
+- **[ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization](https://arxiv.org/abs/2612.19368)** (arXiv cs.AI, 7/10) - Researchers released a new method called ReCast that reduces the size of transformer model weights to less than 4 bits while keeping accuracy high. This makes it easier for developers to run large language models on cheap hardware or mobile devices.
+- **[Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](https://arxiv.org/abs/2612.19200)** (arXiv cs.AI, 6/10) - This paper introduces the Reflect-Abstract-Integrate architecture, a design pattern that lets multi-step AI agents extract failure patterns from production logs and update their prompt strategies automatically. It gives developers a concrete blueprint for building self-correcting agentic workflows without retraining model weights.
+
 ## 2026-12-16 04:03
 
 - **[The Last Mile of Model Safety: Targeted Model Repair](https://arxiv.org/abs/2612.19057)** (arXiv cs.AI, 7/10) - The paper introduces a technique called Targeted Model Repair that changes a specific unwanted behavior of a foundation model without retraining the whole model. This lets engineers quickly fix safety or compliance issues in a model they are already using.
