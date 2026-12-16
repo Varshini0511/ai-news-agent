@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-16 15:31
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that uses large language model (LLM) agents together with retrieval‑augmented generation (RAG) but adds enforceable computational checks for mechanical design tasks. Builders can use it to create design loops that are less prone to hallucinated specifications.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - The paper introduces SkillRefiner, a method that improves an agent’s procedural skills by analysing past execution traces instead of generating new rollouts. This lets engineers upgrade agents without expensive re‑training or simulation runs.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 7/10) - The authors propose a hybrid approach that lets a large language model translate a problem into a formal representation for a symbolic solver, combining flexible language understanding with rigorous reasoning. It provides a template for adding exact math or logic checks to LLM pipelines.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 6/10) - Microsoft announced new Azure features that let developers monitor AI workload costs, scale resources automatically, and integrate model serving with existing cloud tools. These capabilities make it easier for .NET and Azure teams to control spending while delivering reliable AI services.
+
 ## 2026-12-16 15:03
 
 - **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 7/10) - A new study introduces "guard models" that watch real‑time conversations between AI agents and provides a multi‑label safety benchmark. Builders can use the benchmark to evaluate their own agents and adopt guard models to reduce risky behavior in multi‑agent systems.
