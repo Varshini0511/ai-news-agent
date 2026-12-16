@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-16 22:51
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - The paper presents a multi‑agent system that combines a large language model with a retrieval‑augmented generation step to enforce engineering constraints during mechanical design. Builders can use the approach to create AI assistants that check design rules while accessing external knowledge.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - SkillRefiner proposes a way to improve an agent's procedural knowledge by analyzing past execution traces without rerunning the tasks. This lets developers upgrade agents using existing logs, saving compute and time.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 7/10) - The authors demonstrate that a frozen language model used only as a decision oracle, combined with a symbolic controller, can solve multi‑step constraint problems without generating text. This offers a lightweight, interpretable reasoning component for AI systems.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - At Microsoft Ignite, Azure announced infrastructure features that let you track AI spending and automatically scale resources for AI workloads. These tools help developers keep costs under control and deploy models more efficiently on Azure.
+
 ## 2026-12-16 22:31
 
 - **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft announced new Azure features that help track AI spending, automate model deployment, and integrate monitoring tools across the cloud stack. Azure developers can use these capabilities to lower operational costs and more easily manage production AI workloads.
