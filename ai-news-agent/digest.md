@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 15:46
+
+- **[tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release)** (Hugging Face, 7/10) - Hugging Face released version 1.0.0 of its core tokenizers library, delivering faster performance and cross-platform consistency. This is useful for developers who need reliable, high-throughput text preprocessing in open-source AI pipelines.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - SkillRefiner is a framework that updates procedural instructions for AI agents using past execution logs rather than running new environment tests. This allows developers to improve agent performance off-line without spending money on continuous live API calls.
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 6/10) - The authors released a safety‑guard model and a multi‑label benchmark to evaluate real‑time agent‑to‑agent conversations for harmful content. Builders of autonomous agents can use the benchmark to test their safety layers and adopt the guard model to reduce risky interactions.
+
 ## 2026-12-16 15:31
 
 - **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that uses large language model (LLM) agents together with retrieval‑augmented generation (RAG) but adds enforceable computational checks for mechanical design tasks. Builders can use it to create design loops that are less prone to hallucinated specifications.
