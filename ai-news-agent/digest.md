@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-16 06:01
+
+- **[datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/)** (Simon Willison, 7/10) - The open‑source tool Datasette released version 1.0a49, adding a feature that lets you copy selected columns from one table into a new table linked by a foreign key. This makes it easier to reorganise relational data without writing SQL, which helps engineers quickly prepare datasets for AI experiments.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - A new paper presents an evidence‑constrained multi‑agent framework that uses a large language model (LLM) together with a loop that checks design outputs against mechanical analysis tools. Builders can use this pattern to create agents that propose designs and automatically verify them, reducing costly trial‑and‑error.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 7/10) - A new approach combines a large language model that translates problems into formal language with a symbolic solver that proves solutions, guided by a proof‑obligation signal. This hybrid method lets developers build systems that get the flexibility of language models while retaining the rigor of mathematical solvers.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 7/10) - The paper explores using a frozen decision model that only returns probability scores, paired with a symbolic controller that performs multi‑step constraint solving. This technique allows developers to build reasoning systems without costly language model generation, saving compute while keeping accuracy.
+
 ## 2026-12-16 04:32
 
 - **[Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance](https://arxiv.org/abs/2612.19310)** (arXiv cs.AI, 7/10) - This research outlines key system design rules for building reliable data analytics agents, including single-hop retrieval, deterministic code generation, and explicit metrics definition. It gives software engineers concrete architecture patterns to prevent hallucinated numbers in query-focused AI applications.
