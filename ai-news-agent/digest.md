@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 18:02
+
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft revealed new Azure tools that let developers track AI costs, scale resources automatically, and integrate with existing .NET pipelines. These features help teams turn AI spending into measurable business value without deep infrastructure work.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - SkillRefiner is a method that improves AI agent instructions by analyzing past execution logs offline instead of running new live environment tests. This is useful for agent developers looking to optimize tool usage and prompt instructions while reducing API costs and testing overhead.
+- **[Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981)** (arXiv cs.AI, 6/10) - A new research paper proposes separating visual interface navigation from high-level reasoning when evaluating computer-use AI agents. This framework helps developers diagnose whether a graphical user interface (GUI) agent failed due to visual element recognition or underlying task logic.
+
 ## 2026-12-16 17:31
 
 - **[Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981)** (arXiv cs.AI, 6/10) - A new evaluation study separates visual interface interaction errors from high-level reasoning failures in computer-use AI agents. This framework helps developers building desktop or browser automation agents isolate whether bugs stem from computer vision errors or task planning mistakes.
