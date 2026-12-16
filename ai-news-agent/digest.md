@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-16 21:31
+
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 8/10) - At Microsoft’s Ignite conference Azure announced new tools that let you monitor and control the cost and performance of AI models running in the cloud, including tighter integration with Azure AI Foundry. This lets developers and ops teams get more value from their AI workloads without overspending.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - The paper introduces a multi‑agent framework that lets large language models (LLMs) work together on mechanical‑design problems while checking each step with a simulation tool. Builders can reuse the framework to add reliable design checks to their own AI agents.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - SkillRefiner shows how to improve reusable "skills" for agents by analyzing past runs instead of generating new data each time. This lets developers refine agent abilities offline, saving compute and speeding up iteration.
+- **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 7/10) - OPTAgent describes a system that turns independent optimization solvers into a coordinated ecosystem aware of deployment constraints like latency and memory. Developers can plug this into cloud services to run the best solver for each problem automatically.
+- **[T3 Code Nightly 0.1.17-nightly.20261216.6339 (28298941498f)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261216.6339)** (T3 Code releases, 6/10) - The T3 Code nightly build 0.1.17 adds a ‘background compaction’ feature that reduces how often the AI assistant rewrites long chat histories, and it improves privacy by stopping the minimap from capturing audio or screen prompts. Developers using T3 Code get smoother, more private coding assistance.
+
 ## 2026-12-16 21:02
 
 - **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 8/10) - Researchers show that a frozen decision model can answer multi‑step constraint problems when paired with a separate symbolic controller, eliminating the need for the model to generate text. This approach reduces latency and cost for agents that need fast, reliable reasoning over structured choices.
