@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 07:31
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers introduced a multi‑agent framework that uses large language models to guide mechanical design while enforcing computational checks. This helps engineers build AI‑driven design tools that are more reliable and auditable.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - The paper presents SkillRefiner, a method that improves an agent’s procedural knowledge by learning from past execution logs instead of running new simulations. It lets developers upgrade agent skills without expensive environment calls.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 7/10) - The authors propose a neuro‑symbolic approach where a language model translates problems for a formal solver, guided by proof obligations. This makes it easier to create agents that combine natural‑language understanding with exact reasoning.
+
 ## 2026-12-16 07:03
 
 - **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 7/10) - The paper introduces a platform that treats optimization solvers as interchangeable services aware of deployment constraints like latency and resources. Developers can plug different solvers into pipelines and select the best one at runtime.
