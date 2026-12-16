@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 19:32
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a new multi‑agent framework that lets large language model (LLM) agents work together on mechanical design tasks while checking each step with a verification loop. This helps developers build more reliable AI‑driven design tools that can automatically validate their own suggestions.
+- **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 7/10) - OPTAgent is a new framework that treats numerical solvers as interchangeable services, letting developers compose and switch solvers at runtime based on the problem. It simplifies building flexible optimization pipelines that can adapt to new algorithms without code changes.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 7/10) - Researchers demonstrate that a frozen 4‑billion‑parameter decision model, which only returns probability scores, can solve multi‑step constraint problems when paired with a symbolic controller. This shows a way to keep inference cheap while still handling complex reasoning tasks.
+
 ## 2026-12-16 19:01
 
 - **[LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)** (Hacker News, 7/10) - LoomNano released three ultra‑small transformer models that can be trained from scratch on a laptop or a single GPU. Developers can now experiment with transformer‑based AI on edge devices without needing large compute resources.
