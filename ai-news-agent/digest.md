@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-16 09:32
+
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - Researchers introduced SkillRefiner, a method that improves AI agent procedural instructions by analyzing past execution logs offline. This helps developers refine agent tool-use capabilities without running costly live environment tests.
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 6/10) - Researchers published a guardrail framework and evaluation benchmark built specifically to monitor real-time security risks in agent-to-agent network traffic. This provides valuable security guidance for developers building autonomous multi-agent systems that communicate directly with each other.
+
 ## 2026-12-16 09:03
 
 - **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - Researchers introduced SkillRefiner, a framework that improves procedural instructions for AI agents by analyzing past execution logs rather than running new live trials. This allows developers to optimize agent tool-use prompts offline without incurring additional API costs or sandbox execution risks.
