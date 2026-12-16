@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-16 17:31
+
+- **[Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981)** (arXiv cs.AI, 6/10) - A new evaluation study separates visual interface interaction errors from high-level reasoning failures in computer-use AI agents. This framework helps developers building desktop or browser automation agents isolate whether bugs stem from computer vision errors or task planning mistakes.
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 6/10) - The work introduces “guard models” that monitor real‑time conversations between AI agents and flag unsafe or harmful exchanges, plus a benchmark for testing them. Builders of autonomous agents can use these ideas to add safety checks and evaluate how well their agents stay within acceptable behavior.
+
 ## 2026-12-16 17:03
 
 - **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - The SkillRefiner paper introduces a way to improve agent skills offline by analyzing past execution traces, avoiding expensive new simulations. This lets developers refine procedural knowledge from logs without extra compute cost.
