@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-16 18:33
+
+- **[v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349)** (Claude Code releases, 7/10) - Anthropic updated Claude Code to version 2.1.349, adding beta support for receiving event subscriptions from Model Context Protocol (MCP) servers. This allows developers to build event-driven, real-time tool workflows directly within their AI-powered command-line environment.
+
 ## 2026-12-16 18:02
 
 - **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft revealed new Azure tools that let developers track AI costs, scale resources automatically, and integrate with existing .NET pipelines. These features help teams turn AI spending into measurable business value without deep infrastructure work.
