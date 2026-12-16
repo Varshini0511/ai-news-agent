@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 04:03
+
+- **[The Last Mile of Model Safety: Targeted Model Repair](https://arxiv.org/abs/2612.19057)** (arXiv cs.AI, 7/10) - The paper introduces a technique called Targeted Model Repair that changes a specific unwanted behavior of a foundation model without retraining the whole model. This lets engineers quickly fix safety or compliance issues in a model they are already using.
+- **[Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](https://arxiv.org/abs/2612.19200)** (arXiv cs.AI, 7/10) - The authors propose the Reflect‑Abstract‑Integrate (RAI) architecture, which lets an AI agent record its failures, turn them into abstract lessons, and update its own code without manual intervention. This approach could reduce downtime for long‑running agents by letting them improve automatically.
+- **[Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](https://arxiv.org/abs/2612.19228)** (arXiv cs.AI, 7/10) - Sphota‑240M is a 240‑million‑parameter open‑source language model that treats meaning as an explicit state rather than hidden in token sequences. Because it is small and freely available, developers can run it on modest hardware for tasks that need a clearer sense of meaning.
+
 ## 2026-12-16 03:31
 
 - **[CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](https://arxiv.org/abs/2612.19067)** (arXiv cs.AI, 7/10) - CloudGym is a simulated environment where AI agents learn to manage shared cloud resources and cooperate with other users. It provides a testbed for building and evaluating cloud‑automation agents.
