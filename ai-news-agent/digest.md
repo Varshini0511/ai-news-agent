@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-16 15:03
+
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 7/10) - A new study introduces "guard models" that watch real‑time conversations between AI agents and provides a multi‑label safety benchmark. Builders can use the benchmark to evaluate their own agents and adopt guard models to reduce risky behavior in multi‑agent systems.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - SkillRefiner proposes a method to extract and improve procedural skills for AI agents directly from historical execution traces without live re-runs. This enables developers to continuously optimize agent prompt libraries and workflow instructions offline while saving API costs.
+- **[Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981)** (arXiv cs.AI, 6/10) - This research paper introduces an evaluation approach for computer-use agents that separates visual interface control failures from high-level reasoning task failures. It gives developers building web or desktop GUI automation agents clearer diagnostic signals to debug why an agent failed.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 6/10) - Microsoft announced Azure features that combine AI workload monitoring, cost‑control, and performance tuning into a unified dashboard. Developers can track spending per model and receive optimization tips, making it easier to keep AI projects within budget.
+
 ## 2026-12-16 14:33
 
 - **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - A new multi‑agent framework lets large language model (LLM) agents work on mechanical design tasks while enforcing the retrieved knowledge as hard constraints. This helps engineers build agents that can reliably design parts without ignoring essential engineering rules.
