@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-16 12:33
+
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 6/10) - A new paper introduces 'guard models' that watch real‑time conversations between AI agents and provides a multi‑label benchmark for measuring safety in those interactions. This lets developers add automated safety checks to agent systems, helping prevent harmful or unwanted behavior as agents communicate.
+
 ## 2026-12-16 11:31
 
 - **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - The paper introduces SkillRefiner, a method that improves an agent’s procedural knowledge by learning from past execution traces without needing new environment runs. It lets developers upgrade agent skills cheaply by reusing logged data.
