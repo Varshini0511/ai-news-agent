@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-16 10:03
+
+- **[T3 Code Nightly 0.1.17-nightly.20261216.6316 (d0f809d4fd89)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261216.6316)** (T3 Code releases, 6/10) - T3 Code released a nightly update that lets developers manage project-level Model Context Protocol (MCP) servers and inline prompt skills. This makes it easier to connect custom developer tools and contextual data directly into an AI coding workspace.
+
 ## 2026-12-16 09:32
 
 - **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - Researchers introduced SkillRefiner, a method that improves AI agent procedural instructions by analyzing past execution logs offline. This helps developers refine agent tool-use capabilities without running costly live environment tests.
