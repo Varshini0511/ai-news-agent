@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-16 22:01
+
+- **[Google launches Titanium, its first dedicated frontier cyber model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)** (TechCrunch AI, 8/10) - Google released "Titanium", a new large model focused on cybersecurity tasks such as finding software vulnerabilities. Engineers building security‑oriented AI tools can now access a model tuned for finding bugs and zero‑day exploits.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 6/10) - Researchers released a new multi‑agent framework that forces large language model (LLM) agents to follow computational checks during mechanical design tasks. This helps developers build design assistants that are less likely to suggest impossible or unsafe solutions.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - The paper introduces SkillRefiner, a way to improve an agent’s procedural skills by learning from logs of past runs instead of generating new expensive simulations. Builders can use this to upgrade existing agents without costly re‑training.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 6/10) - The authors present a method that lets a large language model translate problems for a symbolic solver, combining flexible language understanding with rigorous logical reasoning. It enables developers to add reliable math or logic steps to AI applications.
+
 ## 2026-12-16 21:31
 
 - **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 8/10) - At Microsoft’s Ignite conference Azure announced new tools that let you monitor and control the cost and performance of AI models running in the cloud, including tighter integration with Azure AI Foundry. This lets developers and ops teams get more value from their AI workloads without overspending.
