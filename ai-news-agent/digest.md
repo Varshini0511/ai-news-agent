@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-16 13:33
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that lets large language model (LLM) agents design mechanical parts while automatically checking design constraints with a closed‑loop analysis step. This makes it easier to build AI assistants that can create engineering designs that are provably valid.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 7/10) - The work demonstrates reasoning with a frozen 4‑billion‑parameter decision model that only returns probability scores, combined with a symbolic controller that handles multi‑step constraints. This enables cheap, deterministic reasoning without costly text generation.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft announced new Azure features that let teams track AI usage, control costs, and connect compute resources more tightly to their applications. These tools let developers keep AI spending predictable and integrate models into existing cloud workflows without surprise bills.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - The SkillRefiner paper shows how to improve procedural “skills” for AI agents by learning from past execution traces without having to rerun expensive simulations. Builders can reuse and polish agent instructions faster, reducing development cost.
+
 ## 2026-12-16 13:05
 
 - **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - The paper introduces SkillRefiner, a method that improves an agent’s procedural instructions by learning from past execution logs without needing new simulations. Builders can use it to tighten up their agents’ skills automatically, saving compute time.
