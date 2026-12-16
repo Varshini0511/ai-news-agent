@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-16 00:01
+
+- **[CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](https://arxiv.org/abs/2612.19067)** (arXiv cs.AI, 8/10) - CloudGym is a simulated environment where AI agents learn to operate shared cloud resources and coordinate with other agents. It provides a testbed for building and evaluating cloud‑automation bots before deploying them in real infrastructure.
+- **[The Last Mile of Model Safety: Targeted Model Repair](https://arxiv.org/abs/2612.19057)** (arXiv cs.AI, 7/10) - The paper introduces a method to patch a foundation model when it fails a specific behavior without retraining the whole model. This lets developers quickly fix safety or policy issues in deployed AI systems.
+- **[Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](https://arxiv.org/abs/2612.19200)** (arXiv cs.AI, 7/10) - The authors propose a Reflect‑Abstract‑Integrate loop that lets an AI agent learn from its own failures and improve without changing its code. Builders can add this loop to their agents to get automatic self‑tuning after errors.
+
 ## 2026-12-15 23:31
 
 - **[CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](https://arxiv.org/abs/2612.19067)** (arXiv cs.AI, 6/10) - Researchers released CloudGym, an open evaluation environment designed to test how AI agents handle real-world cloud management and resource allocation. It provides a useful benchmark for developers building autonomous agents aimed at automating cloud infrastructure tasks.
