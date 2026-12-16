@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-16 22:31
+
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft announced new Azure features that help track AI spending, automate model deployment, and integrate monitoring tools across the cloud stack. Azure developers can use these capabilities to lower operational costs and more easily manage production AI workloads.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 6/10) - Researchers released a paper describing an evidence‑constrained multi‑agent framework that couples large language model (LLM) agents with retrieval‑augmented generation (RAG) to enforce computational checks during mechanical design. Builders can use the ideas to create more reliable AI‑driven design tools that verify each step before proceeding.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - The SkillRefiner paper introduces a method for improving procedural “skills” of AI agents by learning from past execution traces without running new simulations. This offline refinement can lower the cost of training agents for complex tasks such as automation or data processing.
+- **[Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](https://arxiv.org/abs/2612.22981)** (arXiv cs.AI, 6/10) - A new study separates what an AI agent accomplishes from how it perceives and interacts with visual interfaces, showing that task success and visual control are distinct problems. Understanding this split helps developers design agents that can debug why a failure occurred—whether it is a planning issue or a perception error.
+
 ## 2026-12-16 22:01
 
 - **[Google launches Titanium, its first dedicated frontier cyber model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)** (TechCrunch AI, 8/10) - Google released "Titanium", a new large model focused on cybersecurity tasks such as finding software vulnerabilities. Engineers building security‑oriented AI tools can now access a model tuned for finding bugs and zero‑day exploits.
