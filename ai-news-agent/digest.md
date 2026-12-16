@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-16 19:01
+
+- **[LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)** (Hacker News, 7/10) - LoomNano released three ultra‑small transformer models that can be trained from scratch on a laptop or a single GPU. Developers can now experiment with transformer‑based AI on edge devices without needing large compute resources.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 6/10) - Researchers published a multi‑agent framework that lets large language models (LLM) use retrieved information as hard constraints for mechanical design tasks. This makes it easier to build AI agents that can verify design calculations before outputting a result.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - The paper "SkillRefiner" proposes a way to improve an AI agent’s reusable skills by learning from past execution traces, without rerunning expensive simulations. Builders can use this to make their agents more reliable while saving compute time.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 6/10) - The authors present a neuro‑symbolic method that lets a large language model translate problems for a traditional solver, then checks the solver’s proof for correctness. This approach can give AI systems stronger guarantees when solving logical or mathematical tasks.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 6/10) - At Ignite, Azure announced new infrastructure tools that let teams track AI compute spend, set budgets, and auto‑scale models based on cost limits. These capabilities help developers control cloud AI costs while scaling services.
+
 ## 2026-12-16 18:33
 
 - **[v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349)** (Claude Code releases, 7/10) - Anthropic updated Claude Code to version 2.1.349, adding beta support for receiving event subscriptions from Model Context Protocol (MCP) servers. This allows developers to build event-driven, real-time tool workflows directly within their AI-powered command-line environment.
