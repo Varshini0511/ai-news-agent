@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-17 11:33
+
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a new version of its Gemini model focused on detecting and defending against cyber threats. Developers can call the model to add advanced security analysis to their AI applications without building their own defenses.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - Researchers released RSIGraph, a planner that improves its own graph‑reasoning abilities over time. This could help developers build agents that solve larger, more complex graph problems without manual tuning.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 7/10) - Authors created an agent that automatically writes evaluation rubrics to reproduce machine‑learning papers. This tool can automate parts of the research verification workflow, saving engineers time.
+- **[RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](https://arxiv.org/abs/2612.25282)** (arXiv cs.AI, 7/10) - The RoVeRSI framework lets an AI improve itself continuously by processing noisy feedback in batches and verifying each improvement. This method can reduce the need for hand‑crafted updates in production agents.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft announced new Azure services that tie together compute, data, and monitoring to help companies track AI spending and performance. Builders can use these tools to more easily manage costs and scale AI workloads on the cloud.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 6/10) - Google released a more helpful creative agent in its Flow platform that assists users with generating text, images, and video. The agent can be embedded in apps to give developers a versatile assistant for brainstorming and content creation.
+
 ## 2026-12-17 11:03
 
 - **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 7/10) - A research paper introduced Frames, a framework that formalizes prompt caching (reusing pre-processed context in AI models) as a core context layer alongside memory and skills. It helps engineers design more cost-effective and low-latency state management for complex LLM (Large Language Model) agents.
