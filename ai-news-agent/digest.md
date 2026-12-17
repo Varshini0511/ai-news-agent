@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-17 18:32
+
+- **[Mistral takes aim at China’s open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)** (TechCrunch AI, 8/10) - Mistral released two new open‑weight models that are smaller but claim performance comparable to larger competitors. Open weights let developers fine‑tune or run the models locally without cloud fees.
+- **[Mistral 5. Nano and Flash](https://mistral.ai/news/mistral-5/)** (Mistral, 8/10) - Mistral launched two new models called Nano and Flash as part of the Mistral 5 series. Nano is extremely small and fast for edge or low‑resource use, while Flash offers a slightly larger footprint with higher quality, giving developers more choices for low‑latency or cost‑sensitive AI workloads.
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 7/10) - Frames defines a third kind of context for language agents called the prompt cache, separate from memory and skills. Managing this cache can reduce token usage and improve response speed in long‑running agents.
+- **[Lovable now lets you vibe-code native iOS and Android apps](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)** (TechCrunch AI, 7/10) - Lovable launched a feature that lets users build, test, and submit native iOS and Android apps using AI‑generated code. This gives developers a quick way to prototype mobile apps without writing boilerplate.
+- **[rust-v0.179.0-alpha.5.2](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.179.0‑alpha.5.2 for Rust, adding support for the newest API endpoints and better error handling. Rust developers can now more easily embed code‑completion features into their own tools or editors.
+- **[Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449)** (arXiv cs.AI, 6/10) - Learning Latent Specifications from Structural Peers proposes a way to infer hidden program specifications by comparing similar codebases. This helps developers automatically generate test cases or formal specs.
+
 ## 2026-12-17 18:02
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google announced EmbeddingGemma for Biomedicine, an embedding model trained on biomedical literature and clinical notes. Developers can use it to turn medical text into vectors for search, similarity, and recommendation in health apps.
