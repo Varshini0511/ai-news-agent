@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-17 20:33
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, the latest large language model in the Gemini series with higher reasoning ability and broader knowledge. It provides a powerful, general‑purpose engine for building chatbots, code assistants, and other AI products.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model trained specifically on biomedical text and data. Developers can use it to turn medical documents into vectors for faster search and retrieval in health‑focused applications.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The paper RSIGraph presents a planner that recursively improves its own graph‑reasoning strategies, allowing large language models to solve larger and more complex graph problems. This approach can be incorporated into agents that need to navigate networks, schedules, or dependency graphs.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, a version of its Gemini model tuned for cybersecurity tasks such as threat detection and code analysis. It lets builders add security‑aware language understanding to their agents without training their own models.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 6/10) - Researchers released an agent that automatically creates rubrics to evaluate progress when reproducing machine‑learning papers. Such a tool helps developers set clear milestones and assess completeness in long‑running scientific workflows.
+- **[AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217)** (arXiv cs.AI, 6/10) - AIDE is an end‑to‑end AI system that designs stretchable electronic structures by iteratively proposing and testing layouts. Engineers building hardware‑AI pipelines can use it to automate part of the design loop and reduce manual effort.
+
 ## 2026-12-17 20:17
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, its latest large language model designed to accelerate scientific research. The model is available through Google Cloud, enabling engineers to run experiments or build tools that need cutting‑edge reasoning.
