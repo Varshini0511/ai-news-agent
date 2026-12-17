@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-17 02:57
+
+- **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)** (Hacker News, 9/10) - Google released Gemini Live 1, a real‑time large language model, and Gemini Live Duplex 1, a version that supports two‑way spoken interaction. These models let developers add low‑latency chat or voice agents to their apps.
+- **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 8/10) - OPTAgent treats optimization algorithms as interchangeable services that can be selected at runtime based on problem characteristics. Developers can build systems that automatically pick the best solver for each sub‑task, improving performance and robustness.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers present an evidence‑constrained multi‑agent framework that forces LLM agents to obey retrieved design data when creating mechanical parts. This helps engineers build agents that respect engineering constraints and avoid costly trial‑and‑error loops.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 7/10) - A new neuro‑symbolic approach translates natural‑language problems into formal statements a theorem prover can verify, then feeds the proof back to improve the language model. This is useful for code‑analysis or verification tools that need both flexibility and rigor.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 6/10) - At Microsoft Ignite, Azure announced features that let you track AI workload costs and automatically scale resources to match performance goals. These tools help .NET and Azure developers keep AI projects affordable and reliable.
+
 ## 2026-12-17 02:31
 
 - **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that lets large language models (LLMs) retrieve information and enforce it as computational constraints for mechanical design. Builders can use this approach to create agents that verify design steps automatically, reducing costly trial‑and‑error.
