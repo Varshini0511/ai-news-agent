@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-17 04:31
+
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google released Gemini Titanium, a new version of its Gemini model that is specialized for cyber‑security tasks. Engineers can use it to automatically detect threats and generate protective recommendations.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 6/10) - Researchers published a framework that lets large language model agents work together with a verification loop for mechanical design. It helps builders create agents that can check designs automatically before finalizing them.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - The SkillRefiner paper shows how to improve an agent’s procedural skills by learning from past execution logs, without running new simulations. This method can make it cheaper to fine‑tune agents for complex tasks.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 6/10) - The authors propose a system where a neural language model translates a problem into a formal statement that a symbolic solver can handle, then feeds the solution back to the model. This bridge lets builders combine flexible language understanding with exact reasoning.
+
 ## 2026-12-17 04:02
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 9/10) - Google announced Gemini Titanium, a new version of its Gemini model family that is tuned for cybersecurity tasks such as threat detection and response. Developers can call its API to add advanced, up‑to‑date security analysis to their applications without training their own models.
