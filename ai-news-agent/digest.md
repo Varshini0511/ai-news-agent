@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-17 13:02
+
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 7/10) - A research paper introduced 'Frames,' an architecture that treats the LLM prompt cache as a primary context layer alongside long-term memory and tools. This gives developers a concrete blueprint for structuring agent prompts to systematically lower latency and API costs.
+- **[T3 Code Nightly 0.1.17-nightly.20261217.6373 (a00766079a85)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261217.6373)** (T3 Code releases, 7/10) - T3 Code released a nightly build that adds worktree subagents, lets you cancel a Git push from the UI, and updates Codex policies for safer code generation. These improvements make the IDE more helpful for developers writing and managing code.
+- **[Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research](https://arxiv.org/abs/2612.25399)** (arXiv cs.AI, 6/10) - The authors evaluated agents that use large language models combined with literature search to discover financial market signals, showing that grounding the agent in text improves performance. Builders of LLM agents can use these findings to design more effective research assistants.
+- **[CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory](https://arxiv.org/abs/2612.25402)** (arXiv cs.AI, 6/10) - The study introduces a system that expands legal queries and reformulates them using a graph‑based memory to retrieve relevant statutes and cases. Developers of legal AI assistants can adopt these techniques to improve search accuracy.
+
 ## 2026-12-17 12:34
 
 - **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 8/10) - At Microsoft Ignite, Azure announced new services that track AI model spending, automate scaling, and add built‑in security policies. These tools let engineers manage production AI workloads more efficiently and keep costs aligned with business value.
