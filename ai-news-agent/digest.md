@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-17 13:34
+
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 8/10) - At Microsoft Ignite the company announced new Azure tools that let you track AI spending, auto‑scale models, and plug in custom agents across the cloud stack. These features let .NET and Azure developers get more value from AI without hand‑tuning infrastructure.
+- **[Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research](https://arxiv.org/abs/2612.25399)** (arXiv cs.AI, 7/10) - Researchers compared using external information (grounding) versus evolutionary search for building large language model agents that discover financial market signals. They found grounding works better, suggesting that agents that pull in up‑to‑date data can improve performance for finance‑related tasks.
+- **[CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory](https://arxiv.org/abs/2612.25402)** (arXiv cs.AI, 7/10) - A new system called CLAREX expands legal search queries by adding related terms and reformulating them using a graph of past interactions. This helps developers create agents that retrieve the right legal documents even when users describe problems in informal language.
+- **[Towards Pretraining and Scaling Pure Boolean Language Models](https://arxiv.org/abs/2612.25444)** (arXiv cs.AI, 6/10) - Scientists trained a language model made of simple true/false logic gates instead of real‑valued weights. The work shows it’s possible to build much smaller, faster models, which could matter for low‑power devices.
+
 ## 2026-12-17 13:02
 
 - **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 7/10) - A research paper introduced 'Frames,' an architecture that treats the LLM prompt cache as a primary context layer alongside long-term memory and tools. This gives developers a concrete blueprint for structuring agent prompts to systematically lower latency and API costs.
