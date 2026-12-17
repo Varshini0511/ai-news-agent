@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-17 03:02
+
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft announced new Azure features that let you track AI spending and automatically scale resources for better performance. These tools make it easier for engineers to control costs and keep AI workloads running smoothly.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - Researchers introduced SkillRefiner, a technique for optimizing agent procedural instructions offline using past execution trace logs. This helps developers improve multi-step agent performance without wasting API credits on live trial-and-error rollouts.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 6/10) - This paper shows how a small, frozen 4B decision model can solve multi-step constraints by scoring caller-supplied options instead of generating free-form text tokens. It provides a blueprint for deterministic, low-latency decision nodes in workflows without token generation costs.
+
 ## 2026-12-17 02:57
 
 - **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)** (Hacker News, 9/10) - Google released Gemini Live 1, a real‑time large language model, and Gemini Live Duplex 1, a version that supports two‑way spoken interaction. These models let developers add low‑latency chat or voice agents to their apps.
