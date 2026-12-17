@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-17 04:02
+
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 9/10) - Google announced Gemini Titanium, a new version of its Gemini model family that is tuned for cybersecurity tasks such as threat detection and response. Developers can call its API to add advanced, up‑to‑date security analysis to their applications without training their own models.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers introduced a multi‑agent framework that uses a large language model to draft mechanical designs and then automatically verifies them with simulation tools before acceptance. Builders can follow this pattern to combine generative AI with rigorous, automated checks in design automation pipelines.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 7/10) - A new technique links language models with symbolic solvers by having the model generate proof obligations that guide the solver’s reasoning steps. Developers can use this to add mathematically reliable reasoning to LLM‑based applications.
+- **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 7/10) - OPTAgent is a platform that lets many optimization solvers operate together and selects the most suitable one at runtime based on the problem instance. This enables developers to build more adaptable and robust optimization pipelines without hard‑coding a single solver.
+
 ## 2026-12-17 03:31
 
 - **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)** (Hacker News, 9/10) - Google released Gemini Live 1, a real‑time multimodal model that can process video and audio streams, and Gemini Live Duplex 1, which adds turn‑taking conversation. Builders can now add low‑latency vision‑language and continuous speech capabilities to their apps.
