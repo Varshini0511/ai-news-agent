@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-17 21:02
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google announced Gemini 4, the latest version of its large language model, with higher reasoning ability and multimodal input. It can be accessed via the Gemini API, letting developers add more capable chat or analysis features to their apps.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a model that creates vector representations for biomedical text. Developers can use it to power search, recommendation, or similarity features in health‑related applications.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - Researchers published RSIGraph, a planner that improves its own graph‑reasoning steps recursively to handle larger and more complex graphs. The technique can be incorporated into agents that need to navigate network data or schedule tasks.
+- **[RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](https://arxiv.org/abs/2612.25282)** (arXiv cs.AI, 7/10) - The paper introduces RoVeRSI, a method that lets AI agents improve themselves by using noisy feedback from streamed data batches. Builders can use this idea to create agents that keep getting better without manually rewriting their code.
+- **[Release v0.75.0-preview.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1)** (Gemini CLI releases, 7/10) - Google’s Gemini CLI was updated to version 0.75.0‑preview.1, bringing bug fixes and small feature tweaks. The CLI lets .NET and other developers invoke Gemini models locally, simplifying experimentation and scripting.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 6/10) - A new paper introduces a self‑improving agent that automatically writes rubrics to judge progress on reproducing machine‑learning papers. This tool can help developers build evaluation pipelines for research automation.
+- **[Release v0.74.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1)** (Gemini CLI releases, 6/10) - Gemini CLI version 0.74.1 was released, primarily addressing stability issues from the previous preview. Keeping the CLI up‑to‑date ensures smoother integration of Gemini APIs into Azure or on‑premise pipelines.
+
 ## 2026-12-17 20:33
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, the latest large language model in the Gemini series with higher reasoning ability and broader knowledge. It provides a powerful, general‑purpose engine for building chatbots, code assistants, and other AI products.
