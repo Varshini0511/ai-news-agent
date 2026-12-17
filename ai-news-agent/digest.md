@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-17 02:01
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 6/10) - Researchers released a new multi‑agent system that lets a large language model (LLM) pull in external data and enforce it as a hard requirement during mechanical design. This makes it easier for developers to build AI‑assisted design tools that reliably follow engineering rules.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - The paper introduces SkillRefiner, a method that improves an agent’s procedural knowledge by learning from past execution logs instead of running costly new simulations. Builders can use it to upgrade their agents without extra compute time.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 6/10) - Authors propose a bridge that lets a large language model translate problems into a form a symbolic solver can handle, then feed the solver’s proof back to the model for better understanding. It provides a recipe for building AI systems that combine natural‑language flexibility with exact reasoning.
+
 ## 2026-12-17 01:33
 
 - **[Release v0.76.0-nightly.20261217.g34a994f4e](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e)** (Gemini CLI releases, 7/10) - The Gemini command‑line tool (CLI) was updated to version 0.76.0‑nightly, adding fixes for response collapsing, batch handling, and CI linting. These improvements make automated scripts that call Google’s Gemini models more reliable for developers.
