@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-17 01:02
+
+- **[rust-v0.179.0-alpha.5.1](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.179.0‑alpha.5.1 of the Codex Rust library, adding updated prompts and bug fixes for generating Rust code. Developers can now integrate the latest code‑completion model into Rust projects with fewer errors.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 6/10) - At Microsoft Ignite, Azure announced new infrastructure features that let companies track AI spending, provision compute, and monitor model performance in one place. These tools help developers manage cost and reliability when deploying AI services on Azure.
+
 ## 2026-12-17 00:31
 
 - **[T3 Code Nightly 0.1.17-nightly.20261217.6347 (24076bc88d63)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261217.6347)** (T3 Code releases, 7/10) - T3 Code Nightly 0.1.17 adds the ability to open files in new tabs without losing the current preview, along with several bug fixes and performance improvements. These changes make the code editor faster and more convenient for developers writing AI‑related scripts.
