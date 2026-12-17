@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-17 10:02
+
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 8/10) - Google announced Gemini Titanium, a new large language model tuned for cybersecurity tasks. It lets developers add advanced threat‑detection and response features to their applications without training their own models.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 7/10) - Google Flow launched an updated creative agent that can generate and edit text, images, and video from simple prompts. Builders can embed this agent to give end‑users a low‑effort way to produce multimedia content.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The RSIGraph paper introduces a planner that recursively improves its graph‑reasoning ability as it works on larger, more complex graphs. This technique can be used to build agents that handle network or knowledge‑graph tasks more reliably.
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 7/10) - The Frames paper defines a “prompt cache” as a third kind of context for AI agents, sitting between long‑term memory and functional skills. Using a prompt cache can cut latency and cost when the same model is called repeatedly.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 6/10) - Google demonstrated how the Gemini 4 model is helping research teams accelerate data analysis and simulation work. The same model can be reused by engineers to add scientific‑style reasoning to their own tools.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 6/10) - Researchers created an agent that automatically writes rubrics to judge whether a machine‑learning paper has been successfully reproduced. Such an agent can be adapted to automatically grade or verify complex code‑generation pipelines.
+
 ## 2026-12-17 09:32
 
 - **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft announced new Azure services that let companies track AI spending, optimize workloads, and move models between on‑premises and cloud more easily. Azure developers can use these tools to keep costs under control while scaling their AI applications.
