@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-17 16:32
+
+- **[Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)** (Hacker News, 9/10) - Mistral released two new open‑source models, Mistral 5 Flash (a fast, 7 B‑parameter model) and Mistral 5 Nano (a tiny 1 B‑parameter model). Both are free to download and can be run on a laptop, giving developers cheap options for inference and fine‑tuning.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 8/10) - Google announced Gemini Titanium, a new large language model tuned for cybersecurity tasks. Developers can use it to build tools that detect threats or automate security analysis with better accuracy.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 7/10) - Google Flow introduced an updated creative assistant that can follow multi‑step instructions and generate visual assets. It lets programmers embed a ready‑made agent into apps for on‑the‑fly content creation.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 6/10) - The RSIGraph paper presents a planner that improves its own graph‑reasoning ability over time. This approach can be added to agents that need to navigate complex network data, such as recommendation or logistics systems.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 6/10) - Researchers released a rubric‑generation agent that writes detailed evaluation criteria for reproducing machine‑learning papers. Builders of scientific‑workflow automation can reuse the agent to create step‑by‑step checklists for any experiment.
+- **[AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217)** (arXiv cs.AI, 6/10) - AIDE is an end‑to‑end system that uses an AI agent to design stretchable electronic structures automatically. Engineers can plug it into their CAD pipelines to explore design alternatives without manual iteration.
+
 ## 2026-12-17 16:01
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 8/10) - Google announced Gemini Titanium, a version of its Gemini model tuned for cyber‑defense tasks. It can analyze security logs and suggest mitigations, so developers building security tools can plug a powerful language model into their pipelines without training their own.
