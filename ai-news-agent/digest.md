@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-17 11:03
+
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 7/10) - A research paper introduced Frames, a framework that formalizes prompt caching (reusing pre-processed context in AI models) as a core context layer alongside memory and skills. It helps engineers design more cost-effective and low-latency state management for complex LLM (Large Language Model) agents.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - At Microsoft Ignite, Azure announced new infrastructure features that tie AI spending to measurable business value, including cost‑tracking dashboards and tighter integration with Azure AI services. These tools let developers monitor and optimise cloud AI budgets, making it easier to scale projects responsibly.
+- **[RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](https://arxiv.org/abs/2612.25282)** (arXiv cs.AI, 6/10) - Researchers published RoVeRSI, a framework allowing AI agents to continuously self-improve from noisy, real-time data streams without human intervention. It provides a useful architectural pattern for software engineers building self-updating agents on real-world industrial data.
+- **[Towards Pretraining and Scaling Pure Boolean Language Models](https://arxiv.org/abs/2612.25444)** (arXiv cs.AI, 6/10) - Researchers introduced a method for pre‑training language models that use only Boolean logic gates instead of real‑valued weights, and they explored scaling them up. Boolean models could run faster on limited hardware, giving developers a path to ultra‑lightweight LLMs for edge devices.
+
 ## 2026-12-17 10:33
 
 - **[Caramel-2](https://www.producthunt.com/products/caramel-2-3)** (Product Hunt, 8/10) - Caramel‑2 is a free, open‑source text‑to‑speech model that produces human‑like voices and can be run locally. Developers can integrate high‑quality voice output into apps without paying for cloud services.
