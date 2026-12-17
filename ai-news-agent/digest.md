@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-17 01:33
+
+- **[Release v0.76.0-nightly.20261217.g34a994f4e](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e)** (Gemini CLI releases, 7/10) - The Gemini command‑line tool (CLI) was updated to version 0.76.0‑nightly, adding fixes for response collapsing, batch handling, and CI linting. These improvements make automated scripts that call Google’s Gemini models more reliable for developers.
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)** (arXiv cs.AI, 6/10) - Researchers released a paper describing safety guard models that monitor real‑time conversations between AI agents, along with a multi‑label benchmark for evaluating them. This gives developers a concrete framework to test and harden the safety of their own autonomous agents.
+- **[Meta’s Muse can now make images and videos, so brace for holiday AI slop](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)** (TechCrunch AI, 6/10) - Meta upgraded its Muse agent so it can now create both images and short videos, and share the results across Meta’s social apps. Builders can integrate richer multimodal generation into their products using Muse’s API.
+
 ## 2026-12-17 01:02
 
 - **[rust-v0.179.0-alpha.5.1](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.179.0‑alpha.5.1 of the Codex Rust library, adding updated prompts and bug fixes for generating Rust code. Developers can now integrate the latest code‑completion model into Rust projects with fewer errors.
