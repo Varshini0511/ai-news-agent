@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-17 14:01
+
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 9/10) - Google released Gemini Titanium, a new large language model tuned for cybersecurity tasks. It lets developers build tools that detect threats or automate security analysis more accurately.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google announced Gemini 4, a model that can read scientific papers, run calculations, and suggest experiments. Researchers can integrate it into data‑analysis pipelines to speed up discovery.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 7/10) - Google introduced a new "creative agent" in its Flow platform that can generate and edit media using natural language prompts. This helps developers add generative AI features to apps without building the model themselves.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - Researchers propose RSIGraph, a system where an LLM improves its own graph‑reasoning abilities by repeatedly planning and checking results. Builders can use this idea to create agents that solve larger graph problems with less hand‑tuning.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 7/10) - Authors built an agent that writes evaluation rubrics for reproducing machine‑learning papers and refines them over time. This can automate quality checks for research code bases.
+- **[Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160)** (arXiv cs.AI, 6/10) - The study shows how to adjust the confidence scores of agentic language models so their medical predictions match real‑world risk levels. The technique can be applied to any safety‑critical AI system to make its uncertainty more trustworthy.
+
 ## 2026-12-17 13:34
 
 - **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 8/10) - At Microsoft Ignite the company announced new Azure tools that let you track AI spending, auto‑scale models, and plug in custom agents across the cloud stack. These features let .NET and Azure developers get more value from AI without hand‑tuning infrastructure.
