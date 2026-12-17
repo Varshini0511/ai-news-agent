@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-17 05:01
+
+- **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)** (Hacker News, 9/10) - Google released Gemini Live 1 and Gemini Live Duplex 1, models built for low‑latency, real‑time interaction and multi‑modal conversation. Developers can embed these in chatbots or voice assistants where fast response is critical.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 8/10) - At Microsoft Ignite, Azure unveiled new infrastructure tools—including AI Foundry, a service for building and managing large‑scale AI models, and cost‑tracking extensions—to help companies turn AI spending into measurable outcomes. These services let .NET and Azure developers provision, monitor, and optimize AI workloads more easily.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a version of its Gemini model tuned for cyber‑defense tasks such as threat detection and malware analysis. Builders can call it through Google Cloud to add specialized security capabilities without training their own models.
+
 ## 2026-12-17 04:31
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google released Gemini Titanium, a new version of its Gemini model that is specialized for cyber‑security tasks. Engineers can use it to automatically detect threats and generate protective recommendations.
