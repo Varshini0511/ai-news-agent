@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-17 00:01
+
+- **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 8/10) - OPTAgent presents a deployment‑aware ecosystem that lets an AI system select and coordinate multiple numerical optimization solvers based on problem features and resource limits. This gives engineers a plug‑and‑play way to add efficient, scalable optimization to their products.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released an evidence‑constrained multi‑agent framework that links large language model (LLM) agents to a closed‑loop design‑analysis verification process for mechanical engineering. This lets developers build agents that not only suggest designs but also automatically validate them against computational constraints, saving manual checking time.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - The SkillRefiner paper introduces an offline method that improves agent procedural skills by mining historical execution traces, avoiding costly new rollouts. Builders can use existing logs to refine their agents’ instructions without extra compute, speeding up iteration.
+- **[T3 Code Nightly 0.1.17-nightly.20261216.6345 (bf0c04403181)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261216.6345)** (T3 Code releases, 7/10) - The update also improves how delegate calls handle provider limits, preventing repeated failures and making long‑running workflows more reliable for developers.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 6/10) - Microsoft announced new Azure features that help track AI spending, automate model deployment, and monitor performance across the whole stack. Azure developers can use these tools to keep costs in check and get quicker feedback on how their models are running in production.
+
 ## 2026-12-16 23:32
 
 - **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a new multi‑agent framework that lets large language model agents use external tools while checking that the information they retrieve meets required conditions. This helps developers build more reliable design automation pipelines that can verify mechanical designs automatically.
