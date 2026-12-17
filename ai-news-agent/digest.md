@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-17 20:01
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google announced Gemini 4, its latest large language model, and highlighted its use in accelerating scientific research. Engineers can access Gemini 4 via API to get more accurate reasoning and data analysis for research‑focused applications.
+- **[Mojo v1.3.0 Release](https://mojolang.org/releases/v1.3.0/)** (Hacker News, 7/10) - Mojo version 1.3.0 was released, adding better GPU kernels and tighter integration with Python. The update lets developers write performance‑critical AI code in Mojo while still reusing existing Python libraries, speeding up model prototyping.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google released EmbeddingGemma, a set of embeddings tuned for biomedical text. Developers can use these embeddings to improve search, similarity, and classification for medical documents without training their own models.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 6/10) - The RSIGraph paper introduces a planner that recursively improves its own graph‑reasoning abilities, scaling to larger and more complex graphs. The approach can be adapted into custom agents that need to plan over network or dependency graphs, giving builders a new algorithmic tool.
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 6/10) - The paper proposes treating the prompt cache—a store of previously computed token embeddings—as a third kind of context for agents, alongside memory (what the agent knows) and skills (what the agent can do). This idea can reduce latency and cost when agents repeatedly access the same information.
+- **[Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449)** (arXiv cs.AI, 6/10) - A new method learns hidden software specifications by comparing a program to similar codebases, producing formal rules that describe expected behavior. Developers can use this to automatically generate tests or verify correctness without writing specifications by hand.
+
 ## 2026-12-17 19:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google AI introduced EmbeddingGemma, a new embedding model trained on biomedical text and data. Developers can use it to turn medical documents into vectors for search, clustering, or recommendation without building their own model.
