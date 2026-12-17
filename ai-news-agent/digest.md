@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-17 19:01
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, the latest version of its general‑purpose large language model, with higher accuracy and faster response times. It is available via Google Cloud, giving developers a stronger foundation for chatbots, code assistants, and data‑analysis tools.
+- **[v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352)** (Claude Code releases, 8/10) - Claude Code 2.1.352 adds a ‘/code‑review --stack’ command that reviews a whole branch chain and posts findings to each pull request. This makes large code‑review tasks faster for developers using Claude’s AI assistant.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a model that creates vector representations of biomedical text and data. Developers can use it to power search, clustering, or recommendation features in health‑related apps without training their own embeddings.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a specialized model aimed at detecting and responding to cyber‑threats. Security‑focused developers can plug it into monitoring pipelines to automatically flag suspicious activity with less false alarms.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 7/10) - Researchers built an agent that automatically creates rubrics to evaluate each step of reproducing machine‑learning papers. This lets developers track progress more clearly when trying to replicate research results.
+- **[RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](https://arxiv.org/abs/2612.25282)** (arXiv cs.AI, 7/10) - RoVeRSI lets an AI agent repeatedly improve its own settings using noisy feedback gathered in batches. This approach can reduce the amount of hand‑crafted engineering needed for continual model upgrades.
+- **[Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449)** (arXiv cs.AI, 7/10) - The paper introduces a way for AI to infer hidden specifications of code by looking at similar programs written by others. This can assist developers in automatically generating missing documentation or tests.
+
 ## 2026-12-17 18:32
 
 - **[Mistral takes aim at China’s open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)** (TechCrunch AI, 8/10) - Mistral released two new open‑weight models that are smaller but claim performance comparable to larger competitors. Open weights let developers fine‑tune or run the models locally without cloud fees.
