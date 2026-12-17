@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-17 22:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 9/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical text and data. It lets developers turn medical documents into vectors for similarity search, which can improve search and recommendation features in health‑care apps.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google announced Gemini 4, the latest version of its large language model, now being used in scientific workflows. The model can read and generate research data faster, helping developers build tools that automate parts of experiments.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The paper RSIGraph introduces a planner that improves itself while solving large graph problems, using a language model to write and run code iteratively. Builders can apply this approach to create agents that handle complex network or scheduling tasks without hand‑crafting algorithms.
+- **[AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217)** (arXiv cs.AI, 7/10) - AIDE is an end‑to‑end agent that designs stretchable electronic structures by predicting optimal geometries from performance goals. Engineers can use the system as a template for building AI‑driven design loops in other hardware domains.
+- **[Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247)** (arXiv cs.AI, 7/10) - The paper proposes a template‑guided agent that runs closed‑loop optimization of TCAD (technology computer‑aided design) simulations for semiconductor devices. The approach shows how to let an AI agent control external simulation tools, useful for anyone automating engineering software.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google unveiled Gemini Titanium, a specialized version of its Gemini model tuned for detecting cyber‑security threats. Developers can embed it in monitoring systems to automatically classify suspicious activity, reducing the need for custom rule sets.
+
 ## 2026-12-17 21:32
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model trained on biomedical literature. It lets developers add domain‑specific text search or similarity features to health apps without training their own model.
