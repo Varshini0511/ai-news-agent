@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-17 17:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google introduced EmbeddingGemma, a new embedding model tuned for biomedical text. Developers can use it to improve search, clustering, or similarity tasks in health‑care applications.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The RSIGraph paper proposes a recursively self‑improving planner that can handle large graph reasoning tasks. Developers could adapt the approach to build more capable graph‑based AI agents.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 6/10) - Google Flow released a more helpful creative AI agent that assists users in generating content. The agent framework could help developers prototype similar workflow‑oriented agents.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 6/10) - Google reported that Gemini 4 is helping scientists speed up research by automating data analysis and hypothesis generation. Builders can leverage the same model to add research‑assist features to their apps.
+- **[Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160)** (arXiv cs.AI, 6/10) - Researchers released a study on calibrating agentic LLMs for clinical prediction, focusing on confidence reliability. The work helps developers create medical AI systems that give trustworthy probability estimates.
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 6/10) - The Frames paper proposes treating the prompt cache—the part of a language model’s context that stores recent outputs—as a separate kind of memory for agents. This gives developers another lever to manage what information the model sees without changing the model itself.
+
 ## 2026-12-17 17:03
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a new language model built for cybersecurity tasks. It lets developers add threat‑detection or code‑review features that understand security‑related language.
