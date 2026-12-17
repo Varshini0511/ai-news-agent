@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-17 03:31
+
+- **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)** (Hacker News, 9/10) - Google released Gemini Live 1, a real‑time multimodal model that can process video and audio streams, and Gemini Live Duplex 1, which adds turn‑taking conversation. Builders can now add low‑latency vision‑language and continuous speech capabilities to their apps.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 8/10) - Researchers show that a frozen 4‑billion‑parameter decision model that only returns probability scores can be paired with a symbolic controller to solve multi‑step constraints without any text generation. This reduces latency and cost for agents that need logical planning.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - A new multi‑agent framework combines large language models with a verification loop to enforce physical constraints in mechanical design. Engineers can use it to build agents that propose design ideas and automatically check them for feasibility.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 7/10) - Researchers combine a large language model that translates problems into formal statements with a symbolic solver that proves them, using a “proof‑obligation” signal to guide the translation. This creates assistants that can reliably solve math or logic queries.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 6/10) - At the Ignite conference Azure announced new infrastructure features such as cost‑tracking dashboards and model‑versioning services to tie AI spend to business value. Engineers can use these tools to monitor usage, control costs, and move models into production more smoothly.
+
 ## 2026-12-17 03:02
 
 - **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft announced new Azure features that let you track AI spending and automatically scale resources for better performance. These tools make it easier for engineers to control costs and keep AI workloads running smoothly.
