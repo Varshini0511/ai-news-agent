@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-17 08:32
+
+- **[Ateve](https://www.producthunt.com/products/ateve)** (Product Hunt, 7/10) - Ateve launched a low‑cost search service designed specifically for AI agents, promising cheaper indexing than larger cloud providers. Developers can integrate it to give their agents fast retrieval without high API bills.
+- **[Vocci](https://www.producthunt.com/products/vocci)** (Product Hunt, 6/10) - Vocci is a web tool that turns chat conversations into actionable tasks for Claude (Anthropic) or Codex (OpenAI). It helps developers automate workflow creation from natural‑language instructions.
+
 ## 2026-12-17 07:31
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a new large language model tuned for cyber‑defense tasks. It can analyze security logs and suggest mitigations, helping engineers build AI‑powered threat detection tools.
