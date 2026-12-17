@@ -1,5 +1,16 @@
 # AI Digest
 
+## 2026-12-17 10:33
+
+- **[Caramel-2](https://www.producthunt.com/products/caramel-2-3)** (Product Hunt, 8/10) - Caramel‑2 is a free, open‑source text‑to‑speech model that produces human‑like voices and can be run locally. Developers can integrate high‑quality voice output into apps without paying for cloud services.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a new large language model tuned for cyber‑security tasks. Builders can use it to automatically detect threats, write defensive code, or generate security policies without training their own model.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 7/10) - Google Flow released an updated creative agent that can take user prompts, fetch assets, and stitch them into finished designs. It lets developers add a plug‑and‑play creative assistant to apps without writing the orchestration logic themselves.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The authors provide an open‑source implementation and benchmark results showing faster convergence on graphs with thousands of nodes.
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 7/10) - The Frames paper defines a third type of context for language agents called the prompt cache, separate from memory (what the agent knows) and skills (how it works). Using a cache can speed up repeated queries and let developers build cheaper, faster assistants.
+- **[InferCloud](https://www.producthunt.com/products/infercloud)** (Product Hunt, 7/10) - InferCloud launched a platform that lets developers spin up local inference servers and connect them to applications with minimal configuration. It simplifies deploying open‑source models for testing or on‑premise use.
+- **[Metergraph Fine Tuned Models](https://www.producthunt.com/products/metergraph)** (Product Hunt, 7/10) - Metergraph introduced a service that fine‑tunes open‑weight models on a company’s own production logs, then serves the customized model via an API. This lets engineers add domain‑specific knowledge without building a full training pipeline.
+- **[Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160)** (arXiv cs.AI, 6/10) - Researchers propose a method to calibrate agentic large language models so their confidence scores match real‑world accuracy in clinical predictions. This helps developers create trustworthy health‑assistant tools that know when to defer to a human.
+
 ## 2026-12-17 10:02
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 8/10) - Google announced Gemini Titanium, a new large language model tuned for cybersecurity tasks. It lets developers add advanced threat‑detection and response features to their applications without training their own models.
