@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-17 06:01
+
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a new large language model tuned for cyber‑defense tasks such as threat detection and incident analysis. Builders can leverage its security‑focused capabilities to add smarter, domain‑specific defenses to their applications without training their own models.
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 7/10) - The Frames paper proposes treating the prompt cache as a third type of agent context alongside memory and skills, allowing selective reuse of recent computations. This helps developers reduce token costs and latency when building long‑running or multi‑step agents.
+- **[CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory](https://arxiv.org/abs/2612.25402)** (arXiv cs.AI, 7/10) - The CLAREX paper describes a system that expands legal query terms and rewrites queries using a graph of past interactions, which improves finding the right statutes. Engineers building domain‑specific search agents can use the graph‑based memory idea to translate informal user language into formal legal terminology.
+- **[Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449)** (arXiv cs.AI, 7/10) - The paper introduces a technique for automatically learning hidden program specifications by comparing a codebase to similar projects and extracting common behavior patterns. AI coding tools can use this to generate tests, constraints, or documentation for code that currently lacks explicit specifications.
+
 ## 2026-12-17 05:31
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 9/10) - Google announced Gemini Titanium, a new version of its Gemini model tuned for real‑time cyber‑security tasks such as threat detection and response. Builders can use its API to add fast, on‑device security analytics to their apps without training their own models.
