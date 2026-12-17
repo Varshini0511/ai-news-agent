@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-17 20:17
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, its latest large language model designed to accelerate scientific research. The model is available through Google Cloud, enabling engineers to run experiments or build tools that need cutting‑edge reasoning.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. It lets developers turn medical documents into vectors that can be searched or compared more accurately.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The paper RSIGraph proposes a self‑improving planner that can handle large graph‑reasoning tasks better than standard language models. Builders of AI agents can adapt the algorithm to improve planning in complex workflows.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 7/10) - The authors present a self‑improving rubric‑generation agent that helps evaluate progress on machine‑learning paper reproduction. The agent can be repurposed to create checklists for any multi‑step AI workflow.
+- **[AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217)** (arXiv cs.AI, 7/10) - AIDE is an end‑to‑end agentic system for inverse structural design of stretchable electronics, turning design goals into geometry automatically. The framework demonstrates how to couple simulation tools with language‑model agents, useful for other engineering design tasks.
+
 ## 2026-12-17 20:01
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google announced Gemini 4, its latest large language model, and highlighted its use in accelerating scientific research. Engineers can access Gemini 4 via API to get more accurate reasoning and data analysis for research‑focused applications.
