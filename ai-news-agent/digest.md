@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-17 00:31
+
+- **[T3 Code Nightly 0.1.17-nightly.20261217.6347 (24076bc88d63)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261217.6347)** (T3 Code releases, 7/10) - T3 Code Nightly 0.1.17 adds the ability to open files in new tabs without losing the current preview, along with several bug fixes and performance improvements. These changes make the code editor faster and more convenient for developers writing AI‑related scripts.
+- **[Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)** (Simon Willison, 6/10) - Datasette Enrichments added support for Datasette Agent, letting an LLM agent run row‑by‑row transformations on a database table. This makes it easier to build simple data‑processing pipelines that are driven by AI.
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 6/10) - Researchers introduced a multi‑agent framework that forces large language model agents to follow evidence rules when designing mechanical parts. Builders can use the approach to make AI‑guided design loops more reliable.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 6/10) - SkillRefiner learns to improve the step‑by‑step instructions (skills) that agents use by analyzing past execution logs, without needing new simulations. This lets developers upgrade agent capabilities cheaply from existing data.
+- **[Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller](https://arxiv.org/abs/2612.23085)** (arXiv cs.AI, 6/10) - A frozen 4‑billion‑parameter model returns probability scores for given options, and a separate symbolic controller decides the next step, eliminating any text generation. This design reduces compute cost for multi‑step reasoning tasks.
+
 ## 2026-12-17 00:01
 
 - **[OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems](https://arxiv.org/abs/2612.23020)** (arXiv cs.AI, 8/10) - OPTAgent presents a deployment‑aware ecosystem that lets an AI system select and coordinate multiple numerical optimization solvers based on problem features and resource limits. This gives engineers a plug‑and‑play way to add efficient, scalable optimization to their products.
