@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-17 02:31
+
+- **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent framework that lets large language models (LLMs) retrieve information and enforce it as computational constraints for mechanical design. Builders can use this approach to create agents that verify design steps automatically, reducing costly trial‑and‑error.
+- **[SkillRefiner: Offline Skill Refinement from Historical Agent Traces](https://arxiv.org/abs/2612.22969)** (arXiv cs.AI, 7/10) - The SkillRefiner paper presents a way to improve procedural “skills” for agents by analyzing past execution traces without running new simulations. This helps developers refine agent behavior offline, saving compute time when training complex task agents.
+- **[Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging](https://arxiv.org/abs/2612.22994)** (arXiv cs.AI, 7/10) - The authors propose a method that combines neural language models with symbolic solvers, using the language model to translate problems into a form the solver can handle. This hybrid technique lets developers build systems that understand natural language queries but still perform rigorous logical reasoning.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - At the Ignite conference Microsoft announced a set of Azure infrastructure features that let developers track AI model usage, cost, and performance across a deployment. These tools make it easier for .NET teams to control spending and optimize AI workloads in production.
+
 ## 2026-12-17 02:01
 
 - **[An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)** (arXiv cs.AI, 6/10) - Researchers released a new multi‑agent system that lets a large language model (LLM) pull in external data and enforce it as a hard requirement during mechanical design. This makes it easier for developers to build AI‑assisted design tools that reliably follow engineering rules.
