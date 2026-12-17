@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-17 19:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google AI introduced EmbeddingGemma, a new embedding model trained on biomedical text and data. Developers can use it to turn medical documents into vectors for search, clustering, or recommendation without building their own model.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 7/10) - Google released Gemini 4, a large language model tuned for scientific workflows and data analysis. It can draft experiment plans, interpret results, and generate code, letting researchers automate routine tasks faster.
+- **[Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)** (Hugging Face, 7/10) - Hugging Face updated the vLLM inference server to support segmentation masks and text‑free pointing for the Molmo 3 multimodal model. This lets developers build image‑segmentation or click‑based interfaces without writing custom post‑processing code.
+- **[T3 Code Nightly 0.1.17-nightly.20261217.6386 (180b54c5c5e6)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261217.6386)** (T3 Code releases, 7/10) - The T3 Code project released nightly build 0.1.17, adding faster pull‑request editing, spreadsheet link previews, and HTML report viewing. Developers using T3 can immediately benefit from smoother code‑review workflows.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 6/10) - The RSIGraph paper presents a planner that can improve its own graph‑reasoning strategies over time, scaling to larger and more complex graphs. Builders of AI agents can adopt its self‑improving loop to make graph‑based decision making more reliable.
+
 ## 2026-12-17 19:01
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, the latest version of its general‑purpose large language model, with higher accuracy and faster response times. It is available via Google Cloud, giving developers a stronger foundation for chatbots, code assistants, and data‑analysis tools.
