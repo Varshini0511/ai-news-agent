@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-17 09:32
+
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - Microsoft announced new Azure services that let companies track AI spending, optimize workloads, and move models between on‑premises and cloud more easily. Azure developers can use these tools to keep costs under control while scaling their AI applications.
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 6/10) - The paper introduces the idea of a prompt cache as a third kind of context that an AI agent can keep, separate from its memory and its skills. This helps engineers design agents that reuse earlier prompts more efficiently and stay within token limits.
+- **[CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory](https://arxiv.org/abs/2612.25402)** (arXiv cs.AI, 6/10) - CLAREX describes a system that expands legal search terms and rewrites queries using a graph‑based memory of past interactions to improve document retrieval. Developers building legal or other specialized search agents can adopt the techniques to get more accurate results from sparse queries.
+- **[Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449)** (arXiv cs.AI, 6/10) - The paper presents a method for automatically extracting hidden specifications of software by comparing it to similar programs, helping fill gaps in documentation. This can be turned into tools that generate tests or verify code without requiring developers to write specifications manually.
+
 ## 2026-12-17 09:20
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 9/10) - Google announced Gemini Titanium, a new large language model optimized for cyber‑security tasks. It gives developers a model that can analyze threats and generate defensive code, which can speed up building security‑aware AI systems.
