@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-17 05:31
+
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 9/10) - Google announced Gemini Titanium, a new version of its Gemini model tuned for real‑time cyber‑security tasks such as threat detection and response. Builders can use its API to add fast, on‑device security analytics to their apps without training their own models.
+- **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)** (Hacker News, 7/10) - Google introduced Gemini Live 1 and Gemini Live Duplex 1, models that process live video and audio streams and can generate spoken responses in real time. Developers can embed these into chat‑bots or virtual assistants that need to understand and reply during live calls.
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 7/10) - At Microsoft Ignite, Azure unveiled new infrastructure features, including Azure AI Foundry and tighter cost‑monitoring tools, to help teams turn AI spend into measurable product value. The updates let .NET and Azure developers provision, test, and track AI workloads more efficiently and at predictable cost.
+
 ## 2026-12-17 05:01
 
 - **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)** (Hacker News, 9/10) - Google released Gemini Live 1 and Gemini Live Duplex 1, models built for low‑latency, real‑time interaction and multi‑modal conversation. Developers can embed these in chatbots or voice assistants where fast response is critical.
