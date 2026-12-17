@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-17 23:45
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 9/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical texts and data. Developers can use it to turn medical documents into vectors for fast similarity search, clustering, or retrieval without training their own model.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google announced Gemini 4, a large language model aimed at scientific research, with built‑in tools for data analysis and hypothesis generation. Researchers and engineers can call the model via API to accelerate experiment design and literature review.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 7/10) - Google Flow added a new “creative agent” that can generate, edit, and combine media assets based on natural‑language prompts. It lets developers embed a ready‑made multimodal assistant into apps for tasks like image synthesis or copywriting.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The RSIGraph paper introduces a recursively self‑improving planner that can reason over large graphs by breaking them into smaller sub‑problems. This approach can be reused to build agents that need to navigate complex networks, such as supply‑chain or knowledge‑graph applications.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 7/10) - A new agent called the Self‑Improving Rubric‑Generation Agent automatically writes evaluation rubrics for reproducing machine‑learning papers and refines them over time. It provides a template for building agents that create and update task‑specific checklists.
+- **[AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217)** (arXiv cs.AI, 6/10) - AIDE is an end‑to‑end agent that designs stretchable electronic structures by iteratively proposing layouts and receiving simulation feedback. The system demonstrates how to couple an LLM with a physics simulator for closed‑loop design loops.
+
 ## 2026-12-17 23:32
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical text and data. It lets developers add domain‑specific semantic search and similarity matching to health‑tech apps without building their own model.
