@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-17 21:32
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model trained on biomedical literature. It lets developers add domain‑specific text search or similarity features to health apps without training their own model.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The arXiv paper “RSIGraph” proposes a recursively self‑improving planner for large‑scale graph reasoning with language models. The algorithm could be incorporated into custom agents that need to plan over complex graph structures.
+- **[rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0)** (OpenAI Codex releases, 7/10) - OpenAI updated its Codex model for Rust to version 0.179.0, improving code generation quality and adding new standard‑library support. Rust developers can now get more accurate autocomplete and snippet suggestions directly in their editors.
+- **[Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/)** (Simon Willison, 6/10) - Simon Willison released Datasette Paper, a plugin that lets users edit Markdown collaboratively inside a Datasette database. It gives developers a lightweight way to add live documentation or notes to data projects.
+- **[datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)** (Simon Willison, 6/10) - The datasette‑enrichments‑re2 0.2a0 plugin adds regular‑expression transformations on SQLite tables using Google’s re2 engine, plus preview hints for the upcoming Datasette Agent. This helps developers clean or reshape data safely inside their existing SQLite‑backed apps.
+
 ## 2026-12-17 21:02
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google announced Gemini 4, the latest version of its large language model, with higher reasoning ability and multimodal input. It can be accessed via the Gemini API, letting developers add more capable chat or analysis features to their apps.
