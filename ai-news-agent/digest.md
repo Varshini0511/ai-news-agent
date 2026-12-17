@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-17 09:04
+
+- **[RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](https://arxiv.org/abs/2612.25282)** (arXiv cs.AI, 7/10) - Researchers introduced RoVeRSI, a method that lets AI agents improve themselves by using noisy feedback collected in batches. This could let developers create agents that get better over time without rewriting their code.
+- **[Towards Pretraining and Scaling Pure Boolean Language Models](https://arxiv.org/abs/2612.25444)** (arXiv cs.AI, 7/10) - Researchers explored training language models made entirely of Boolean logic gates instead of real‑valued weights. Boolean models could run on very low‑power hardware, offering a path to tiny, fast AI components.
+- **[Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449)** (arXiv cs.AI, 7/10) - The paper presents a technique for automatically extracting hidden software specifications by looking at similar code pieces. This helps developers verify program behavior without writing exhaustive test suites.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, a specialized model focused on cybersecurity, red teaming, and vulnerability detection. While access is currently limited to security partners, it shows how fine-tuned frontier models can automate complex code security analysis.
+
 ## 2026-12-17 08:32
 
 - **[Ateve](https://www.producthunt.com/products/ateve)** (Product Hunt, 7/10) - Ateve launched a low‑cost search service designed specifically for AI agents, promising cheaper indexing than larger cloud providers. Developers can integrate it to give their agents fast retrieval without high API bills.
