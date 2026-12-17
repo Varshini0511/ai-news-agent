@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-17 12:34
+
+- **[The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/)** (Microsoft AI / Azure, 8/10) - At Microsoft Ignite, Azure announced new services that track AI model spending, automate scaling, and add built‑in security policies. These tools let engineers manage production AI workloads more efficiently and keep costs aligned with business value.
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 7/10) - A new paper introduces 'Frames,' defining prompt caching as a distinct context management layer alongside long-term memory and functional skills. This provides AI engineers with a clear conceptual model to optimize token usage, context retrieval, and latency in multi-turn agents.
+- **[Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449)** (arXiv cs.AI, 6/10) - A new technique learns hidden software specifications by comparing a program with structurally similar peers, producing likely invariants and test cases. Builders of automated testing or code‑analysis tools can use this to generate specs without manual effort.
+
 ## 2026-12-17 12:02
 
 - **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 8/10) - Google announced Gemini Titanium, a new version of its Gemini model tuned for cyber‑defense tasks like threat detection and malware analysis. Developers of security tools can use its stronger reasoning on code and logs to build faster, more accurate protection systems.
