@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-18 10:03
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma for Biomedicine, an open domain-specific text embedding model optimized for medical data. It helps developers building healthcare software improve search accuracy and Retrieval-Augmented Generation (RAG) performance on clinical texts.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - The team created "acumen", a method that lets coding agents add package‑specific knowledge by reading skill files instead of retraining the model. Developers can quickly adapt general agents to new libraries without costly model updates.
+- **[PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents](https://arxiv.org/abs/2612.27692)** (arXiv cs.AI, 7/10) - PRISM‑DS presents a framework that automatically selects the right data‑science tools and model choices based on the task description. This can speed up building end‑to‑end AI pipelines without manual trial‑and‑error.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - Researchers released Agent Arena, a platform that runs large numbers of randomized trials to compare AI agents on knowledge tasks. It lets developers benchmark their own agents against a common set of tests.
+
 ## 2026-12-18 09:34
 
 - **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 6/10) - The authors introduced Acumen, a system that automatically creates and refines package-specific instructions to improve coding agent performance on specialized software libraries. This is useful for developers wanting to improve AI coding assistant accuracy on custom or internal codebases without fine-tuning.
