@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-18 11:33
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma for Biomedicine, a specialized open-weights embedding model tuned for medical literature. It helps developers building biomedical search and Retrieval-Augmented Generation (RAG) applications achieve higher accuracy on domain-specific terminology.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - A new research paper introduces a method to make activation steering consistent when using stochastic sampling in language models. This allows developers to steer model output behavior dynamically at runtime without fine-tuning weights.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - A research paper analyzes the architectural and security patterns required to transition AI agents from simple assistants to production enterprise coworkers. It provides builders with actionable guidance on governance, permissioning, and tool-execution safety.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - Researchers presented Agent Arena, an evaluation system using randomized controlled trials to measure agent performance across complex tasks. It offers developers a systematic framework to benchmark agent task completion rates and API operational costs.
+
 ## 2026-12-18 11:04
 
 - **[rust-v0.180.0-alpha.6](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version rust‑v0.180.0‑alpha.6, a code‑generation model tuned for the Rust programming language. Rust developers can now get autocomplete and function suggestions that understand Rust’s ownership rules, speeding up development.
