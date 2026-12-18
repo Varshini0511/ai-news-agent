@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-18 08:05
+
+- **[Habit Spatial](https://www.producthunt.com/products/rtrvr-ai)** (Product Hunt, 7/10) - Habit Spatial provides ready‑made reinforcement‑learning environments that simulate 3D CAD models and realistic physics, so you can train agents without building the world yourself. This saves time for anyone building robot or simulation‑based AI projects.
+- **[Infinomni](https://www.producthunt.com/products/infinomni)** (Product Hunt, 7/10) - Infinomni lets you create and modify 3D robot simulation scenes on the fly, letting developers test control code instantly in a visual environment. It helps reduce the iteration cycle for robotics and simulation work.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google released EmbeddingGemma for Biomedicine, a specialized text embedding model tuned for biomedical research and healthcare data. It enables developers to build more accurate vector search and Retrieval-Augmented Generation (RAG) systems for medical applications.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 6/10) - Researchers introduced Acumen, a method that automatically generates and optimizes package-specific skills for AI coding agents. This provides developers with an automated way to boost agent accuracy on custom codebases without fine-tuning model weights.
+- **[Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611)** (arXiv cs.AI, 6/10) - A research paper introduced LACE to evaluate how low-rank model compression impacts multi-step reasoning, memory, and tool use in AI agents. It helps engineers understand the exact functional trade-offs when deploying compressed models in agent pipelines.
+- **[PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents](https://arxiv.org/abs/2612.27692)** (arXiv cs.AI, 6/10) - Researchers created PRISM-DS, a framework that enables data-science agents to inspect data context and dynamically generate matching agent skills. It offers useful design patterns for developers building autonomous data-analysis agents.
+- **[Termexo Server](https://www.producthunt.com/products/termexo)** (Product Hunt, 6/10) - Termexo Server launched as a lightweight remote terminal designed to run AI agents on isolated servers that cannot access external package managers. It provides a practical infrastructure solution for engineers deploying agents into secure or offline environments.
+
 ## 2026-12-18 07:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new model that turns biomedical text into numeric vectors (embeddings). Developers can use it to add domain‑specific search, similarity, or recommendation features to health‑related applications without training their own model.
