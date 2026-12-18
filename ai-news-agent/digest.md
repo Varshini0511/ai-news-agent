@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-18 19:03
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a new vector‑embedding model trained on biomedical literature. Developers can use it to power similarity search, clustering, and retrieval for medical records or research papers without building their own embeddings.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - The acumen paper proposes a system where coding agents load “skills” for specific software packages at runtime, improving task performance without retraining the base model. This approach helps create flexible code‑generation assistants that adapt to new libraries quickly.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - A new paper describes Reliable Activation Steering, a technique that nudges a language model’s output by adjusting its hidden activations during sampling, avoiding any weight changes. This lets engineers fine‑tune model behaviour on the fly with minimal compute.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - The study "From Assistants to Coworkers" defines what an enterprise AI agent is and outlines safety, data‑access, and integration patterns for agents that act on company tools. It gives builders a practical checklist for deploying production‑grade agents.
+
 ## 2026-12-18 18:31
 
 - **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 8/10) - The paper introduces a system that lets coding agents load small skill packages to learn the specifics of a programming library without retraining the whole model. This makes it easy to add support for new packages quickly while keeping the base model unchanged.
