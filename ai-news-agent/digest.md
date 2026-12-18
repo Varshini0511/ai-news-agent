@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 21:03
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma for Biomedicine, a vector embedding model trained on biomedical text and data. Developers can use it to turn medical documents into numerical vectors for similarity search, classification, or retrieval without building their own model.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - The paper introduces a method called Reliable Activation Steering that adjusts a language model’s hidden activations to guide its output, without fine‑tuning the weights. This gives developers a lightweight way to make LMs follow constraints or style guidelines.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 7/10) - Agent Arena is an open‑source platform that runs large‑scale randomized trials to compare AI agents on real‑world tasks. Builders can plug in their own agents and get statistically sound performance metrics.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - acumen is a framework that lets coding agents acquire package‑specific knowledge by loading small ‘skill’ modules instead of retraining the whole model. Developers can extend a general‑purpose code assistant with new libraries quickly.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, a new large language model focused on cyber‑defense tasks such as threat analysis and malware detection. It lets security teams integrate a powerful AI directly into their monitoring pipelines.
+
 ## 2026-12-18 20:42
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a model that converts biomedical text into numerical vectors for search, clustering, and classification. Developers building health‑related AI can use it to add semantic capabilities without training their own model.
