@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 16:31
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google announced Gemini 4, the latest version of its large language model, with stronger reasoning and scientific‑paper understanding abilities. It lets engineers build more accurate research assistants, data‑analysis tools, or code‑generation bots.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model trained specifically on biomedical texts and data. Developers can use it to turn medical documents into numeric vectors for fast similarity search or classification without building their own model.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - The paper introduces a method that lets coding agents learn how to use specific software libraries by reading written instructions, without changing the underlying model. This helps developers add new capabilities to AI assistants quickly and with less engineering work.
+- **[Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611)** (arXiv cs.AI, 7/10) - The authors examine how compressing a language model with low‑rank factorization changes the performance of agents that act on the model’s output. This helps engineers understand trade‑offs when they try to make models cheaper to run while keeping agent abilities intact.
+- **[Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill](https://arxiv.org/abs/2612.27668)** (arXiv cs.AI, 7/10) - The paper describes a 13‑step process for specifying and verifying what an AI coding agent should do before it writes code, focusing on an Excel‑audit skill. It gives a practical framework for teams that want to ensure AI‑generated code meets exact requirements.
+
 ## 2026-12-18 16:28
 
 - **[Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)** (OpenAI Blog, 9/10) - OpenAI released GPT‑Live‑1.2, a version of ChatGPT that can process video and audio at the same time, letting the model watch what you share while you speak and reply instantly. This enables developers to add live video chat features to apps without building separate video‑analysis pipelines.
