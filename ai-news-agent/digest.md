@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-18 21:31
+
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 8/10) - The paper defines enterprise AI agents that can read internal documents and operate production tools, and discusses safety and governance concerns. It offers practical design guidelines for building workplace assistants and coworker bots.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a model that converts biomedical text into numeric vectors for similarity search. Developers building health‑focused search or recommendation systems can call it via Google’s AI API.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - A new method called activation steering lets developers bias a language model’s output by tweaking internal activations, without changing the model weights. This provides a lightweight way to tailor model behavior for specific tasks.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 7/10) - Authors released Agent Arena, a platform for running large‑scale randomized trials that compare AI agents on interactive tasks. Developers can use it as a benchmark to evaluate and improve their own agents.
+
 ## 2026-12-18 21:03
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma for Biomedicine, a vector embedding model trained on biomedical text and data. Developers can use it to turn medical documents into numerical vectors for similarity search, classification, or retrieval without building their own model.
