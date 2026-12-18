@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-18 04:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a text‑embedding model that has been fine‑tuned on biomedical literature. It lets developers turn medical documents into numeric vectors for similarity search or clustering without training their own model.
+- **[AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217)** (arXiv cs.AI, 7/10) - AIDE is an end‑to‑end agent that designs stretchable electronic structures by proposing and testing layouts in a loop (inverse structural design). Engineers can adapt the framework to other design problems, using its built‑in optimization cycle to explore large design spaces quickly.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 6/10) - The RSIGraph paper describes a planner that can improve its own graph‑reasoning ability by repeatedly training on the results it generates (recursive self‑improvement). Builders of AI agents can apply this technique to handle larger, more complex graph problems such as routing or knowledge‑base queries.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 6/10) - The authors introduce PaperBench, an automatic agent that creates detailed rubrics for reproducing machine‑learning research papers. Developers can use it to set up reproducible pipelines and benchmark their own automation tools with clear, task‑specific criteria.
+
 ## 2026-12-18 04:03
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a text‑embedding model trained specifically on biomedical literature. It lets developers build search, clustering, or classification features for medical documents without having to fine‑tune a general model.
