@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-18 16:01
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, its latest large language model that claims higher accuracy on scientific benchmarks. It can be accessed via the Gemini API, letting developers build research assistants that understand complex technical language.
+- **[OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)** (TechCrunch AI, 8/10) - OpenAI launched a live video chat feature in ChatGPT, powered by a new model called GPT‑Live‑1.2 that can process video and respond in real time. This opens up possibilities for building conversational agents that understand and generate video content, expanding the kinds of applications developers can create.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a new embedding model tuned for biomedical text. Developers can use it to turn medical documents into vectors for search or classification without training their own model.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 7/10) - The Agent Arena framework lets developers run large‑scale randomized trials of AI agents on shared tasks and collect standardized metrics. It provides a reproducible way to compare and improve agentic systems.
+- **[PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents](https://arxiv.org/abs/2612.27692)** (arXiv cs.AI, 7/10) - PRISM‑DS links a data‑science task’s profile (data type, metrics, constraints) directly to the appropriate LLM skills, creating a tighter loop between the problem and the model’s actions. This can streamline building end‑to‑end AI‑driven data‑science pipelines.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, a model focused on cyber‑defense tasks such as threat detection and log analysis. Security engineers can plug it into monitoring pipelines to get AI‑assisted alerts.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - A new paper describes 'activation steering', a technique to bias a language model’s output by adjusting hidden‑layer activations at inference time. This lets engineers experiment with model behavior without fine‑tuning or extra training.
+
 ## 2026-12-18 15:33
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. Developers can use it to turn medical documents into vectors for search or classification without building their own model.
