@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 20:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text and data. Builders can use it to index research papers, retrieve relevant medical information, or power domain‑specific search features.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 7/10) - The Agent Arena framework lets researchers run large, randomized trials to compare AI agents on real tasks. Builders can use it to benchmark their own agents and see how they stack up against competitors.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - The paper introduces a method that lets coding agents learn how to use specific software packages by reading written instructions, without needing to change the underlying model. This approach could let developers add support for new libraries quickly and keep agents lightweight.
+- **[Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611)** (arXiv cs.AI, 7/10) - This study measures how compressing large language models with low‑rank factorization changes the performance of agents that reason or code. It gives developers concrete data on the trade‑offs when they run agents on cheaper hardware.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, a model aimed at defending against advanced cyber threats. Security‑focused models can help developers build safer AI services and detect malicious activity.
+
 ## 2026-12-18 19:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model tuned for biomedical text. Developers can use it to turn medical documents into vectors for faster search and similarity matching.
