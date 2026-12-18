@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 23:02
+
+- **[From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched)** (OpenAI Blog, 7/10) - OpenAI reported that its models run faster on its own Etched chips after building a custom Kimi‑K3 kernel. Faster inference means lower latency and cheaper compute for developers who host OpenAI models.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a model that creates vector representations of biomedical text. Builders can use it to power search, clustering, or recommendation features in health‑care applications.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 7/10) - The paper "From Assistants to Coworkers" analyzes how AI agents are deployed in companies, reading internal data and using production tools. Its findings help engineers design enterprise‑grade agents that follow policy and audit requirements.
+- **[rust-v0.180.0-alpha.9](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.180.0‑alpha.9 of the Codex Rust library, adding new completions and bug fixes. Rust developers can now get more accurate code suggestions directly from the OpenAI API.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - A new arXiv paper describes "activation steering", a way to guide a language model’s output without changing its weights. Developers can apply this to build safer or more controllable chatbots using existing models.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - "Agent Arena" introduces a large‑scale testing platform for measuring AI agents on real‑world tasks. Builders can use the framework to benchmark their own agents against a common set of challenges.
+
 ## 2026-12-18 22:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - EmbeddingGemma for Biomedicine is a new embedding model trained on biomedical texts and data. Developers can use it to turn medical documents into vectors for search, clustering, or recommendation without training their own model.
