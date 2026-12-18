@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 03:39
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google released Gemini 4, its latest large language model, and highlighted its use in speeding up scientific research. The model is available via Google AI APIs, giving developers a powerful, up‑to‑date LLM for research‑oriented applications.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical text. It lets developers add semantic search or similarity matching for health data without building their own model.
+- **[Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](https://arxiv.org/abs/2612.25352)** (arXiv cs.AI, 7/10) - Researchers propose treating the prompt cache as a separate kind of context for language agents, alongside memory (what the agent knows) and skills (how it works). Understanding this third category can make your agents retrieve past prompts more efficiently and reduce repeated computation.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 6/10) - Researchers released RSIGraph, a recursively self‑improving planner that can handle large graph‑reasoning tasks. The approach could be integrated into agents that need to navigate complex network data.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 6/10) - PaperBench presents a self‑improving rubric‑generation agent that evaluates progress on reproducing ML papers. This agent can be adapted to automate quality checks in long‑running research pipelines.
+
 ## 2026-12-18 03:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a set of vector embeddings trained on biomedical literature. Developers can use it to turn medical documents into searchable numeric representations for health‑focused search or recommendation systems.
