@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 03:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a set of vector embeddings trained on biomedical literature. Developers can use it to turn medical documents into searchable numeric representations for health‑focused search or recommendation systems.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - Researchers introduced RSIGraph, an agent that recursively improves its own planning ability for graph‑based reasoning tasks. The technique can inspire more efficient reasoning modules in AI agents that work with network data.
+- **[Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](https://arxiv.org/abs/2612.25247)** (arXiv cs.AI, 7/10) - Researchers created a template‑guided, general‑purpose agent that writes and runs TCAD (technology computer‑aided design) scripts to optimize semiconductor devices. The approach can be adapted for other simulation‑driven optimization problems.
+- **[Learning Latent Specifications from Structural Peers](https://arxiv.org/abs/2612.25449)** (arXiv cs.AI, 7/10) - A new method learns hidden software specifications by comparing a program to similar codebases, reducing the need for manually written tests. This can help engineers automatically generate test suites and catch bugs earlier.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, a version of its Gemini model tuned to detect cyber‑security threats. Security teams could integrate the model to flag suspicious activity, though it is not yet publicly available.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 6/10) - Google introduced Flow, an AI agent that helps users create and edit creative content through conversational steps. Builders can study its multi‑step interaction design when creating their own agents.
+
 ## 2026-12-18 03:01
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google unveiled Gemini 4, a large language model designed to speed up scientific research tasks. Researchers can use its API to run experiments, analyze data, or generate code faster.
