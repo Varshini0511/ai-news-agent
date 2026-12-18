@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 04:03
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a text‑embedding model trained specifically on biomedical literature. It lets developers build search, clustering, or classification features for medical documents without having to fine‑tune a general model.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a large language model fine‑tuned for cybersecurity tasks such as threat detection and log analysis. Security engineers can call the model via API to add AI‑powered assistance to their monitoring and response tools.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - A paper called RSIGraph describes a planner that repeatedly improves its own graph‑reasoning code, handling larger and more complex graphs over time. This technique can be reused to build agents that need reliable graph algorithms, such as network analysis or recommendation systems.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 7/10) - A new self‑improving rubric‑generation agent can automatically create detailed evaluation criteria for reproducing machine‑learning papers and gets better with use. The approach can be adapted to create automated checklists for any long‑running AI workflow.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 6/10) - Google introduced a new creative agent inside its Flow platform that can generate and edit visual assets on request. Developers can embed this agent in design‑oriented apps to give users instant AI‑driven creative assistance.
+- **[Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160)** (arXiv cs.AI, 6/10) - Researchers released methods for calibrating the confidence scores of agentic LLMs when they make clinical predictions, making the outputs more trustworthy. Builders of health‑tech applications can apply these calibration tricks to ensure AI‑driven risk scores are reliable.
+
 ## 2026-12-18 03:39
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google released Gemini 4, its latest large language model, and highlighted its use in speeding up scientific research. The model is available via Google AI APIs, giving developers a powerful, up‑to‑date LLM for research‑oriented applications.
