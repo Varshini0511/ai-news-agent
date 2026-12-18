@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-18 11:04
+
+- **[rust-v0.180.0-alpha.6](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version rust‑v0.180.0‑alpha.6, a code‑generation model tuned for the Rust programming language. Rust developers can now get autocomplete and function suggestions that understand Rust’s ownership rules, speeding up development.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - The paper introduces acumen, a method that lets a general‑purpose coding agent load package‑specific skills without retraining the underlying model. Developers can quickly add support for new libraries by writing small skill modules, speeding up agent customization.
+- **[Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill](https://arxiv.org/abs/2612.27668)** (arXiv cs.AI, 7/10) - The audit‑xls skill paper describes a 13‑step protocol for verifying that a coding agent has produced the intended spreadsheet behavior. Teams can adopt this checklist to automate regression testing of AI‑generated code.
+- **[PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents](https://arxiv.org/abs/2612.27692)** (arXiv cs.AI, 7/10) - PRISM‑DS introduces a loop that matches data‑science tasks, their evaluation metrics, and the appropriate agent skills automatically. This streamlines building end‑to‑end AI pipelines that choose the right model and preprocessing steps for a given dataset.
+- **[T3 Code Nightly 0.1.17-nightly.20261218.6418 (22832409ffc6)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17-nightly.20261218.6418)** (T3 Code releases, 7/10) - T3 Code Nightly 0.1.17 adds support for selecting GitHub accounts per repository, Cohere‑based local voice dictation, and previewing attached text files. These features let AI‑assisted coding agents work more naturally with version control and spoken input.
+- **[OpenQodex](https://www.producthunt.com/products/openqodex)** (Product Hunt, 7/10) - OpenQodex released an open‑source tool that lets developers run AI‑powered code reviews using their own API key. It can help engineers automatically spot bugs or style problems without needing a paid hosted service.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google released EmbeddingGemma for Biomedicine, a specialized open-source embedding model tailored for medical data. It helps developers build accurate vector search and Retrieval-Augmented Generation (RAG) systems for healthcare applications.
+
 ## 2026-12-18 10:34
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical literature. It lets developers turn medical text into vectors for better search, clustering, and similarity matching in health‑focused apps.
