@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 15:33
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. Developers can use it to turn medical documents into vectors for search or classification without building their own model.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a language model aimed at cyber‑security tasks such as threat detection and code review. It gives security engineers a ready‑to‑use model that understands security terminology, saving time on custom training.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 6/10) - Google Flow introduced a new creative‑assistant that can generate and edit media through natural language commands. Builders can embed Flow into apps to let users create images or videos without writing code.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - The paper presents Activation Steering, a way to guide a language model’s output by tweaking its internal signals instead of changing its weights. This lets developers add simple safety or style controls to existing models with minimal effort.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - The study describes how AI agents are being used inside companies to read documents, run tools, and act without step‑by‑step approval. It provides design patterns that developers can follow to build similar workplace agents.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - Agent Arena is an open‑source benchmark that runs large numbers of head‑to‑head tests of AI agents on real tasks. Developers can use it to compare their own agents against strong baselines.
+
 ## 2026-12-18 15:02
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. It lets developers add fast, domain‑specific vector search to health‑care apps without training their own model.
