@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 00:02
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google announced Gemini 4, the latest large language model in the Gemini series, with stronger reasoning and code generation abilities. It gives engineers a more capable general‑purpose AI to integrate into apps, agents, and data‑analysis tools.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text and data. Developers can use it to turn medical documents into vectors for fast similarity search or downstream ML pipelines.
+- **[Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)** (Hacker News, 7/10) - A community member shared a set of DeepSeek Harness plugins that add Kanban boards, hand‑off flows, side‑car services, and YAML workflow support to the DeepSeek model. These plugins let developers quickly build task‑oriented agents without writing custom integration code.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 6/10) - The paper RSIGraph introduces a planner that repeatedly improves its own graph‑reasoning strategies, allowing large language models to handle bigger and more complex graph problems. Builders of knowledge‑graph or network‑analysis tools can adopt the approach to boost accuracy and scalability.
+- **[Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160)** (arXiv cs.AI, 6/10) - Researchers released a study on calibrating agentic large language models for clinical prediction, showing how to adjust confidence scores so predictions align with real‑world risk levels. This helps developers creating health‑focused AI assistants to produce safer, more trustworthy outputs.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 6/10) - A self‑improving rubric‑generation agent was built to evaluate progress on reproducing machine‑learning papers, automatically creating detailed scoring criteria. Teams working on reproducibility pipelines can reuse the agent to automate quality checks.
+
 ## 2026-12-17 23:45
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 9/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical texts and data. Developers can use it to turn medical documents into vectors for fast similarity search, clustering, or retrieval without training their own model.
