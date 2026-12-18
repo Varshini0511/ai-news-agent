@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 06:03
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new model that creates vector representations of biomedical text. Developers can use it to power search, similarity matching, or clustering in health‑care applications.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 7/10) - Google revealed that Gemini 4 is being used by scientists to speed up data analysis and simulation tasks. The model is available through Google AI APIs, so researchers can call it to automate routine experiments.
+- **[Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)** (Hacker News, 7/10) - An open‑source project called ‘Skydive‑Go’ provides a lightweight 30 MB Go client compatible with OpenAI’s API. It lets developers run API calls without pulling in the full OpenAI SDK, saving binary size.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - A paper introduces Reliable Activation Steering, a technique to guide language model outputs without changing the model weights. This can help developers add constraints or style to generated text cheaply.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 7/10) - The study defines enterprise AI agents that can read internal documents and operate production tools without step‑by‑step approval. It offers design guidelines that builders can follow when creating workplace assistants.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - Agent Arena presents a framework for running large‑scale randomized trials to compare AI agents on real tasks. Developers can use the benchmark suite to evaluate their own agents against standard baselines.
+
 ## 2026-12-18 05:31
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, the latest large language model in the Gemini series, with higher reasoning ability and larger context windows. It can be accessed via the Vertex AI API, letting developers build more capable chatbots, code assistants, or data‑analysis tools.
