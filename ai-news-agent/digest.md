@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 13:33
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 9/10) - Google released EmbeddingGemma, a new embedding model tuned for biomedical text. Developers can use it to create more accurate search and similarity features for health‑care applications.
+- **[The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)** (Hugging Face, 8/10) - Hugging Face released a LoRA adapter for Qwen‑4 that improves coding‑agent performance at every reasoning level. Developers can plug the adapter into the open‑source model to get stronger code‑generation without retraining.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 7/10) - Google Flow introduced a more helpful creative agent that can stitch together text, images, and code on demand. Builders can experiment with the agent as a low‑code way to prototype multi‑modal workflows.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - Researchers introduced a technique called Reliable Activation Steering that guides language‑model outputs without changing model weights. The method can be added to prompting pipelines to make responses more predictable.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - The paper defines “enterprise agents” that act as coworkers, accessing internal tools and data. It offers design patterns and evaluation criteria that developers can adopt when building internal AI assistants.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 6/10) - The work introduces "acumen," a way for coding agents to learn specific library usage by reading skill descriptions without changing the underlying model. This lets developers add support for new packages to code assistants quickly.
+
 ## 2026-12-18 13:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 9/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. It lets developers turn medical documents into vectors for search or classification without building their own model.
