@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-18 12:03
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google introduced Gemini 4, a large language model designed to help scientists run experiments faster. The model can be accessed via Google Cloud, allowing engineers to build research‑oriented AI tools.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a model that creates vector representations of biomedical text. Developers can use these embeddings to improve search, classification, or recommendation systems for health‑care data.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 7/10) - An arXiv paper outlines how AI agents are being turned into workplace coworkers that access company data and tools. The insights help engineers design enterprise agents that follow safety and permission rules.
+- **[Gesit](https://www.producthunt.com/products/gesit)** (Product Hunt, 7/10) - Gesit is a new SDK that adds hand, eye, and ear sensing to any AI application, aiming to improve accessibility for users with disabilities. Developers can plug it into existing models to create multimodal interfaces without building the sensors from scratch.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - Researchers released a method called Reliable Activation Steering to guide language‑model output without changing the model weights. Developers can apply this to get more predictable results from existing models.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - The paper introduces Agent Arena, a framework for running large‑scale controlled experiments on AI agents. It gives developers a way to benchmark and compare their own agents under realistic conditions.
+- **[Proto-Mind](https://www.producthunt.com/products/proto-mind)** (Product Hunt, 6/10) - Proto‑Mind turns a screen‑recording into an interactive prototype that can be explored via chat, allowing designers to quickly generate and test UI flows. This speeds up the prototyping stage for developers building AI‑driven user experiences.
+
 ## 2026-12-18 11:33
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma for Biomedicine, a specialized open-weights embedding model tuned for medical literature. It helps developers building biomedical search and Retrieval-Augmented Generation (RAG) applications achieve higher accuracy on domain-specific terminology.
