@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-18 18:31
+
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 8/10) - The paper introduces a system that lets coding agents load small skill packages to learn the specifics of a programming library without retraining the whole model. This makes it easy to add support for new packages quickly while keeping the base model unchanged.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a text‑embedding model trained on biomedical research papers. It lets developers add fast semantic search or similarity matching to health‑related applications without training their own model.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - The authors propose a way to guide a language model’s output by tweaking the chance of each next word during sampling, without changing the model itself. This gives developers a lightweight knob to keep generated text in a desired tone or topic.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - A study of AI agents used inside companies shows how they can read internal documents, call production tools, and act with limited human approval. The paper offers practical tips for engineers building agents that must follow security and workflow rules.
+
 ## 2026-12-18 18:02
 
 - **[The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology](https://latent.space/p/databricks-unity-ontology/)** (Latent Space, 7/10) - Databricks has open-sourced Unity Ontology, a context layer designed to standardize metadata and schema definitions for software agents. This gives developers a structured open framework for supplying business logic and tool context to enterprise AI agents.
