@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-18 10:34
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical literature. It lets developers turn medical text into vectors for better search, clustering, and similarity matching in health‑focused apps.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 7/10) - Gemini 4, the newest Gemini model, was demonstrated speeding up scientific tasks such as data analysis and simulation setup. Researchers can use its API to automate routine lab workflows and reduce manual effort.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - Acumen introduces a way for coding agents to learn package‑specific knowledge by reading short instruction files called agent skills, without changing the underlying model. This lets you add support for new libraries quickly, speeding up tool integration.
+- **[PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents](https://arxiv.org/abs/2612.27692)** (arXiv cs.AI, 7/10) - PRISM‑DS presents a system that automatically matches data‑science tasks with the right modeling choices and evaluation metrics using agent skills. It helps build end‑to‑end data‑science pipelines that adapt to the data at hand.
+- **[Raycast Agents](https://www.producthunt.com/products/raycast)** (Product Hunt, 7/10) - Raycast Agents is a Mac application that lets you run AI coding agents directly from the desktop to write code and automate tasks. It provides a ready‑to‑use interface for developers who want to experiment with agent‑based coding without setting up a server.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, an AI model designed to spot and defend against cyber threats. Security teams can call the model to automate threat analysis and enrich monitoring pipelines.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - A new paper introduces “activation steering”, a way to bias language‑model outputs by tweaking internal activations at inference time. This lets engineers steer model behavior without fine‑tuning, saving compute and keeping the original weights unchanged.
+
 ## 2026-12-18 10:17
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new model that turns biomedical text into numerical vectors for search and similarity tasks. Developers building health‑care apps can use it to add fast, domain‑specific text matching without training their own model.
