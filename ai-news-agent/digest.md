@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-18 17:02
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google released EmbeddingGemma for Biomedicine, a specialized open embedding model tailored for medical text. It helps developers build domain-specific Retrieval-Augmented Generation (RAG) and search applications for healthcare.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - Researchers proposed a reliable activation steering method to guide language model behavior during generation without modifying underlying weights. This offers developers a lightweight technique for dynamic, inference-time control over Large Language Model (LLM) outputs.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - A research paper analyzes deployment architectures and authorization challenges for enterprise AI agents operating directly on production systems. It provides practical lessons for engineers building autonomous multi-tool agent systems.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 6/10) - The paper introduces a method that lets coding agents learn how to use specific software packages by reading written instructions, without needing to change the underlying model. This helps developers add new library support to agents quickly, saving time on fine‑tuning.
+
 ## 2026-12-18 16:31
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google announced Gemini 4, the latest version of its large language model, with stronger reasoning and scientific‑paper understanding abilities. It lets engineers build more accurate research assistants, data‑analysis tools, or code‑generation bots.
