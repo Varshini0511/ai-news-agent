@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 15:02
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. It lets developers add fast, domain‑specific vector search to health‑care apps without training their own model.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Gemini 4 was announced as a next‑generation multimodal model that helps scientists run simulations and analyze data. Engineers can use its API to accelerate research pipelines, reducing the need for custom model fine‑tuning.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 7/10) - Google Flow introduced a new creative‑agent feature that can generate and edit media based on user prompts. Builders can plug the agent into their own apps to offer on‑demand content creation without handling the underlying model.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - A new paper presents “activation steering” that nudges a language model’s output by adjusting internal activations at inference time. This lets developers control tone or safety without retraining the model.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - Researchers described a framework for deploying AI agents as “coworkers” that can access company tools and data with limited supervision. The design patterns can help builders create enterprise‑grade assistants that respect security policies.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - Agent Arena proposes a large‑scale, randomized testing platform for measuring how well AI agents perform knowledge‑work tasks. The benchmark can be used by developers to compare their agents against a common baseline.
+
 ## 2026-12-18 14:33
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google released Gemini 4, a large language model that researchers are using to speed up data analysis and hypothesis generation. Scientists and developers can call the model via API to automate literature review or model fitting.
