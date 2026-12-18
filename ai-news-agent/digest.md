@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 07:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new model that turns biomedical text into numeric vectors (embeddings). Developers can use it to add domain‑specific search, similarity, or recommendation features to health‑related applications without training their own model.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - The paper presents "activation steering," a method that nudges a language model’s output by adjusting its hidden‑layer activations instead of changing the model weights. This gives engineers a lightweight way to control style, safety, or intent of generated text without retraining.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - "acumen" lets coding agents load package‑specific instruction sets without fine‑tuning the underlying model. Builders can extend generic agents to new libraries quickly and without retraining.
+- **[PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents](https://arxiv.org/abs/2612.27692)** (arXiv cs.AI, 7/10) - PRISM‑DS maps data‑science task profiles to the appropriate agent skills automatically, enabling end‑to‑end pipelines with less manual prompting. It streamlines building data‑science agents.
+- **[v2.9.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0)** (MCP servers releases, 7/10) - MCP servers v2.9.0 updates packages for model context, filesystem, memory, and sequential thinking, adding bug fixes and new features. The release gives developers the latest stable components for building agentic applications.
+
 ## 2026-12-18 07:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. It lets developers turn medical documents into numeric vectors, making search and similarity matching for health data easier.
