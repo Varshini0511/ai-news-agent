@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 13:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 9/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. It lets developers turn medical documents into vectors for search or classification without building their own model.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google announced Gemini 4, a large language model that can run scientific calculations and data analysis. Developers can call it to automate experiment design or interpret results, speeding up research code.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - A new paper presents activation steering that nudges a language model's output by adjusting internal signals instead of retraining. This gives developers a lightweight way to bias responses for safety or style.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 7/10) - Researchers define enterprise agents that can read internal documents and operate production tools autonomously. The findings help builders design agents that follow company policies and integrate with existing software.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 7/10) - The authors release Agent Arena, a platform for running large numbers of head‑to‑head tests of AI agents on realistic tasks. Builders can use it to benchmark their agents and see how changes affect performance.
+
 ## 2026-12-18 12:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a lightweight embedding model trained on biomedical text and data. It lets developers add fast, domain‑specific vector search or similarity features to health‑care apps without large compute.
