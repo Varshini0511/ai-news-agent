@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-18 09:34
+
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 6/10) - The authors introduced Acumen, a system that automatically creates and refines package-specific instructions to improve coding agent performance on specialized software libraries. This is useful for developers wanting to improve AI coding assistant accuracy on custom or internal codebases without fine-tuning.
+- **[Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611)** (arXiv cs.AI, 6/10) - This study benchmarks how low-rank matrix compression impacts an LLM's multi-step planning, memory, and tool-use capabilities. It helps software engineers quantify the performance trade-offs when serving compressed models in production agent architectures.
+- **[TinySearch](https://www.producthunt.com/products/tinysearch)** (Product Hunt, 6/10) - TinySearch launched a specialized web search API designed specifically for easy integration into autonomous AI agents. It provides software engineers with an agent-friendly tool for retrieval-augmented generation and automated web lookup tasks.
+
 ## 2026-12-18 09:06
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a model that creates vector embeddings tuned for biomedical text. Developers can use it to turn medical papers into searchable vectors, improving search and similarity matching in health apps.
