@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-18 05:31
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, the latest large language model in the Gemini series, with higher reasoning ability and larger context windows. It can be accessed via the Vertex AI API, letting developers build more capable chatbots, code assistants, or data‑analysis tools.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a text‑embedding model tuned for biomedical literature. Developers can use it to turn medical papers into vectors for search, clustering, or recommendation without building their own model.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, an AI system aimed at detecting and responding to cyber threats. Security engineers can plug it into their monitoring pipelines to get fast, automated analysis of suspicious activity.
+
 ## 2026-12-18 05:01
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google unveiled Gemini 4, the latest version of its multimodal model, and highlighted how it speeds up scientific experiments. Researchers can feed data and get analysis or hypothesis suggestions, reducing manual work.
