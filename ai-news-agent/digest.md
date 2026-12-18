@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-18 00:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical text. It lets developers add fast, domain‑specific similarity search to health‑care apps without building their own model.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The paper RSIGraph proposes a planner that can improve its own graph‑reasoning abilities over time. The technique could be incorporated into agents that need to solve large‑scale graph problems more efficiently.
+- **[Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160)** (arXiv cs.AI, 6/10) - Researchers released a study on calibrating agentic language models for clinical outcome prediction. The methods show how to make model confidence more reliable, which helps developers building health‑care decision tools.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 6/10) - The authors introduced a rubric‑generation agent that automatically creates evaluation criteria for reproducing machine‑learning papers. This can speed up automated benchmarking pipelines for AI researchers.
+
 ## 2026-12-18 00:02
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google announced Gemini 4, the latest large language model in the Gemini series, with stronger reasoning and code generation abilities. It gives engineers a more capable general‑purpose AI to integrate into apps, agents, and data‑analysis tools.
