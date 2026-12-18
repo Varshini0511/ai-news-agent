@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 22:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - EmbeddingGemma for Biomedicine is a new embedding model trained on biomedical texts and data. Developers can use it to turn medical documents into vectors for search, clustering, or recommendation without training their own model.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Gemini Titanium is announced as a model or service aimed at detecting cyber threats and strengthening defenses. Security‑focused developers could integrate it to scan code or logs for malicious patterns.
+- **[Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)** (Simon Willison, 6/10) - Simon Willison demonstrated two new Datasette plugins: one lets you paste a URL to import CSV/TSV/JSON into a table, and the other searches open‑data portals. This makes it easy to bring external datasets into a lightweight SQLite‑based web app.
+- **[A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation](https://arxiv.org/abs/2612.27260)** (arXiv cs.AI, 6/10) - The paper proposes a probabilistic method to automatically find duplicate adverse‑event reports in pharmacovigilance data. Developers building safety‑monitoring pipelines can adapt the algorithm to reduce false positives.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - The authors introduce activation steering, a technique that nudges a language model’s output by adjusting internal activations during sampling. This lets engineers guide model behavior without fine‑tuning the weights.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - Researchers define “enterprise agents” that can read company documents and operate production tools without per‑task approval. The concepts help builders design autonomous assistants for internal workflows.
+
 ## 2026-12-18 21:31
 
 - **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 8/10) - The paper defines enterprise AI agents that can read internal documents and operate production tools, and discusses safety and governance concerns. It offers practical design guidelines for building workplace assistants and coworker bots.
