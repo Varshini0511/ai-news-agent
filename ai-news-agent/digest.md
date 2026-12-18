@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-18 14:33
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google released Gemini 4, a large language model that researchers are using to speed up data analysis and hypothesis generation. Scientists and developers can call the model via API to automate literature review or model fitting.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released a new embedding model called EmbeddingGemma that is tuned for biomedical text. Developers can use it to turn medical documents into searchable vectors without training their own model.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - A new paper proposes a technique called activation steering that guides a language model’s output by adjusting internal signals without changing the model weights. Developers can implement this lightweight steering to enforce style or safety constraints.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, a new version of its Gemini model aimed at cyber‑defense tasks. Security‑focused developers can experiment with it for threat detection or log‑analysis workloads.
+- **[Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)** (Hacker News, 6/10) - A community post described how to call Apple’s foundation (large language) models from the Wolfram Language. Developers can follow the steps to integrate Apple’s models into computational notebooks or automation scripts.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - An academic paper defines “enterprise agents” that can read internal documents and operate production tools without explicit prompts. The framework helps engineers design agents that act as coworkers inside a company’s software stack.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - Researchers introduced Agent Arena, a benchmark that runs large numbers of AI agents in controlled experiments to compare performance on knowledge‑work tasks. Builders can use the arena to evaluate their own agents under realistic conditions.
+
 ## 2026-12-18 14:02
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical literature. Developers can use it to turn medical text into vectors for search, clustering, or retrieval‑augmented generation without building their own model.
