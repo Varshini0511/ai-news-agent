@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 05:01
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google unveiled Gemini 4, the latest version of its multimodal model, and highlighted how it speeds up scientific experiments. Researchers can feed data and get analysis or hypothesis suggestions, reducing manual work.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model trained on biomedical literature. It lets developers turn medical text into numeric vectors, making search and similarity matching for health data easier.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a new model aimed at detecting and defending against cyber threats. Security teams can use it to spot malicious patterns in network traffic or code.
+- **[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)** (Hugging Face, 6/10) - A Hugging Face tutorial shows how to run Arabic speech‑to‑text using NVIDIA’s Nemotron 3.5 model. The guide explains prompt design and lets developers add Arabic transcription to their apps.
+- **[Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)** (Hacker News, 6/10) - Magnolia is a free certificate authority that issues post‑quantum‑resistant TLS certificates in Europe. It lets developers secure web services with algorithms that are safe against future quantum computers.
+- **[Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale](https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/)** (Microsoft AI / Azure, 6/10) - Microsoft and NVIDIA detailed the hardware and networking design of their AI datacenters that power large models. Understanding this architecture helps engineers plan cost‑effective scaling for AI workloads on Azure.
+
 ## 2026-12-18 04:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a text‑embedding model that has been fine‑tuned on biomedical literature. It lets developers turn medical documents into numeric vectors for similarity search or clustering without training their own model.
