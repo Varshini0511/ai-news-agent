@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 16:28
+
+- **[Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)** (OpenAI Blog, 9/10) - OpenAI released GPT‑Live‑1.2, a version of ChatGPT that can process video and audio at the same time, letting the model watch what you share while you speak and reply instantly. This enables developers to add live video chat features to apps without building separate video‑analysis pipelines.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google introduced EmbeddingGemma, an embedding model trained on biomedical literature and clinical text that produces vector representations for health‑related documents. Builders can use these embeddings for similarity search, retrieval‑augmented generation, or clustering in medical applications.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - The paper introduces a technique for activation steering, letting developers influence a language model’s output by tweaking internal activations without fine‑tuning. This makes prompt outcomes more reliable under sampling randomness, improving controllable generation.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - The paper presents a technique that lets coding agents acquire knowledge about specific software packages by reading plain‑text skill descriptions, without changing the underlying model. Developers can extend agents to new libraries quickly, reducing the need for costly fine‑tuning.
+- **[Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611)** (arXiv cs.AI, 7/10) - The study introduces LACE, a benchmark that measures how low‑rank matrix compression impacts the decision‑making abilities of LLM‑based agents. Engineers looking to shrink model size for edge or cost‑constrained deployments can see which compressions preserve agent performance.
+
 ## 2026-12-18 16:01
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, its latest large language model that claims higher accuracy on scientific benchmarks. It can be accessed via the Gemini API, letting developers build research assistants that understand complex technical language.
