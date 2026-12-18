@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 03:01
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google unveiled Gemini 4, a large language model designed to speed up scientific research tasks. Researchers can use its API to run experiments, analyze data, or generate code faster.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a text embedding model tuned for biomedical language. Developers can use it to improve search and similarity matching in health‑care applications.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The arXiv paper RSIGraph proposes a self‑improving planner that can reason over large graphs more efficiently. Its techniques could be incorporated into agents that need to navigate complex network data.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 7/10) - A new paper describes an agent that automatically creates rubrics to assess progress on reproducing machine‑learning papers. Such agents can automate scientific workflow evaluation for research tooling.
+- **[AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217)** (arXiv cs.AI, 7/10) - AIDE presents an end‑to‑end AI system that designs stretchable electronic structures by iterating on inverse design goals. Engineers can leverage this approach to automate material‑layout optimization.
+- **[rust-v0.180.0-alpha.5](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.180.0‑alpha.5 of the Codex Rust SDK, adding support for new endpoints and fixing several bugs. The update lets Rust developers integrate code‑generation more smoothly and with fewer crashes.
+
 ## 2026-12-18 02:31
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google unveiled Gemini 4, a new large language model that claims to speed up scientific research by generating hypotheses and analyzing data. Researchers can access it via the Gemini API, making it a powerful new tool for AI‑assisted science projects.
