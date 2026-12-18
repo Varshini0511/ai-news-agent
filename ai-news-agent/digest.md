@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-18 09:06
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a model that creates vector embeddings tuned for biomedical text. Developers can use it to turn medical papers into searchable vectors, improving search and similarity matching in health apps.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google described how the Gemini 4 model is being used by scientists to speed up data analysis and simulations. Researchers and developers can leverage Gemini 4's capabilities for scientific calculations or data‑intensive apps.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a new model aimed at detecting and defending against cyber threats. Security‑focused developers can call the model to scan logs or network traffic for suspicious patterns.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - Researchers present "acumen," a method that lets coding agents read short skill descriptions to learn how to use specific software packages without changing the underlying model. This makes it easier to extend a general‑purpose coding assistant to new libraries quickly.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - A new arXiv paper presents a method called activation steering that nudges a language model's output without changing its weights. Builders can use this technique to bias model responses toward desired behavior without retraining.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - An arXiv study defines enterprise AI agents that can read internal documents and operate production tools without per‑task approval. The paper offers design guidelines for companies wanting to deploy autonomous assistants inside their workflows.
+- **[tinytoken](https://www.producthunt.com/products/tinytoken)** (Product Hunt, 6/10) - tinytoken, a new macOS menu‑bar app, lets you see how many tokens your AI agents have used and lets you pick up a conversation where you left off. It helps developers keep an eye on usage costs and debug agents without leaving their workflow.
+
 ## 2026-12-18 08:35
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google launched Gemini 4, a large multimodal model that understands text, images, and code and can run scientific calculations. Builders can call its API to give research tools advanced reasoning and data‑analysis capabilities.
