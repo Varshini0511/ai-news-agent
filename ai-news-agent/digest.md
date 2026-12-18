@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 14:02
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical literature. Developers can use it to turn medical text into vectors for search, clustering, or retrieval‑augmented generation without building their own model.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - A new arXiv paper describes “activation steering,” a technique to bias a language model’s output by adjusting its hidden activations at inference time. This lets engineers steer model behavior (e.g., tone or safety) without fine‑tuning or changing the weights.
+- **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** (Google AI Blog, 6/10) - Google Flow now includes a more capable creative‑agent that can take natural‑language prompts and produce multi‑step design outputs. Builders can experiment with the agent as a reference implementation for building their own workflow‑oriented AI assistants.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 6/10) - Google announced that Gemini 4 is being applied to speed up scientific data analysis and hypothesis testing. The announcement includes example code for using the model in data‑intensive pipelines, which developers can adapt for their own research‑oriented apps.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - Researchers released a taxonomy and design guidelines for enterprise AI agents that can read internal documents and operate production tools. The paper’s checklist helps developers build compliant, auditable agents for business workflows.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - The “Agent Arena” benchmark suite lets developers run large‑scale, randomized trials of AI agents on standardized tasks and measure progress objectively. It provides scripts and evaluation metrics that can be integrated into your own testing pipeline.
+
 ## 2026-12-18 13:33
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 9/10) - Google released EmbeddingGemma, a new embedding model tuned for biomedical text. Developers can use it to create more accurate search and similarity features for health‑care applications.
