@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 06:31
+
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 9/10) - Google announced Gemini 4, the latest version of its large language model that is publicly available via the Gemini API. It offers higher accuracy and faster responses, so engineers can build more capable chatbots, code assistants, or research tools with less prompt engineering.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a set of vector embeddings tuned for biomedical text. Developers can use it to turn medical documents into numbers that work well for search, clustering, or feeding into other AI models.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - A new paper introduces "Reliable Activation Steering," a technique to gently guide a language model’s output without changing the model itself. This lets developers add safety or style constraints to existing models in a lightweight, plug‑in fashion.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 7/10) - Researchers published a study describing how AI agents are moving from simple assistants to workplace coworkers that can read company data and operate internal tools. The findings include design patterns that engineers can adopt when building enterprise‑grade agents.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 7/10) - The "Agent Arena" paper presents a large‑scale testing framework for measuring how well AI agents perform knowledge‑work tasks. Developers can use the open‑source framework to benchmark their own agents against a common set of challenges.
+
 ## 2026-12-18 06:03
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new model that creates vector representations of biomedical text. Developers can use it to power search, similarity matching, or clustering in health‑care applications.
