@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 01:33
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new model that creates vector representations of biomedical text. Developers can use it to improve search or question‑answering systems for health data.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The RSIGraph paper proposes a planner that can improve its own graph‑reasoning abilities over time. Builders of agent systems could adapt the approach to make their tools handle larger graphs more reliably.
+- **[rust-v0.180.0-alpha.4](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.180.0-alpha.4, adding better Rust language support and fixing several bugs. The update improves code‑completion accuracy for Rust developers using the Codex API.
+- **[Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160)** (arXiv cs.AI, 6/10) - The Calibrating Agentic LLMs paper studies how to make AI predictions in clinical settings more reliable by adjusting confidence scores. Developers of health‑focused AI can use the methods to improve safety.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 6/10) - The rubric‑generation agent paper describes a system that writes detailed evaluation criteria for reproducing machine‑learning papers. It can be reused to automatically grade complex research workflows.
+- **[Release v0.76.0-nightly.20261218.gd2cc59adf](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf)** (Gemini CLI releases, 6/10) - Gemini CLI nightly 0.76.0 fixes errors that occurred when discovering multi‑cloud platforms (MCP) and enforces size limits on JSON output. These fixes make the command‑line tool more reliable for developers integrating Gemini services.
+
 ## 2026-12-18 01:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. It lets developers add fast, domain‑specific semantic search or similarity features to health‑care apps without building their own model.
