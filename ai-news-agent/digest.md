@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 23:33
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a model that creates vector representations of biomedical text and data. Developers building search or recommendation tools for medical information can use these embeddings to improve similarity matching without training their own model.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - A new paper proposes a technique to steer language‑model outputs reliably by adjusting activation values during sampling, without changing model weights. This lets developers add controllable behavior to existing models with minimal effort.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 7/10) - The authors present a framework for deploying AI agents that can read internal documents and operate production tools, defining best practices for enterprise use. Software engineers can use the insights to design agents that respect security and compliance while automating work.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, a model aimed at detecting and responding to cyber threats. Security‑focused developers can integrate it into monitoring pipelines to flag suspicious activity with less custom training.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - The paper introduces Agent Arena, a platform for running large‑scale, controlled experiments to compare AI agents on knowledge‑work tasks. Developers can use the framework to benchmark their own agents against others in a reproducible way.
+
 ## 2026-12-18 23:02
 
 - **[From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched)** (OpenAI Blog, 7/10) - OpenAI reported that its models run faster on its own Etched chips after building a custom Kimi‑K3 kernel. Faster inference means lower latency and cheaper compute for developers who host OpenAI models.
