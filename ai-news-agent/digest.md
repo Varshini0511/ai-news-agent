@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 12:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a lightweight embedding model trained on biomedical text and data. It lets developers add fast, domain‑specific vector search or similarity features to health‑care apps without large compute.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google announced Gemini 4, an upgraded large language model optimized for scientific workloads like data analysis and literature review. Builders can use its API to automate research tasks or build assistants that understand technical papers.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - A new paper describes "activation steering," a technique to influence a language model's output by adjusting internal activations instead of fine‑tuning weights. This lets developers experiment with behavior changes on the fly with minimal compute.
+- **[rust-v0.180.0-alpha.7](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.180.0‑alpha.7 of its Rust bindings for Codex, adding new API calls and fixing bugs. Rust developers can now more easily embed code‑completion features into their own tools or services.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - Researchers propose a framework for "enterprise agents" that can read internal documents, invoke tools, and act with partial autonomy. The design guidelines help engineers build safe, productive AI assistants for corporate use.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - The "Agent Arena" benchmark runs large‑scale randomized trials to compare different AI agents on interactive tasks. It provides a reusable evaluation suite for teams building and measuring their own agents.
+
 ## 2026-12-18 12:03
 
 - **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google introduced Gemini 4, a large language model designed to help scientists run experiments faster. The model can be accessed via Google Cloud, allowing engineers to build research‑oriented AI tools.
