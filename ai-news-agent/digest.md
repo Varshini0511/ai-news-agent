@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 19:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model tuned for biomedical text. Developers can use it to turn medical documents into vectors for faster search and similarity matching.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 8/10) - A new paper describes Reliable Activation Steering, a way to bias a language model’s output without changing its weights. This technique lets developers steer model behavior safely, useful for building controllable assistants.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, an AI system aimed at protecting networks from cyber attacks. It offers pre‑trained threat‑detection capabilities that can be added to security pipelines with little custom training.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 7/10) - Agent Arena introduces a large‑scale testing framework for measuring AI agents on knowledge‑work tasks. Engineers can use it to benchmark their own agents against a shared set of challenges.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - The paper introduces a method that lets coding assistants learn how to use specific software libraries by reading written instructions, without changing the model itself. This can make agents more adaptable to new packages without expensive retraining.
+
 ## 2026-12-18 19:03
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a new vector‑embedding model trained on biomedical literature. Developers can use it to power similarity search, clustering, and retrieval for medical records or research papers without building their own embeddings.
