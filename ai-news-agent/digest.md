@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-18 18:02
+
+- **[The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology](https://latent.space/p/databricks-unity-ontology/)** (Latent Space, 7/10) - Databricks has open-sourced Unity Ontology, a context layer designed to standardize metadata and schema definitions for software agents. This gives developers a structured open framework for supplying business logic and tool context to enterprise AI agents.
+- **[rust-v0.180.0-alpha.8](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.180.0‑alpha.8, adding updated support for generating Rust code and fixing bugs from the previous release. This gives developers a more reliable AI assistant for writing and reviewing Rust programs.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google released EmbeddingGemma for Biomedicine, an open lightweight embedding model fine-tuned specifically for medical text. Developers building biomedical search engines or retrieval-augmented generation (RAG) pipelines can use it to achieve higher domain retrieval accuracy.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 6/10) - The paper introduces a method for coding agents to learn how to use specific software packages by reading written instructions, without changing the model itself. This helps developers add new capabilities to agents quickly without retraining large models.
+- **[Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models](https://arxiv.org/abs/2612.27557)** (arXiv cs.AI, 6/10) - Researchers present a way to modify multi‑agent path‑finding (MAPF) algorithms so they work with robots that occupy more than one grid cell and sweep space while turning. The technique lets engineers adapt existing navigation code to new robot shapes without rebuilding the whole system.
+- **[Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611)** (arXiv cs.AI, 6/10) - The authors propose a benchmark (LACE) to measure how low‑rank matrix compression, which reduces compute and memory, affects the abilities of language‑model agents. Knowing the trade‑offs helps developers compress models while keeping agent performance acceptable.
+
 ## 2026-12-18 17:31
 
 - **[v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)** (OpenAI Agents SDK, 8/10) - OpenAI released Agents SDK version 0.28.0, adding a typed A2A client for Python agents, speech synthesis limits, and better detection of model or guardrail failures. These features make it simpler to build robust, controllable agents and debug issues in production.
