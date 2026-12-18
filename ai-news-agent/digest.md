@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-18 01:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. It lets developers add fast, domain‑specific semantic search or similarity features to health‑care apps without building their own model.
+- **[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)** (Google AI Blog, 8/10) - Google announced Gemini 4, a large language model that shows strong performance on scientific tasks such as data analysis and hypothesis generation. Engineers can call the model via the usual API to add research‑assistant features to notebooks or lab software.
+- **[RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)** (arXiv cs.AI, 7/10) - The paper “RSIGraph” introduces a planner that improves itself while solving large graph‑reasoning problems. The technique can be incorporated into agent systems that need to navigate or optimize complex networks, such as supply‑chain or recommendation graphs.
+- **[A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)** (arXiv cs.AI, 7/10) - The “Rubric‑Generation Agent” paper presents an autonomous system that creates detailed evaluation rubrics for reproducing ML research papers. This can be reused as a component in workflow automation platforms that need step‑by‑step validation of scientific code.
+- **[AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217)** (arXiv cs.AI, 7/10) - AIDE is an end‑to‑end agent that designs stretchable electronic structures by iteratively proposing and testing layouts. The approach demonstrates how to embed domain simulators inside a language‑model loop, useful for any engineering‑design automation task.
+
 ## 2026-12-18 00:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical text. It lets developers add fast, domain‑specific similarity search to health‑care apps without building their own model.
