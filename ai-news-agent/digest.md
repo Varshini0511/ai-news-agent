@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-19 08:33
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a set of pretrained embeddings optimized for biomedical text and data. Developers building search, recommendation, or classification systems for health‑care can reuse these embeddings instead of training from scratch, saving time and improving accuracy.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, a new model aimed at detecting and responding to cyber‑threats in real time. Security‑focused AI applications can leverage the model to automate threat analysis, reducing manual effort and speeding up incident response.
+
 ## 2026-12-19 08:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new model that converts biomedical text into numerical vectors. Developers can use it to add fast search or similarity features to health‑related apps without training their own model.
