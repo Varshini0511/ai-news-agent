@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-19 04:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a vector‑embedding model trained on biomedical texts. Developers can use it to turn medical papers or records into numerical representations for search or similarity matching without building their own model.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 7/10) - The Agent Arena framework launches a large‑scale set of randomized tests for measuring how well AI agents perform real‑world tasks. It gives developers a common benchmark to compare different agent designs.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - The acumen paper introduces a way for coding agents to learn package‑specific commands through external skill modules instead of changing the model itself. This lets you add support for new libraries quickly without re‑training the whole model.
+- **[Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611)** (arXiv cs.AI, 7/10) - The study introduces LACE, a framework that measures how low‑rank matrix compression changes the behavior of language‑model agents. It lets developers see if compressing a model to save compute will also reduce the agent’s ability to plan or reason.
+- **[Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)** (Hacker News, 6/10) - Researchers demonstrated a language model that can generate the next token in under one millisecond on a single CPU core. This makes it feasible to run responsive AI features on low‑power devices or cheap servers.
+
 ## 2026-12-19 04:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a set of text‑embedding vectors trained on biomedical literature. Developers can use it to add fast, domain‑specific similarity search or classification to health‑tech applications without building their own model.
