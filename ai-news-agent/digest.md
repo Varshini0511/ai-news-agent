@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-19 08:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new model that converts biomedical text into numerical vectors. Developers can use it to add fast search or similarity features to health‑related apps without training their own model.
+- **[Perplexity for Engineering](https://www.producthunt.com/products/perplexity-ai)** (Product Hunt, 7/10) - Perplexity for Engineering is an AI coding assistant that can switch between different language models while working on the same task. It lets engineers get code suggestions and explanations while controlling cost and performance.
+- **[Agentrail](https://www.producthunt.com/products/agentrail-2)** (Product Hunt, 7/10) - Agentrail offers a dashboard and simple API for monitoring, testing, and routing AI agents. Builders can see how their agents behave, run evaluations, and change models without writing extra infrastructure.
+
 ## 2026-12-19 07:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 9/10) - Google announced EmbeddingGemma, a new model that creates vector representations of biomedical text. It lets developers turn medical documents, research papers, and clinical notes into searchable embeddings quickly and with higher accuracy, speeding up health‑focused retrieval or recommendation systems.
