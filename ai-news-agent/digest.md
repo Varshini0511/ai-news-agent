@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-19 15:03
+
+- **[T3 Code Nightly 0.1.18-nightly.20261219.6478 (62ee54c88f60)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261219.6478)** (T3 Code releases, 8/10) - The T3 Code project released version 0.1.18‑nightly, adding an agent that can generate bug reports and a CLI command to view token usage and costs. These features help .NET developers integrate AI assistance into their coding workflow and keep track of API spend.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a text‑embedding model trained specifically on biomedical literature. Developers can use it to build better search, recommendation or similarity features for medical documents without training their own model.
+
 ## 2026-12-19 14:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma for Biomedicine, a domain-specific open embedding model designed for biological and medical data. Software engineers building biomedical Retrieval-Augmented Generation (RAG) applications can use it to improve search accuracy and domain retrieval.
