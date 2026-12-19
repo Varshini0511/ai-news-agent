@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-19 22:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a model that turns biomedical text into numeric vectors for similarity search and classification. Developers can use it to add fast, domain‑specific search or recommendation features to health‑related apps.
+- **[Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale](https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/)** (Microsoft AI / Azure, 6/10) - Microsoft and NVIDIA detailed how their data centers are built to run large AI models efficiently, covering compute hardware, networking, and cooling. Understanding this helps architects design cost‑effective, high‑performance AI workloads in the cloud.
+
 ## 2026-12-19 21:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a vector‑embedding model trained on biomedical literature. Developers can use it to add semantic search or similarity matching to health‑care applications without training their own model.
