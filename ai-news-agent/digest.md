@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-19 04:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a set of text‑embedding vectors trained on biomedical literature. Developers can use it to add fast, domain‑specific similarity search or classification to health‑tech applications without building their own model.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 7/10) - A new arXiv paper defines “enterprise agents” that can read company records, operate production tools, and act with limited human approval. The framework helps engineers design and evaluate AI agents that are safe and compliant for business use.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 7/10) - The Agent Arena benchmark introduces large‑scale randomized trials for measuring AI agent performance on knowledge‑work tasks. It gives developers a standard way to compare and iterate on their own agent implementations.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - Researchers published a method called Reliable Activation Steering that lets you nudge a language model’s output by adjusting internal activations rather than changing weights. This gives builders a lightweight way to enforce style or safety constraints at inference time.
+
 ## 2026-12-19 03:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a set of vector embeddings tuned for biomedical text. Developers can use it to turn medical documents into searchable vectors without training their own model.
