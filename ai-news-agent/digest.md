@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-19 07:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google announced EmbeddingGemma, a new model that creates vector representations of biomedical text. Developers can use it to build better search, recommendation, or classification tools for health‑related data without training their own model.
+- **[rust-v0.180.0-alpha.10](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10)** (OpenAI Codex releases, 7/10) - OpenAI released version 0.180.0‑alpha.10 of the Codex Rust SDK, adding new API endpoints and fixing bugs. Rust developers can now call OpenAI’s code‑generation models directly from their applications with improved stability.
+- **[Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)** (Hacker News, 6/10) - GitLab added support for post‑quantum cryptographic SSH keys, which are resistant to attacks from future quantum computers. Teams hosting code on GitLab can improve long‑term security with minimal changes to their workflow.
+
 ## 2026-12-19 06:31
 
 - **[[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod](https://latent.space/p/ainews-gpt-live-1-2/)** (Latent Space, 8/10) - OpenAI, Google, and Thinking Machines each released a live‑interaction model that can hold spoken conversations in real time. The models are accessible via their APIs, letting developers add live voice agents to apps without building the speech pipeline from scratch.
