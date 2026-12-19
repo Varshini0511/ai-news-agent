@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-19 06:31
+
+- **[[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod](https://latent.space/p/ainews-gpt-live-1-2/)** (Latent Space, 8/10) - OpenAI, Google, and Thinking Machines each released a live‑interaction model that can hold spoken conversations in real time. The models are accessible via their APIs, letting developers add live voice agents to apps without building the speech pipeline from scratch.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model trained on biomedical literature that converts text into numerical vectors. Developers can use it to improve search, classification, or recommendation for health‑related data via the Google Cloud AI API.
+
 ## 2026-12-19 06:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model trained on biomedical literature. It lets developers create vector representations of medical text, which can improve search, clustering, and recommendation in health‑care applications.
