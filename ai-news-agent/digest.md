@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-19 21:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a vector‑embedding model trained on biomedical literature. Developers can use it to add semantic search or similarity matching to health‑care applications without training their own model.
+- **[T3 Code Nightly 0.1.18-nightly.20261219.6491 (fcd16695803e)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261219.6491)** (T3 Code releases, 7/10) - The T3 Code nightly build 0.1.18 adds support for more agent models and lets users pick any model listed in a model registry. This makes it easier for developers to experiment with different language models in their agent applications.
+
 ## 2026-12-19 21:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a model that converts biomedical text into numeric vectors. Developers can use it to add search, classification, or similarity features to health‑related applications.
