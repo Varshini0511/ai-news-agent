@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-19 05:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a new embedding model trained specifically for biomedical text. Developers can use it to turn research papers, clinical notes, or drug data into vector representations that work well for search, similarity matching, and downstream AI tasks.
+
 ## 2026-12-19 05:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google introduced EmbeddingGemma, an embedding model trained on biomedical text. It lets developers turn medical documents into numerical vectors, making search and similarity matching faster and more accurate.
