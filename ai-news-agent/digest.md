@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-19 19:02
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google introduced EmbeddingGemma for Biomedicine, a specialized lightweight embedding model trained on medical and biological text. Developers building retrieval-augmented generation (RAG) or search systems can use it to improve context retrieval for healthcare queries.
+- **[Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks](https://www.manifold.security/blog/chicane-open-source-web-decoy)** (Hacker News, 6/10) - Manifold open-sourced Chicane, a defensive security tool designed to mitigate automated AI-powered cyber attacks. Software developers can integrate this project to help shield web applications against autonomous threat actors.
+
 ## 2026-12-19 18:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a model that turns biomedical text and data into numerical vectors. Developers can use those vectors to power similarity search, document clustering, or recommendation features in health‑care applications.
