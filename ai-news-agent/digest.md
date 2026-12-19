@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-19 01:17
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google introduced EmbeddingGemma, an embedding model trained on biomedical literature for turning medical text into vectors. Developers building search, recommendation, or similarity features in health apps can use the model to get domain‑specific representations without training their own.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - The paper presents a method called activation steering that nudges a language model’s output by adjusting its internal activations, without changing model weights. This lets engineers add lightweight control hooks to existing models for style, safety, or domain constraints without costly retraining.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 6/10) - Google announced Gemini Titanium, a model focused on detecting and defending against cyber threats. Security‑oriented developers can plug the model into monitoring pipelines to flag malicious activity with higher accuracy.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - The study defines enterprise AI agents that can read internal documents, operate production tools, and act autonomously, and examines their deployment challenges. Builders of business‑focused AI assistants can learn best practices for integrating agents with existing workflows and governance.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - Agent Arena is an open‑source platform that runs large‑scale randomized trials to compare AI agents on interactive tasks. It provides a reusable benchmark for developers to evaluate and improve their own agents in a systematic way.
+
 ## 2026-12-19 00:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a model that converts biomedical text into numerical vectors. This lets developers add search, recommendation, or classification features for medical data without training their own model.
