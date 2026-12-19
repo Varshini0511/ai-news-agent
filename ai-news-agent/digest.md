@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-19 02:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a new embedding model tuned for biomedical text. Developers can use it to turn medical documents into vectors for similarity search or classification without training their own model.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - The paper on Reliable Activation Steering describes a way to guide a language model’s output by adjusting its internal activations without retraining. Builders can use this technique to fine‑tune behavior of existing models more safely.
+- **[Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)** (Hacker News, 6/10) - Researchers reported that a language model can generate the next token in 0.76 ms on a single CPU core. Faster inference on cheap hardware can lower costs for real‑time applications.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - This arXiv study examines how AI agents are being deployed in companies to read documents and operate tools. The findings help developers understand governance and integration challenges for enterprise agents.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - Agent Arena introduces a large‑scale testing platform that runs randomized trials to compare AI agents on knowledge‑work tasks. The framework gives developers a benchmark to measure improvements of their agents.
+
 ## 2026-12-19 01:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma for Biomedicine, a model that turns biomedical text into numeric vectors. Developers can use these vectors for search, clustering, or classification of medical documents.
