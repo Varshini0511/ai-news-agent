@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-19 14:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma for Biomedicine, a domain-specific open embedding model designed for biological and medical data. Software engineers building biomedical Retrieval-Augmented Generation (RAG) applications can use it to improve search accuracy and domain retrieval.
+- **[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)** (Hacker News, 7/10) - Hacker News is discussing Gemini Helium, a newly introduced compact model variant from Google focused on high speed. Developers should monitor this release for potential low-latency, cost-effective options in automated agent pipelines.
+
 ## 2026-12-19 14:03
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical literature and data. It lets developers turn medical text into dense vectors, simplifying search, recommendation, and similarity tasks in health‑focused AI applications.
