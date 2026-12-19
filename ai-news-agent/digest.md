@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-19 12:03
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model trained on biomedical literature, so developers can turn medical text into dense vectors. This lets AI apps perform more accurate literature search, symptom matching, and drug‑discovery tasks using domain‑specific representations.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, an AI model designed to spot and react to cyber‑security threats in real time. Security tool builders can plug it in to automate threat analysis and cut down false‑positive alerts.
+- **[Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale](https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/)** (Microsoft AI / Azure, 6/10) - Microsoft and NVIDIA published details of their AI datacenter architecture, highlighting custom GPUs, fast networking, and storage optimizations for large models. Knowing these hardware choices helps developers tune workloads for Azure and estimate performance limits.
+
 ## 2026-12-19 11:33
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical literature and data. Developers can use it to turn medical documents into vectors for fast similarity search, recommendation, or clustering in health‑tech apps.
