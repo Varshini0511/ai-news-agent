@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-19 03:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a set of vector embeddings tuned for biomedical text. Developers can use it to turn medical documents into searchable vectors without training their own model.
+- **[acumen: optimizing package-specific agentic skills](https://arxiv.org/abs/2612.27552)** (arXiv cs.AI, 7/10) - The paper "acumen" presents a way for coding agents to load and use package‑specific skill modules at runtime instead of retraining the whole model. This helps developers quickly give agents expertise in new libraries.
+- **[T3 Code v0.1.17](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17)** (T3 Code releases, 7/10) - T3 Code 0.1.17 adds voice‑note recording, terminal‑based web browsing, and remote‑machine page opening to its AI‑assisted coding environment. These features let developers interact with code more naturally and test snippets directly from the terminal.
+- **[Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)** (Hacker News, 6/10) - A new benchmark shows a language model can generate the next token in just 0.76 ms on a single CPU core. This demonstrates that high‑throughput inference is possible on cheap hardware, useful for low‑cost services.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 6/10) - Researchers introduced a method called Reliable Activation Steering that nudges a language model’s behavior without changing its weights. It lets engineers add safe, controllable tweaks to output style or content on the fly.
+- **[Uncovering the Agentic Cost of Low-Rank Compression](https://arxiv.org/abs/2612.27611)** (arXiv cs.AI, 6/10) - The authors introduced a benchmark called LACE to measure how low‑rank matrix compression affects the abilities of language‑model agents. This lets developers decide how much they can shrink a model before it stops performing needed tasks.
+
 ## 2026-12-19 03:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a model that creates vector representations of biomedical text. Developers can use it to build search, clustering, or recommendation features for health‑care applications without training their own embeddings.
