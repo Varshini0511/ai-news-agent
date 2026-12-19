@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-19 00:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a model that converts biomedical text into numerical vectors. This lets developers add search, recommendation, or classification features for medical data without training their own model.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 8/10) - Agent Arena is an open‑source platform that runs large‑scale, randomized experiments to compare AI agents on real tasks. Builders can benchmark their agents against others in a reproducible way.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - The paper introduces activation steering, a way to nudge a language model’s output by adjusting its hidden states during sampling. Developers can guide tone or content without retraining the model.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 7/10) - The study defines “enterprise agents” that can read internal documents and operate production tools without per‑task approval. It offers design patterns and risk guidance for building internal AI assistants.
+- **[LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)** (Hacker News, 6/10) - LePallas is a lightweight formal‑verification technique for checking TPU kernel code. It helps engineers catch bugs early in custom Tensor Processing Unit programs, reducing runtime errors.
+- **[Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)** (Hacker News, 6/10) - A new benchmark shows a language model can predict the next token in 0.76 ms on a single CPU core. This proves high‑speed inference is possible without GPUs, useful for low‑cost deployments.
+
 ## 2026-12-19 00:03
 
 - **[Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo)** (OpenAI Blog, 9/10) - OpenAI announced GPT‑5.6 and GPT‑6 models that review code 1.5× faster and use about half the tokens of the previous version, and GPT‑6 improves the share of bug findings users act on by 20%. This lets developers get quicker code reviews, lower API costs, and catch more real bugs.
