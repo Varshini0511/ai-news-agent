@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-19 05:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google introduced EmbeddingGemma, an embedding model trained on biomedical text. It lets developers turn medical documents into numerical vectors, making search and similarity matching faster and more accurate.
+- **[Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)** (Google AI Blog, 7/10) - Google announced Gemini Titanium, a model designed to detect and respond to cyber threats. Security teams can integrate it into their tools to automate threat analysis without building their own models.
+- **[Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)** (Hacker News, 7/10) - A new study showed that a language model can predict the next token in just 0.76 milliseconds using a single CPU core. This speed means developers can run AI services on cheaper hardware without sacrificing response time.
+
 ## 2026-12-19 04:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a vector‑embedding model trained on biomedical texts. Developers can use it to turn medical papers or records into numerical representations for search or similarity matching without building their own model.
