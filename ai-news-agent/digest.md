@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-19 03:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a model that creates vector representations of biomedical text. Developers can use it to build search, clustering, or recommendation features for health‑care applications without training their own embeddings.
+- **[Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)** (Hacker News, 7/10) - Researchers demonstrated a next‑token prediction speed of 0.76 milliseconds on a single CPU core. This shows that large language models can run fast enough for low‑latency apps on modest hardware, reducing cloud costs.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - A new method called activation steering lets you guide a language model’s output by adjusting internal activations rather than changing the model weights. It provides a lightweight way to enforce style or safety constraints in your applications.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 7/10) - Agent Arena is an open‑source platform for running large‑scale, randomized trials of AI agents on interactive tasks. It gives developers a standardized way to benchmark and compare the productivity of their own agents.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - The paper ‘From Assistants to Coworkers’ analyzes how AI agents can be integrated into enterprise workflows, reading internal documents and using production tools. It offers design patterns and evaluation criteria that can help engineers build reliable workplace agents.
+
 ## 2026-12-19 02:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google announced EmbeddingGemma, a set of vector embeddings tuned for biomedical text. Developers can use it to turn medical documents into searchable numeric vectors, making health‑focused AI apps faster to build.
