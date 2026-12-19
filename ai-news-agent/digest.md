@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-19 10:32
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google introduced EmbeddingGemma for Biomedicine, an open-weights embedding model optimized for medical and biological text. It enables developers to build accurate search and Retrieval-Augmented Generation (RAG) systems specialized for healthcare datasets.
+- **[Wring 2.0](https://www.producthunt.com/products/wring)** (Product Hunt, 6/10) - Wring 2.0 launched as an offline Mac utility that automatically strips sensitive secrets and personal data before pasting text into AI tools. It helps software developers prevent accidental data leaks when using web-based Large Language Model (LLM) interfaces.
+
 ## 2026-12-19 10:02
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google released EmbeddingGemma for Biomedicine, an open-weights embedding model specialized for medical text. This is useful for developers building vector search and RAG (Retrieval-Augmented Generation) applications in healthcare domains.
