@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-19 01:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma for Biomedicine, a model that turns biomedical text into numeric vectors. Developers can use these vectors for search, clustering, or classification of medical documents.
+- **[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)** (Hacker News, 7/10) - Google introduced Gemini Helium, a smaller variant of its Gemini family aimed at cheap, on‑device use. Developers can consider it when they need a lightweight model for mobile or IoT applications.
+- **[Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)** (arXiv cs.AI, 7/10) - The paper proposes Reliable Activation Steering, a way to guide a language model’s output by tweaking internal activations without changing model weights. Builders can apply this to enforce constraints without costly fine‑tuning.
+- **[Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)** (Hacker News, 6/10) - A report showed a language model can predict the next token in 0.76 ms using a single CPU core. This demonstrates that very fast, low‑cost inference is possible for edge or budget deployments.
+- **[LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)** (Hacker News, 6/10) - LePallas is a tool that uses lightweight formal verification to check TPU kernel code for errors. It helps developers catch bugs early when writing custom TPU kernels.
+- **[From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)** (arXiv cs.AI, 6/10) - A study examined AI agents that operate inside enterprises, reading internal documents and using production tools. It outlines design considerations for building workplace‑focused agents.
+- **[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)** (arXiv cs.AI, 6/10) - Agent Arena is a platform that runs large‑scale, randomized trials to compare AI agents on real tasks. Developers can use it to benchmark their own agents against a standard suite.
+
 ## 2026-12-19 01:17
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google introduced EmbeddingGemma, an embedding model trained on biomedical literature for turning medical text into vectors. Developers building search, recommendation, or similarity features in health apps can use the model to get domain‑specific representations without training their own.
