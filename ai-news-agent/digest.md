@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-20 16:32
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google released EmbeddingGemma for Biomedicine, an open-source text embedding model fine-tuned for medical and life sciences data. Developers building biomedical search or retrieval-augmented generation (RAG) pipelines can use this model for higher retrieval accuracy on domain-specific literature.
+- **[T3 Code Nightly 0.1.18-nightly.20261220.6533 (5ee2fad260e5)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261220.6533)** (T3 Code releases, 6/10) - The T3 Code editor released a nightly update adding safe secret attachment features in prompt composers and refined `@` project search. This enables developers using AI coding assistants to securely manage API keys and credentials while generating code.
+
 ## 2026-12-20 16:03
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google launched EmbeddingGemma for Biomedicine, a specialized open-weight embedding model optimized for medical and life sciences data. It allows developers building healthcare applications to create higher quality vector search and retrieval-augmented generation (RAG) pipelines.
