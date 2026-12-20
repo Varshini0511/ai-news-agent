@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-20 10:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new model that turns biomedical text into numeric vectors for easy similarity search and classification. Developers building health‑related AI can use these vectors to power fast document retrieval, clustering, or recommendation features without training their own model.
+- **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)** (Hacker News, 7/10) - DeepSeek announced version 4.1, a large language model that runs at about 800 tokens per second and is priced lower than most comparable services. The speed and low cost make it a practical option for developers who need to run many inference calls, such as in real‑time chatbots or batch text processing pipelines.
+- **[T3 Code Nightly 0.1.18-nightly.20261220.6517 (3f4e5a218213)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261220.6517)** (T3 Code releases, 6/10) - The T3 Code project published nightly build 0.1.18, adding a feature that lets an autonomous agent reuse a previously entered sudo password within the same execution thread. This reduces unnecessary prompts and speeds up scripted system‑admin tasks, helping developers build smoother automation agents.
+
 ## 2026-12-20 10:02
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google introduced EmbeddingGemma for Biomedicine, a specialized lightweight embedding model optimized for healthcare and life sciences text. This is useful for developers building semantic search or Retrieval-Augmented Generation (RAG) applications on medical data.
