@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-20 03:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a model that creates vector embeddings tuned for biomedical text. Developers can use it to turn research papers, clinical notes, or drug data into searchable numeric representations for building search or recommendation systems.
+- **[Strengthening security through modernization](https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/)** (Microsoft AI / Azure, 6/10) - Microsoft announced that Azure services are being upgraded to use post‑quantum cryptography, preparing for future quantum attacks. Developers should plan to migrate any data that relies on Azure encryption to the new standards to keep their apps secure.
+
 ## 2026-12-20 02:33
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a new model that turns biomedical text into numeric vectors you can compare and search. It lets developers add domain‑specific language understanding to health‑tech apps without training their own model.
