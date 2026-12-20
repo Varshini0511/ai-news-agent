@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-20 05:31
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - Google announced two new models, Gemini Neon for multimodal reasoning and Gemma 4, a lightweight open‑source language model. Developers can use Gemini Neon for vision‑language agents and Gemma 4 for on‑device or low‑cost inference.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a specialized embedding model trained on biomedical literature. It lets developers turn medical papers, clinical notes, or drug descriptions into vectors for fast similarity search and retrieval‑augmented generation.
+- **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)** (Hacker News, 7/10) - DeepSeek launched version 4.1, a 12‑billion‑parameter model that runs at about 812 tokens per second on consumer GPUs. The speed and open licensing make it a practical choice for building low‑latency chat or code‑completion agents.
+
 ## 2026-12-20 05:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, an embedding model trained on biomedical text and data. Developers can use it to turn medical documents into vectors for search, clustering, or recommendation without building their own model.
