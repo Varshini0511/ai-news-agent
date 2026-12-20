@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-20 21:01
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 7/10) - Google published its 2026 AI research roundup, announcing the Gemini Neon and Gemma 4 models. These new models offer higher‑quality language and multimodal abilities that developers can plug into their apps to build smarter agents and assistants.
+
 ## 2026-12-20 19:31
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - Google published its 2026 research roundup, highlighting the new Gemini Neon and Gemma 4 models aimed at building more autonomous AI agents. Builders can experiment with these models for better multimodal reasoning and agentic behavior in their applications.
