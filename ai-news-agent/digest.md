@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-20 21:50
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google unveiled two new AI models, Gemini Neon and Gemma 4, in its 2026 research roundup aimed at the next generation of autonomous agents. The models are larger and faster, giving developers stronger foundations for chat assistants, reasoning agents, and code‑generation tools.
+- **[Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)** (Hacker News, 7/10) - Iskierka, a new programming language, was released to simplify the creation of synthetic data for training machine‑learning models. Developers can write short scripts to generate realistic data, cutting the time and effort needed to build training datasets.
+
 ## 2026-12-20 21:01
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 7/10) - Google published its 2026 AI research roundup, announcing the Gemini Neon and Gemma 4 models. These new models offer higher‑quality language and multimodal abilities that developers can plug into their apps to build smarter agents and assistants.
