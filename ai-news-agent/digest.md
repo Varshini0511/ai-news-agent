@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-20 06:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google announced EmbeddingGemma, a new embedding model tuned for biomedical text. Developers can use it to turn medical documents into vectors for search, classification, or recommendation in health‑related AI applications.
+- **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)** (Hacker News, 7/10) - DeepSeek released version 4.1, a language model that can generate up to 812 tokens per second on typical hardware. The model is openly available, letting developers experiment with fast inference for chat, summarization, or other text tasks.
+
 ## 2026-12-20 06:01
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model trained on biomedical text. It lets developers add fast, domain‑specific vector search or similarity features to health‑care apps without building their own model.
