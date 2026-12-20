@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-20 19:01
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - Google published a blog summarizing its 2026 AI research, highlighting the launch of the Gemini Neon and Gemma 4 models. These models give developers access to newer multimodal and efficient language capabilities that can improve app performance and enable new features.
+- **[Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)** (Hacker News, 7/10) - Mistral released a technical note describing the architecture of its upcoming Mistral 5 model. Knowing the design helps engineers plan how to integrate the model and optimize prompts for speed and cost.
+
 ## 2026-12-20 18:31
 
 - **[Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)** (Hacker News, 7/10) - Luxir is an open‑source search engine that adds vector similarity and faceted analytics to traditional full‑text search. It lets developers build retrieval‑augmented generation (RAG) pipelines without using a paid vector‑search service.
