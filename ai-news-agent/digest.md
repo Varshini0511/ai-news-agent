@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-20 09:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google released EmbeddingGemma for Biomedicine, a specialized open-weights embedding model tailored for medical and life sciences data. Developers building domain-specific Retrieval-Augmented Generation (RAG) systems in healthcare can use it to generate higher-quality vector representations of medical text.
+- **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)** (Hacker News, 6/10) - A community benchmark post details a high-throughput hosting option for DeepSeek v4.1 Flash reaching over 800 tokens per second. It is useful for developers looking for high-speed, cost-effective Large Language Model (LLM) inference for real-time applications.
+
 ## 2026-12-20 09:02
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a model that creates vector representations of biomedical text. Developers can use it to add fast, domain‑specific search or similarity features to health‑care apps.
