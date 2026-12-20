@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-20 08:02
+
+- **[Hue](https://www.producthunt.com/products/hue-5)** (Product Hunt, 7/10) - Hue introduced a testing environment that simulates workplace applications like Gmail and Slack to evaluate AI agents. It gives developers a safe sandbox to test agent tool use, multi-step workflows, and edge cases before deploying to live user environments.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google released EmbeddingGemma for Biomedicine, a specialized lightweight embedding model optimized for medical text processing. It helps developers building healthcare Retrieval-Augmented Generation (RAG) applications achieve higher retrieval accuracy on specialized datasets.
+- **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)** (Hacker News, 6/10) - A benchmark thread showcased high-speed inference for DeepSeek models reaching up to 812 tokens per second. This is useful for developers needing cost-effective, high-throughput text generation for large-scale agent workflows.
+- **[Rocky](https://www.producthunt.com/products/rocky-2)** (Product Hunt, 6/10) - Rocky launched as an automated code review tool that lets developers connect custom large language models and private clouds. It allows software teams to enforce code quality standards using their own preferred models without leaking source code.
+
 ## 2026-12-20 07:31
 
 - **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)** (Hacker News, 8/10) - DeepSeek released version 4.1 Flash, an open‑source language model that runs at about 812 tokens per second and is offered at a low cost. The speed and price make it attractive for developers needing fast inference for chat or generation workloads.
