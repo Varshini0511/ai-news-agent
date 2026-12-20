@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-20 17:01
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - Google unveiled its latest Gemini Neon and Gemma 4 models in a 2026 research roundup. The new models provide higher quality language and multimodal capabilities that developers can use through Google AI APIs to build smarter agents and retrieval‑augmented generation pipelines.
+- **[rust-v0.180.0-alpha.11](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.180.0‑alpha.11 of the Codex Rust library, adding fresh syntax handling and speed improvements. Rust programmers can now use Codex to generate, complete, and refactor Rust code automatically, making AI‑assisted development faster and easier.
+
 ## 2026-12-20 16:32
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google released EmbeddingGemma for Biomedicine, an open-source text embedding model fine-tuned for medical and life sciences data. Developers building biomedical search or retrieval-augmented generation (RAG) pipelines can use this model for higher retrieval accuracy on domain-specific literature.
