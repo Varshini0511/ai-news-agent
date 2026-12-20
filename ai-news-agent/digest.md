@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-20 16:03
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google launched EmbeddingGemma for Biomedicine, a specialized open-weight embedding model optimized for medical and life sciences data. It allows developers building healthcare applications to create higher quality vector search and retrieval-augmented generation (RAG) pipelines.
+
 ## 2026-12-20 15:32
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google introduced EmbeddingGemma for Biomedicine, a specialized open embedding model fine-tuned for medical text processing. Developers building healthcare applications can use this to improve retrieval accuracy in biomedical RAG (Retrieval-Augmented Generation) pipelines.
