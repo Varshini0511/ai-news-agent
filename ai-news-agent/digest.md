@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-20 00:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model trained on biomedical literature. Developers can use it to turn medical text into vectors for search, classification, or recommendation without building their own model.
+- **[SSHush – a policy-aware SSH agent](https://sshu.sh/)** (Hacker News, 6/10) - SSHush is an open‑source SSH agent that enforces policies such as key usage limits and command restrictions. It helps developers add security controls to automated SSH workflows.
+
 ## 2026-12-19 23:31
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a new embedding model tuned for biomedical text. It lets developers turn medical documents, research papers, and clinical notes into vectors for fast similarity search, recommendation, or downstream AI tasks without training their own model.
