@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-20 08:31
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 6/10) - Google launched EmbeddingGemma for Biomedicine, a specialized open embedding model designed for biomedical data. Developers building Retrieval-Augmented Generation (RAG) or search systems in healthcare can use it to increase retrieval accuracy on medical text.
+- **[Replicas halved p99 for my vector search; shards didn't](https://philipychen.com/writing/replicate-vs-shard/)** (Hacker News, 6/10) - An engineering write-up details how adding read replicas halved 99th-percentile (p99) query latency in vector search, whereas data sharding did not. Developers scaling Retrieval-Augmented Generation (RAG) applications can use this architectural insight to optimize vector database performance.
+
 ## 2026-12-20 08:02
 
 - **[Hue](https://www.producthunt.com/products/hue-5)** (Product Hunt, 7/10) - Hue introduced a testing environment that simulates workplace applications like Gmail and Slack to evaluate AI agents. It gives developers a safe sandbox to test agent tool use, multi-step workflows, and edge cases before deploying to live user environments.
