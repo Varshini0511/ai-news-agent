@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-20 23:31
+
+- **[rust-v0.180.0-alpha.13](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13)** (OpenAI Codex releases, 7/10) - OpenAI released codex‑rust v0.180.0‑alpha.13, adding new language bindings, performance tweaks, and bug fixes. Rust developers can now integrate AI‑generated code suggestions more smoothly into their tools and pipelines.
+
 ## 2026-12-20 21:50
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google unveiled two new AI models, Gemini Neon and Gemma 4, in its 2026 research roundup aimed at the next generation of autonomous agents. The models are larger and faster, giving developers stronger foundations for chat assistants, reasoning agents, and code‑generation tools.
