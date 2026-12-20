@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-20 18:31
+
+- **[Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)** (Hacker News, 7/10) - Luxir is an open‑source search engine that adds vector similarity and faceted analytics to traditional full‑text search. It lets developers build retrieval‑augmented generation (RAG) pipelines without using a paid vector‑search service.
+
 ## 2026-12-20 18:07
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google announced the Gemini Neon multimodal model and the open‑source Gemma 4 family, both built on their latest research. Gemini Neon lets developers add vision, audio and text understanding to apps, while Gemma 4 provides a free, high‑performing model they can run locally, speeding up prototyping and reducing cloud costs.
