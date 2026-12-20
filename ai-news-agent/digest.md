@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-20 04:01
+
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, a pretrained embedding model specialized for biomedical text and data. It lets developers convert medical papers, health records, or research notes into numeric vectors for similarity search, clustering, or downstream AI models without training their own embedder.
+- **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)** (Hacker News, 6/10) - DeepSeek launched version 4.1 Flash, a 12‑bit quantized language model that can generate about 812 tokens per second. The high speed and low compute demand make it a cheap, real‑time option for developers who need fast inference on ordinary GPUs or CPUs.
+- **[T3 Code Nightly 0.1.18-nightly.20261220.6504 (67ee179b5bcf)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261220.6504)** (T3 Code releases, 6/10) - T3 Code nightly 0.1.18 improves the Codex‑based coding assistant by loading long threads faster and removing a pause that slowed other sessions when one thread resumed. These changes make the tool more responsive for developers writing or debugging code.
+
 ## 2026-12-20 03:33
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 8/10) - Google released EmbeddingGemma, a lightweight embedding model fine‑tuned for biomedical literature. Developers can use it to turn medical papers, clinical notes, or drug data into vectors for similarity search or retrieval‑augmented generation.
