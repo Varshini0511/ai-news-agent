@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-20 07:31
+
+- **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)** (Hacker News, 8/10) - DeepSeek released version 4.1 Flash, an open‑source language model that runs at about 812 tokens per second and is offered at a low cost. The speed and price make it attractive for developers needing fast inference for chat or generation workloads.
+- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model tuned for biomedical text. Developers can use it to turn medical documents into vectors for search or similarity matching without training their own model.
+
 ## 2026-12-20 07:30
 
 - **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** (Google AI Blog, 7/10) - Google released EmbeddingGemma, an embedding model trained on biomedical literature. Developers can use it to turn medical text into vectors for search, clustering, or recommendation without building their own model.
