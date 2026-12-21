@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-21 17:01
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source system that can control a computer’s GUI, browser, and shell using a language model. It offers a ready‑made framework for developers who need agents that can perform tasks not covered by existing APIs.
+- **[Earendil releases Pi Roam, an open-source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)** (TechCrunch AI, 8/10) - Earendil launched Pi Roam, an open‑source operating system that lets multiple AI agents share tools, memory, and goals. Developers can use Pi Roam as a foundation to build their own multi‑agent applications without starting from scratch.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 7/10) - Probability‑Guided Reasoning (PGR) is introduced as a test‑time technique that steers a model’s reasoning path based on probability estimates, rather than generating full answer strings. Developers can use PGR to get more accurate results without retraining their models.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 7/10) - A pre‑registered experiment investigates whether a safety “gate” LLM should read the reasoning explanation from an acting LLM before allowing an action. The findings give practical guidance for building safer agent pipelines that include approval checks.
+- **[rust-v0.180.0-alpha.18](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18)** (OpenAI Codex releases, 7/10) - OpenAI updated its Codex model for Rust to version 0.180.0‑alpha.18, adding better code suggestions and bug fixes. Rust developers can get more accurate autocomplete and error‑reduction when writing code.
+
 ## 2026-12-21 16:31
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source framework that lets a language model control a computer’s graphical interface, browser, and command line safely and at scale. Builders can use NOCA to add real‑world computer‑use capabilities to their agents without writing custom UI‑automation code.
