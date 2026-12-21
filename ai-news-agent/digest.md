@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-21 14:32
+
+- **[Introducing OpenAI Voyager](https://openai.com/index/voyager)** (OpenAI Blog, 8/10) - OpenAI announced Voyager, a program that gives companies and researchers early access to its next‑generation models and tools. It lets builders test powerful capabilities before they are publicly released, speeding up product development.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an agent that can control a computer’s graphical interface, web browser, and command line as a user would. It provides a reusable framework for building bots that automate tasks that lack a public API.
+- **[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)** (Hacker News, 6/10) - The ActionMeshV2 paper introduces a self‑supervised method for breaking down 3D shapes into reusable parts that can be animated over time (4‑D). Builders of virtual worlds or AR/VR experiences can use the technique to create more realistic, dynamic objects without hand‑crafting each frame.
+- **[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)** (arXiv cs.AI, 6/10) - A new arXiv paper describes a way to create detailed user personas from observed behavior and then have language models act as those personas in simulations. This helps developers test conversational agents and recommendation systems with realistic synthetic users.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 6/10) - Researchers propose a generative recommendation method that separates item ordering from token generation, avoiding the need for nearest‑neighbor search. The approach can make retrieval‑augmented generation (RAG) pipelines faster and easier to integrate.
+
 ## 2026-12-21 14:03
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an AI that can control a desktop by interacting with the graphical interface, browser, and shell. This enables developers to automate tasks that lack an API, expanding the reach of AI assistants.
