@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 06:32
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source system that lets a language model control a computer via its GUI, browser, and command line. It gives engineers a ready‑made framework for building agents that automate tasks without custom APIs.
+- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** (Hacker News, 7/10) - Researchers introduced the Mixture‑of‑Loops Transformer, a new model architecture that groups repeated patterns into loop structures to cut down computation. This can make large language models cheaper to run, helping engineers build faster AI services.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 7/10) - A recent paper separates item recommendation from language modeling by using discrete semantic IDs instead of token sequences. This approach can make generative recommendation systems faster and more accurate for developers.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 7/10) - Probability‑Guided Reasoning (PGR) changes test‑time inference so the model follows probabilistic cues to pick better answer paths instead of generating everything. This reduces compute cost and can raise answer quality for AI applications.
+
 ## 2026-12-21 06:01
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), a framework that lets an AI program control a computer’s graphical interface, browser, and command line securely. Builders can use it to create agents that automate tasks where no public API exists.
