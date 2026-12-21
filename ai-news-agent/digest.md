@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-21 22:01
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), a secure, scalable agent that can control a desktop through its GUI, browser, and shell. It lets developers automate complex workflows without needing custom APIs for each application.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 7/10) - The authors introduced Probability‑Guided Reasoning, a way for language models to follow the most likely steps during inference instead of generating full reasoning chains. This can cut compute costs and speed up answer generation, which helps developers build cheaper AI services.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - Amnesic Orchestration combines several small language models to solve math problems while keeping the total token usage very low. Developers can use this pattern to create cost‑effective research agents that still benefit from multiple model strengths.
+- **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)** (Hacker News, 6/10) - A community‑run repository now accepts uploaded logs from AI agents to help researchers improve agent training. Developers can use it to compare their own agents against a growing dataset and spot performance gaps.
+- **[Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)** (Hacker News, 6/10) - Vending‑Bench 3 is an open‑source benchmark suite for testing autonomous agents that interact with vending‑machine‑style environments. It provides standard tasks and metrics that builders can use to evaluate their own agent frameworks.
+- **[OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)** (TechCrunch AI, 6/10) - OpenAI released a version of its model with fewer usage limits aimed specifically at cybersecurity professionals. Security‑tool developers can now integrate the model more freely to help automate threat detection and patching.
+
 ## 2026-12-21 21:31
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an open‑source framework that lets large language models control a computer via its GUI, web browser, and command line safely and at scale. It provides a plug‑and‑play way to create agents that can automate desktop workflows that no public API exposes.
