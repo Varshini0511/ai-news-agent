@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-21 20:31
+
+- **[Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)** (Hacker News, 9/10) - Anthropic released two new Claude models, Opus 5.6 and Sonnet 5.6, and posted a system‑card PDF describing their capabilities and pricing. The larger Opus model can handle longer context and more complex tasks, which helps developers build higher‑quality assistants and code‑generation tools.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an open‑source framework that lets an LLM control a computer through its graphical interface, browser, and shell safely. Developers can reuse NOCA to build agents that automate tasks not covered by public APIs, such as legacy desktop software.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate introduces a two‑step system where an LLM first proposes an action and then a verifier checks if the context makes it safe before execution. Builders can use this pattern to make their autonomous agents more reliable and easier to debug.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - Amnesic Orchestration presents a multi‑model system that solves math problems by swapping in small, specialized models to stay within token limits. The approach can be adapted to build cost‑effective agents that need deep reasoning without huge context windows.
+- **[Vending-Bench 3](https://andonlabs.com/evals/vending-bench-3)** (Hacker News, 6/10) - Vending‑Bench 3 is the third version of an open benchmark that evaluates how well language models can automate vending‑machine style interactions. It gives engineers a concrete test suite to measure the reliability of their agents before deploying them in real‑world UI tasks.
+
 ## 2026-12-21 20:01
 
 - **[Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)** (Hacker News, 8/10) - Anthropic released updated versions of its Claude models called Opus 5.6 and Sonnet 5.6, which support longer conversations and follow instructions more accurately. Developers can build more complex agents and chat‑based tools without hitting token limits as quickly.
