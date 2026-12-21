@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-21 06:45
+
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate introduces a system that checks both the intended action and the surrounding context before an LLM agent executes a task, using runtime feedback to improve reliability. Builders of autonomous agents can use this approach to reduce failures where the model says it succeeded but hasn't actually performed the work.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs released Open Computer Agent (NOCA), an open‑source system that can control a computer through its graphical interface, web browser, and command line. Builders can use it to automate tasks that have no public API, expanding what AI agents can do on a desktop.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - Amnesic Orchestration introduces a multi‑model workflow that swaps in fresh, small‑context models for each reasoning step, keeping token usage low while still solving complex math problems. This pattern lets developers build cost‑effective autonomous research agents.
+
 ## 2026-12-21 06:32
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source system that lets a language model control a computer via its GUI, browser, and command line. It gives engineers a ready‑made framework for building agents that automate tasks without custom APIs.
