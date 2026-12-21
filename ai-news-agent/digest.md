@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-21 12:31
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source framework that lets AI agents control a computer through its graphical interface, browser, and command line securely. It provides a ready‑made building block for developers who need agents to automate tasks that lack a public API.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - The paper presents Amnesic Orchestration, a way to link several small language models to solve math problems while keeping token usage low. Builders can use this pattern to create cheap, multi‑model agents that still achieve strong results.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 7/10) - DuoGate proposes using two separate checks—one for the intended action and another for the surrounding context—to make language agents more trustworthy. The approach gives engineers a concrete recipe for reducing silent failures in autonomous agents.
+
 ## 2026-12-21 12:02
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google released two new language models: Gemini Neon, a high‑performance commercial model, and Gemma 4, an open‑source model that can be run locally. Developers can use Gemini Neon for fast, accurate AI services or Gemma 4 to build custom applications without paying cloud fees.
