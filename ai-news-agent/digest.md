@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 18:32
+
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate adds a check that language‑model agents must both take the correct action and use the right context before reporting success. This makes agent pipelines more reliable for developers who need trustworthy automation.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - Researchers introduced Amnesic Orchestration, a method that lets multiple language models work together on mathematical problems while keeping token usage low. This can help developers build cheaper multi‑model agents that still solve complex reasoning tasks.
+- **[Cut Generation with Large Language Models and Formal Verification](https://arxiv.org/abs/2612.29783)** (arXiv cs.AI, 7/10) - A new approach uses large language models together with formal verification to automatically suggest cutting planes for mixed‑integer programming solvers. Builders of optimization software can use this to speed up solver development without deep expertise in mathematics.
+- **[T3 Code Nightly 0.1.18-nightly.20261221.6587 (e6cb4d2b6582)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261221.6587)** (T3 Code releases, 7/10) - T3 Code released a nightly update (v0.1.18) that shows tool calls as agents write arguments or apply patches, and it speeds up project loading. The faster feedback loop helps developers who use AI‑driven code assistants to iterate more quickly.
+
 ## 2026-12-21 18:01
 
 - **[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source system that lets a language model control a desktop’s GUI, web browser, and shell. Developers can use it as a base for building agents that automate tasks lacking a public API.
