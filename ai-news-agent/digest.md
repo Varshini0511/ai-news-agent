@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 11:31
+
+- **[rust-v0.180.0-alpha.17](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17)** (OpenAI Codex releases, 8/10) - OpenAI released version 0.180.0‑alpha.17 of the Codex Rust crate, adding new functions and bug fixes for generating code with the Codex model. Rust developers can now more easily integrate AI‑powered code completion into their tools and pipelines.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), a secure, scalable system that lets a language model control a computer through its graphical interface, browser, and shell. Builders can use NOCA to add end‑to‑end automation to apps that have no public APIs.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 7/10) - Researchers introduced Probability‑Guided Reasoning, a method that lets a language model steer its own reasoning at test time instead of following a fixed path. This can help developers build agents that choose the most likely answer dynamically, improving accuracy without extra model calls.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - The paper presents Amnesic Orchestration, a technique that coordinates several small language models to solve math problems while keeping token usage low. Builders can use this approach to create cheaper multi‑model pipelines for complex reasoning tasks.
+
 ## 2026-12-21 11:01
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - Google posted a year‑in‑review blog that highlights two new models: Gemini Neon, a large language model for chat, and Gemma 4, an open‑source instruction model. These models give developers fresh options for building conversational agents or embedding language features with up‑to‑date performance.
