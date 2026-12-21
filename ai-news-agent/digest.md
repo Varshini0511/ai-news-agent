@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-21 13:31
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - The Open Computer Agent (NOCA) project demonstrates how to build secure, scalable agents that control a computer via its GUI, browser, and shell. Builders can use the reference implementation to create agents that automate tasks on systems lacking a programmatic API.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 8/10) - Researchers present an "amnesic" multi‑model system that swaps small models in and out to stay under token limits while solving math problems. This design helps builders create cheap yet capable agents by chaining specialized models.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate adds a two‑stage check that reviews both the intended action and its surrounding context before execution, using feedback from runtime checks. It offers a concrete pattern to reduce silent failures in language‑model agents.
+
 ## 2026-12-21 13:02
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), a framework that lets an AI control a computer’s graphical interface, browser and shell to run workflows without needing an app‑specific API. It lets developers build agents that can automate any GUI task, which speeds up prototyping of end‑to‑end AI assistants.
