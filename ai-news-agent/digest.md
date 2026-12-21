@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-21 05:31
+
+- **[rust-v0.180.0-alpha.15](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.180.0‑alpha.15 of its Codex library for Rust, adding support for the latest Rust syntax and fixing several bugs. Rust programmers can now get AI‑assisted code completions and suggestions directly in their development environment.
+- **[T3 Code Nightly 0.1.18-nightly.20261221.6559 (b4b620e1445f)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261221.6559)** (T3 Code releases, 7/10) - The T3 Code project released nightly build 0.1.18, introducing features such as retrieving archived threads, handling LAN file attachments up to 2 GiB, and faster thread search. These additions let developers build richer AI assistants that can work with large local files and network resources without cloud latency.
+- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** (Hacker News, 6/10) - Researchers released the Mixture‑of‑Loops Transformer, a new architecture that combines several recurrent loops inside a transformer to improve long‑range reasoning. Developers can apply the design ideas to create more efficient models for tasks like code generation or document analysis.
+
 ## 2026-12-21 05:02
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - Google announced two new models: Gemini Neon, a lightweight multimodal model for on‑device use, and Gemma 4, an open‑source instruction‑tuned model. Developers can choose Gemini Neon for fast edge‑AI agents and Gemma 4 for free, locally‑run language tasks.
