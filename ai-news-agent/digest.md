@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-21 19:31
+
+- **[Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)** (Hacker News, 9/10) - Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, and published a system card describing their capabilities and limits. These are the newest versions of Anthropic’s chat models, offering higher quality output and lower cost, so developers can upgrade their AI‑powered apps or experiments.
+- **[Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)** (TechCrunch AI, 9/10) - Anthropic released two new models, Sonnet and Opus, that perform better on 3‑D data such as point clouds and meshes while keeping the same pricing. Developers can now add richer spatial understanding to their applications without extra cost.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released Open Computer Agent (NOCA), an open‑source framework that lets a language model control a computer’s GUI, browser, and shell while keeping actions sandboxed. This gives developers a ready‑made way to build agents that automate desktop tasks without writing custom APIs.
+- **[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)** (arXiv cs.AI, 7/10) - Researchers introduced a method that uses a language model to automatically create user personas from observed behavior logs. Builders can use these personas to simulate realistic users when testing chatbots, recommendation engines, or other interactive AI systems.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 7/10) - A new generative‑retrieval approach treats each item as a discrete identifier instead of flattening it into text tokens. This makes recommendation or search systems built on generative models faster and more accurate for engineers.
+
 ## 2026-12-21 19:01
 
 - **[Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)** (The Verge AI, 9/10) - Anthropic released two updated models, Claude Opus 5.6 and Claude Sonnet 5.6, aimed at coding and professional tasks, but they also added new research‑use restrictions. Developers get more capable models for code generation, though they must follow the new usage rules.
