@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 16:31
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source framework that lets a language model control a computer’s graphical interface, browser, and command line safely and at scale. Builders can use NOCA to add real‑world computer‑use capabilities to their agents without writing custom UI‑automation code.
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft Foundry added OpenAI’s GPT‑Ada model to its 6.3 Astra suite, now available in a private preview for selected Azure customers. Developers get a fast, low‑cost model for building real‑time AI features on Azure’s managed platform.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 7/10) - A pre‑registered experiment tested whether a safety “gate” LLM should read the explanation from an action‑taking LLM before allowing the action. The results give concrete guidance for building safer autonomous agents that need an approval step.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - The "Amnesic Orchestration" paper shows how to coordinate several small language models to solve math problems while keeping token usage low. This pattern lets developers build multi‑model pipelines that are cheaper and still achieve strong performance.
+
 ## 2026-12-21 16:30
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - The NOCA paper describes a secure, scalable agent that can operate a computer through its graphical interface, browser, and shell while respecting user permissions. Builders can follow this design to automate tasks on a PC even when no programmatic API exists.
