@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-21 15:02
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google posted a year‑in‑review that highlights the Gemini Neon and Gemma 4 large language models among other research. Developers can start experimenting with these new models for chat, coding, or multimodal tasks.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), a framework that lets language models control a computer’s GUI, browser, and shell safely. It gives developers a ready‑made way to build agents that can perform tasks not exposed through APIs.
+- **[Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥](https://tldr.tech/ai/2026-12-21)** (TLDR AI, 8/10) - New model releases include Gemini Helium from Google, Muse Glimmer 1.5 from Mistral, and GPT‑Live‑1.2 from OpenAI, each targeting faster inference or live interaction. These models give developers fresh options for building applications with up‑to‑date capabilities.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - The authors present Amnesic Orchestration, a system that lets several small language models work together on math problems while keeping token usage low. This approach can let engineers build cost‑effective multi‑model agents for complex tasks.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 7/10) - DuoGate introduces a dual‑gate system where one check validates the action and another checks the context, using the agent’s explanation as feedback. This can help developers build agents that notice and correct their own mistakes before acting.
+- **[GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)** (Hacker News, 6/10) - A report shows how the GPT‑Ada model was used to solve long‑standing physics problems. It demonstrates that even smaller language models can be useful for scientific research and prototyping.
+
 ## 2026-12-21 14:32
 
 - **[Introducing OpenAI Voyager](https://openai.com/index/voyager)** (OpenAI Blog, 8/10) - OpenAI announced Voyager, a program that gives companies and researchers early access to its next‑generation models and tools. It lets builders test powerful capabilities before they are publicly released, speeding up product development.
