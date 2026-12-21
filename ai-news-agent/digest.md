@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-21 22:32
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an open‑source framework that lets an AI agent control a computer’s graphical interface, browser, and command line safely and at scale. It gives engineers a ready‑made way to build agents that can operate any desktop software without needing custom APIs.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 7/10) - Probability‑Guided Reasoning (PGR) introduces a test‑time method that steers an AI model’s answer generation using probability estimates, allowing earlier stopping and better answer selection. This can be plugged into existing models to reduce hallucinations and speed up inference.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 7/10) - A pre‑registered experiment examined whether a safety “gate” LLM should read the explaining LLM’s rationale before approving an action, finding correlated failures in some setups. The findings help engineers design more reliable guardrails for autonomous agents.
+
 ## 2026-12-21 22:01
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), a secure, scalable agent that can control a desktop through its GUI, browser, and shell. It lets developers automate complex workflows without needing custom APIs for each application.
