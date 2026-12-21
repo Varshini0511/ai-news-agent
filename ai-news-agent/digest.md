@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-21 10:02
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source system that lets an AI control a computer through its GUI, browser, and shell. It gives developers a ready foundation for building agents that can perform tasks without public APIs.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate adds a runtime check that verifies whether a language‑model agent actually performed the required actions and feeds the result back to improve future behavior. This makes autonomous agents more dependable for tasks like automation or data retrieval.
+- **[Delta Steering: Can RLVR Math Reasoning Transfer Across Models?](https://arxiv.org/abs/2612.29747)** (arXiv cs.AI, 7/10) - The authors present “Delta Steering,” a technique that transfers math‑reasoning improvements between language models using reinforcement learning with verifiable rewards. Developers can boost reasoning in smaller or newer models without full RL training.
+
 ## 2026-12-21 09:32
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs released a paper describing the Open Computer Agent (NOCA), an AI system that can control a computer through its graphical interface, browser, and command line while keeping security checks. Builders can use the design ideas to create agents that work with any software that lacks an API.
