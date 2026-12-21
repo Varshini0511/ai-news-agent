@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 17:31
+
+- **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)** (Hugging Face, 8/10) - Hugging Face posted a step‑by‑step guide that shows how to turn a text prompt into actions for the Microduck robot inside NVIDIA Isaac Sim and on a Jetson Orin Nano board. The example provides a complete pipeline that engineers can copy to build their own simulated or edge‑device agents.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source system that lets a language model control a computer’s GUI, web browser, and command line while keeping the interaction secure. It gives developers a ready‑made framework for creating agents that can perform tasks on a desktop without custom APIs.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 7/10) - Researchers proposed a new way to do generative recommendation that separates item IDs from text tokens, allowing a model to output discrete item identifiers directly. This makes retrieval‑augmented generation faster and more accurate for recommendation‑style applications.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 7/10) - Probability‑Guided Reasoning presents a test‑time technique that guides a language model’s reasoning path using probability estimates instead of fixed decoding. It lets developers explore multiple reasoning branches and select the most likely answer, improving answer quality for downstream tasks.
+
 ## 2026-12-21 17:01
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source system that can control a computer’s GUI, browser, and shell using a language model. It offers a ready‑made framework for developers who need agents that can perform tasks not covered by existing APIs.
