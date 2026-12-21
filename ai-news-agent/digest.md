@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-21 19:01
+
+- **[Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)** (The Verge AI, 9/10) - Anthropic released two updated models, Claude Opus 5.6 and Claude Sonnet 5.6, aimed at coding and professional tasks, but they also added new research‑use restrictions. Developers get more capable models for code generation, though they must follow the new usage rules.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA Labs introduced the Open Computer Agent (NOCA), an open‑source framework that lets language models control a computer’s GUI, browser, and shell securely. NOCA gives developers a ready‑made way to build agents that can automate desktop tasks without writing low‑level code.
+- **[Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)** (Hugging Face, 7/10) - Hugging Face released DFlash2 drafters that make the LFM3 model run up to 4.5 times faster on laptops and phones. Faster inference means developers can embed the model in edge apps with lower latency and battery use.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 7/10) - DuoGate introduces a two‑step check where one model verifies the context and another approves the action before an agent runs it. This design gives developers a simple way to catch execution errors early.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 6/10) - Researchers released a generative recommendation approach that separates item sequences from token vocabularies, improving retrieval quality. The method can be applied to build better recommendation or search systems that use language models without heavy nearest‑neighbor indexing.
+
 ## 2026-12-21 18:32
 
 - **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate adds a check that language‑model agents must both take the correct action and use the right context before reporting success. This makes agent pipelines more reliable for developers who need trustworthy automation.
