@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-21 18:01
+
+- **[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source system that lets a language model control a desktop’s GUI, web browser, and shell. Developers can use it as a base for building agents that automate tasks lacking a public API.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 7/10) - A new study tests whether a second LLM ‘gate’ should read the reasoning explanation of an action‑taking LLM before permitting the action. The findings suggest gating on explanations cuts costly mistakes, offering a safer design for autonomous agents.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 7/10) - The paper presents Amnesic Orchestration, a method for multiple small models to solve math problems while periodically forgetting earlier context to stay under token limits. This lets builders create multi‑model agents that remain efficient and affordable.
+- **[Proton takes on Google Translate with a privacy-focused translation service](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)** (TechCrunch AI, 7/10) - Proton launched a translation service that handles text, images and documents in 75 languages without storing user content or using it to train models. Developers can embed a privacy‑first translator into apps without worrying about data leakage.
+- **[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)** (Hacker News, 6/10) - ActionMeshV2 is a self‑supervised model that factorizes 3‑D shapes into parts and can generate long‑duration 4‑D animations. It gives developers a way to produce realistic 3‑D content without manually labelled data.
+
 ## 2026-12-21 17:31
 
 - **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)** (Hugging Face, 8/10) - Hugging Face posted a step‑by‑step guide that shows how to turn a text prompt into actions for the Microduck robot inside NVIDIA Isaac Sim and on a Jetson Orin Nano board. The example provides a complete pipeline that engineers can copy to build their own simulated or edge‑device agents.
