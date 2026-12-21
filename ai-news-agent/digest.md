@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-21 13:02
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), a framework that lets an AI control a computer’s graphical interface, browser and shell to run workflows without needing an app‑specific API. It lets developers build agents that can automate any GUI task, which speeds up prototyping of end‑to‑end AI assistants.
+- **[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)** (Hacker News, 7/10) - Researchers proposed a generative retrieval approach that separates item sequences from token generation, avoiding the need for nearest‑neighbor search in recommendation tasks. This technique can make building large‑scale retrieval‑augmented generation (RAG) pipelines faster and cheaper.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - Amnesic Orchestration lets several small language models work together on math problems while keeping the total token usage low. Builders can use this pattern to create cheaper, faster multi‑model agents.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 7/10) - DuoGate introduces two separate checks—one for the action and one for the surrounding context—to catch errors in language‑model agents. Using both checks can make autonomous agents more reliable for real‑world tasks.
+- **[Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)** (Hacker News, 6/10) - A new arXiv paper introduces a method for inducing user personas from past behavior so language models can simulate realistic users in testing. Builders can use these generated personas to evaluate chat‑bots or recommendation systems without collecting real user data.
+- **[Delta Steering: Can RLVR Math Reasoning Transfer Across Models?](https://arxiv.org/abs/2612.29747)** (arXiv cs.AI, 6/10) - Researchers show that training large language models with a method called Reinforcement Learning with Verifiable Rewards can boost their ability to solve math problems. This technique can be applied to improve the reasoning part of any AI system you build.
+
 ## 2026-12-21 12:31
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source framework that lets AI agents control a computer through its graphical interface, browser, and command line securely. It provides a ready‑made building block for developers who need agents to automate tasks that lack a public API.
