@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 07:31
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA open‑sourced the Open Computer Agent (NOCA), which can control a PC through its screen, browser and command line while enforcing security checks. It provides a ready‑made foundation for building agents that perform tasks without a dedicated API.
+- **[Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)** (Hacker News, 7/10) - The YubiKey‑Agent tool now supports post‑quantum resistant SSH keys, allowing hardware‑token authentication with future‑proof encryption. This helps keep AI development servers secure as quantum threats emerge.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 7/10) - Probability‑Guided Reasoning is a new inference method that steers a model toward more promising answer paths, reducing wasted computation. It can be added to existing models to get faster and more accurate results.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 7/10) - The DuoGate paper introduces a method that lets language‑model agents check both the action they plan and the surrounding context before executing, catching mistakes early. Builders of autonomous agents can use this to make their systems more dependable and easier to debug.
+
 ## 2026-12-21 07:02
 
 - **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 8/10) - The “Amnesic Orchestration” paper describes a multi‑model system that solves math problems using very few tokens by swapping models in and out. The approach can be integrated into low‑cost AI pipelines, making advanced reasoning more affordable for developers.
