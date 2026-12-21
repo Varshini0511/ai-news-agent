@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 11:01
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - Google posted a year‑in‑review blog that highlights two new models: Gemini Neon, a large language model for chat, and Gemma 4, an open‑source instruction model. These models give developers fresh options for building conversational agents or embedding language features with up‑to‑date performance.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an open‑source system that lets a language model control a computer’s graphical interface, web browser, and command line safely. It provides a ready‑made framework for developers who want to build agents that can perform tasks on a desktop where no API exists.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 7/10) - Researchers introduced Probability‑Guided Reasoning, a method that steers a language model’s reasoning steps using probability estimates rather than a single fixed chain. This can help developers build systems that adaptively explore multiple solution paths and pick more reliable answers at runtime.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - The authors describe Amnesic Orchestration, a technique that lets several small language models collaborate on math problems while keeping token use low by forgetting old context. This approach lets builders create cheaper multi‑model agents that still solve complex tasks without hitting token limits.
+
 ## 2026-12-21 10:32
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), an open‑source system that lets an AI control a computer’s GUI, browser, and shell securely. It gives developers a ready framework for building agents that can perform tasks without needing a dedicated API.
