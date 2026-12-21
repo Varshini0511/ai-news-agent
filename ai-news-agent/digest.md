@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-21 02:31
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 7/10) - Google announced the Gemini Neon and Gemma 4 models in its 2026 research roundup. The new models offer larger context windows and improved multilingual capabilities, which can help developers build more powerful agents and retrieval‑augmented generation pipelines.
+
 ## 2026-12-21 02:02
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - Google announced two new models, Gemini Neon for fast, on‑device inference and Gemma 4, a larger open‑source language model. They give developers a high‑performance option for edge apps and a powerful open model they can fine‑tune for their own workloads.
