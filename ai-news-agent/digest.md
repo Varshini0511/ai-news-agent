@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 23:01
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs published the Open Computer Agent (NOCA), an open‑source framework that lets an AI control a computer’s graphical interface, web browser, and command line securely and at scale. This gives developers a ready‑made tool to build agents that can perform tasks not covered by existing APIs.
+- **[rust-v0.180.0-alpha.20](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version 0.180.0‑alpha.20, which improves Rust code generation and adds new completions for the language. This gives developers a more accurate AI helper for writing and refactoring Rust programs.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 6/10) - A research article introduced a new approach to recommendation systems that separates item sequencing from token generation, avoiding expensive nearest‑neighbor searches. This technique could make generative recommendation engines faster and cheaper to run.
+- **[Delta Steering: Can RLVR Math Reasoning Transfer Across Models?](https://arxiv.org/abs/2612.29747)** (arXiv cs.AI, 6/10) - The authors presented "Delta Steering", a technique that transfers math‑reasoning improvements from one language model to another using reinforcement learning with verifiable rewards. Builders can apply this to boost reasoning ability in their own models without retraining from scratch.
+
 ## 2026-12-21 22:32
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an open‑source framework that lets an AI agent control a computer’s graphical interface, browser, and command line safely and at scale. It gives engineers a ready‑made way to build agents that can operate any desktop software without needing custom APIs.
