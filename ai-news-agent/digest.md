@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-21 16:30
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - The NOCA paper describes a secure, scalable agent that can operate a computer through its graphical interface, browser, and shell while respecting user permissions. Builders can follow this design to automate tasks on a PC even when no programmatic API exists.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 7/10) - The paper evaluates whether a gating language model should read another agent’s explanation before approving its action. Its results help designers build safer two‑step approval layers for autonomous agents.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - Amnesic Orchestration lets several small models work together on mathematical problems while keeping token usage low by forgetting intermediate steps. This enables cost‑effective multi‑model pipelines for complex reasoning tasks.
+
 ## 2026-12-21 16:01
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s private‑preview Foundry service under the name Astra 6.3. Builders can access a fast, low‑cost model for prototyping and scaling AI solutions on Azure.
