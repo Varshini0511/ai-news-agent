@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-21 07:02
+
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 8/10) - The “Amnesic Orchestration” paper describes a multi‑model system that solves math problems using very few tokens by swapping models in and out. The approach can be integrated into low‑cost AI pipelines, making advanced reasoning more affordable for developers.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - The NOCA paper includes a public code repository and instructions for secure, scalable deployment, which can speed up development of GUI‑based automation tools.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 7/10) - A pre‑registered experiment tests whether a safety “gate” model should read an agent’s explanation before allowing an action. The findings give concrete guidance for building reliable guardrails around autonomous AI agents.
+
 ## 2026-12-21 06:45
 
 - **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate introduces a system that checks both the intended action and the surrounding context before an LLM agent executes a task, using runtime feedback to improve reliability. Builders of autonomous agents can use this approach to reduce failures where the model says it succeeded but hasn't actually performed the work.
