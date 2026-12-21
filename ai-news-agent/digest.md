@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-21 04:31
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google introduced two new models, Gemini Neon (a multimodal language model) and Gemma 4 (an open‑source language model), as highlights of its 2026 research. These models give developers higher‑quality text and image understanding, which can improve the performance of AI agents and retrieval‑augmented generation pipelines.
+- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** (Hacker News, 6/10) - A new research paper presented the Mixture‑of‑Loops Transformer, an architecture that shares computation across repeated reasoning steps. This can cut the cost of running chain‑of‑thought style agents, making them cheaper to deploy in production.
+
 ## 2026-12-21 03:31
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google announced the Gemini Neon series of vision‑language models and the Gemma 4 family of open‑source language models as part of its 2026 research roundup. These models are larger, faster, and support multimodal inputs, giving developers new building blocks for agents that can see, reason, and generate text in real time.
