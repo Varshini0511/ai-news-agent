@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 08:32
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA introduced NOCA (Open Computer Agent), a framework for building computer-use AI agents that safely automate desktop, browser, and shell actions. It provides AI engineers with concrete patterns for securing and sandboxing agents that directly control computer interfaces.
+- **[Supabase CLI v3](https://www.producthunt.com/products/supabase)** (Product Hunt, 7/10) - Supabase updated its command-line interface to version 3, adding built-in capabilities to debug databases alongside terminal AI coding agents. This makes it easier for developers to troubleshoot local database schema and query issues directly inside an agentic workflow.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 6/10) - A study evaluated whether secondary safety gate models should read an AI agent's internal explanation before approving high-risk actions. The findings help agent developers avoid design traps where explaining actions causes safety gates to experience confirmation bias and pass bad commands.
+- **[SEO MCP by Screpy](https://www.producthunt.com/products/screpy)** (Product Hunt, 6/10) - Screpy launched a Model Context Protocol (MCP) server that connects SEO data to AI clients like Claude and Cursor. It provides a useful example of using MCP, an open standard for connecting AI tools to external datasets, to expand coding assistant capabilities.
+
 ## 2026-12-21 08:02
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA introduced Open Computer Agent (NOCA), an open-source framework designed to execute graphical user interface (GUI) automation agents securely. It provides developers building computer-use agents with a sandboxed, scalable environment to safely grant applications desktop and browser access.
