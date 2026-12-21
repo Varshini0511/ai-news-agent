@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 21:31
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an open‑source framework that lets large language models control a computer via its GUI, web browser, and command line safely and at scale. It provides a plug‑and‑play way to create agents that can automate desktop workflows that no public API exposes.
+- **[v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)** (OpenAI Agents SDK, 8/10) - OpenAI released version 0.29.0 of its Agents SDK, adding an optional agent‑to‑agent executor, camera‑assisted stock checks in an example, and cooperative cancellation for tasks. These updates make it easier to build, coordinate and safely stop AI agents in production.
+- **[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)** (arXiv cs.AI, 6/10) - A new arXiv paper describes how to build user personas automatically from observed behavior using language models. This lets developers generate realistic simulated users for testing chatbots or recommendation agents without manual persona writing.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 6/10) - A new paper proposes separating item recommendation from token generation in generative retrieval, keeping item IDs distinct from language tokens. This modular approach reduces hallucination and gives developers tighter control when building LLM‑powered recommendation systems.
+
 ## 2026-12-21 21:02
 
 - **[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)** (OpenAI Blog, 9/10) - OpenAI released GPT‑6.2 Cyber, a model trained for vulnerability research and binary reverse‑engineering. It lets security engineers automate code‑level analysis and prototype exploit detection faster.
