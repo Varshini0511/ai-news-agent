@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 09:32
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs released a paper describing the Open Computer Agent (NOCA), an AI system that can control a computer through its graphical interface, browser, and command line while keeping security checks. Builders can use the design ideas to create agents that work with any software that lacks an API.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 7/10) - The study tests whether a safety gate should read the explanation produced by an AI agent before allowing an action, finding that reading explanations can catch more errors. This informs developers building guardrails around autonomous agents.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 7/10) - DuoGate adds a runtime check that confirms an LLM agent actually performed the required action and provides contextual feedback. It helps developers build agents that are less likely to claim success without doing the work.
+- **[rust-v0.180.0-alpha.16](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.180.0‑alpha.16, adding updated Rust language support and bug fixes. Rust developers can now generate and autocomplete code more reliably using the Codex API.
+
 ## 2026-12-21 09:02
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google announced its Gemini Neon and Gemma 4 large language models in a 2026 year‑in‑review blog post. The new models provide larger context windows and stronger reasoning, letting developers build more capable agents and retrieval‑augmented applications.
