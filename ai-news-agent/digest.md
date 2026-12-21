@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-21 12:02
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google released two new language models: Gemini Neon, a high‑performance commercial model, and Gemma 4, an open‑source model that can be run locally. Developers can use Gemini Neon for fast, accurate AI services or Gemma 4 to build custom applications without paying cloud fees.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs published the Open Computer Agent (NOCA), a framework that lets an AI agent safely control a computer through its graphical interface, browser and command line. Builders can use NOCA to add "computer‑use" abilities to assistants without writing custom integration code.
+- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** (Hacker News, 7/10) - The Mixture‑of‑Loops Transformer (MOT) was introduced as a new neural architecture that combines recurrent loops with transformer attention. It promises better handling of long‑range dependencies, which helps builders create more reliable chat or code‑completion models.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - The paper presents Amnesic Orchestration, a technique that lets several small language models work together on math problems while keeping token usage low. Builders can use this approach to create cheaper, multi‑model agents that still achieve high‑quality results.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 7/10) - DuoGate adds a pair of checks—one for the intended action and another for the surrounding context—to make language‑model agents more reliable. Using these checks lets developers catch and correct mistakes before the agent executes costly operations.
+- **[T3 Code Nightly 0.1.18-nightly.20261221.6574 (c6b578420ec0)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261221.6574)** (T3 Code releases, 7/10) - The T3 Code project released nightly version 0.1.18, adding a desktop notification for join‑request approvals and support for draft pull requests. These UI improvements speed up everyday workflows for .NET developers who use the T3 ecosystem.
+
 ## 2026-12-21 11:31
 
 - **[rust-v0.180.0-alpha.17](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17)** (OpenAI Codex releases, 8/10) - OpenAI released version 0.180.0‑alpha.17 of the Codex Rust crate, adding new functions and bug fixes for generating code with the Codex model. Rust developers can now more easily integrate AI‑powered code completion into their tools and pipelines.
