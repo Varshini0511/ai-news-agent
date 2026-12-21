@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-21 02:02
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 8/10) - Google announced two new models, Gemini Neon for fast, on‑device inference and Gemma 4, a larger open‑source language model. They give developers a high‑performance option for edge apps and a powerful open model they can fine‑tune for their own workloads.
+- **[rust-v0.180.0-alpha.14](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14)** (OpenAI Codex releases, 6/10) - OpenAI released rust‑v0.180.0‑alpha.14 of the Codex client library, adding support for the latest Codex endpoints and improving error handling. .NET and Rust developers can now call the code‑completion model more easily from their own tools and services.
+
 ## 2026-12-21 01:01
 
 - **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google unveiled two new models—Gemini Neon, a large multimodal language model, and Gemma 4, an open‑source model released under the Apache licence. Both give developers access to higher‑performing AI for chat, reasoning, or code tasks, and Gemma 4 can be run on‑premises to avoid cloud fees.
