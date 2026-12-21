@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-21 21:02
+
+- **[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)** (OpenAI Blog, 9/10) - OpenAI released GPT‑6.2 Cyber, a model trained for vulnerability research and binary reverse‑engineering. It lets security engineers automate code‑level analysis and prototype exploit detection faster.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an agent that can control a computer through its graphical interface, browser, and shell while keeping security boundaries. It provides a reusable foundation for automating workflows that lack public APIs, such as legacy desktop tools.
+- **[Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)** (Hacker News, 7/10) - Anthropic released version 5.6 of Claude Opus and Claude Sonnet, along with a detailed system card describing capabilities and limits. The update brings higher context windows and improved reasoning, useful for building chat‑based assistants or code‑review bots.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - Amnesic Orchestration proposes a loop where several small models share a brief summary of work instead of keeping a long chain of thoughts, keeping token usage low while solving math problems. Developers can use this pattern to build cheaper, multi‑model agents that still handle complex reasoning.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 7/10) - DuoGate introduces a two‑stage check where one model validates the action and another checks the surrounding context before an AI agent acts. This design can make autonomous agents more trustworthy for tasks that involve real‑world effects.
+- **[Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/)** (Simon Willison, 6/10) - The Datasette Files plugin adds file‑storage columns to the open‑source Datasette data‑explorer, supporting local disks, S3, or other object stores. It lets engineers attach PDFs, images, or logs directly to database rows for easy retrieval in web apps.
+
 ## 2026-12-21 20:31
 
 - **[Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)** (Hacker News, 9/10) - Anthropic released two new Claude models, Opus 5.6 and Sonnet 5.6, and posted a system‑card PDF describing their capabilities and pricing. The larger Opus model can handle longer context and more complex tasks, which helps developers build higher‑quality assistants and code‑generation tools.
