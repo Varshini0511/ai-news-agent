@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 16:01
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s private‑preview Foundry service under the name Astra 6.3. Builders can access a fast, low‑cost model for prototyping and scaling AI solutions on Azure.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an open‑source system that lets a language model control a computer through its graphical interface, browser, and command line, while keeping actions auditable. This provides a ready‑made framework for building agents that can perform complex desktop tasks.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 7/10) - Researchers propose a test to see if a verification step (gate) should read the agent's explanation before allowing an action. This helps developers design safer LLM agents that avoid costly mistakes.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - The authors introduce a method that lets several small language models work together to solve math problems while keeping token use low. Builders can use this approach to create cheaper, faster autonomous research tools.
+
 ## 2026-12-21 15:31
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), a framework that lets an AI program control a computer’s graphical interface, web browser, and command line as if it were a human user. This lets developers build agents that can automate tasks that have no public API, expanding what AI can do on a desktop or server.
