@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-21 06:01
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs released the Open Computer Agent (NOCA), a framework that lets an AI program control a computer’s graphical interface, browser, and command line securely. Builders can use it to create agents that automate tasks where no public API exists.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate adds a check that an AI agent both reports success and actually performs the required action, feeding the result back into the model. This makes it easier to create agents that do what they say they will, reducing hidden failures.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - Researchers introduced Amnesic Orchestration, a method that lets several language models work together on math problems while keeping the total token usage low. This helps developers build cheaper multi‑model agents that can still solve complex reasoning tasks.
+
 ## 2026-12-21 05:31
 
 - **[rust-v0.180.0-alpha.15](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15)** (OpenAI Codex releases, 7/10) - OpenAI published version 0.180.0‑alpha.15 of its Codex library for Rust, adding support for the latest Rust syntax and fixing several bugs. Rust programmers can now get AI‑assisted code completions and suggestions directly in their development environment.
