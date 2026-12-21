@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-21 09:02
+
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)** (Google AI Blog, 9/10) - Google announced its Gemini Neon and Gemma 4 large language models in a 2026 year‑in‑review blog post. The new models provide larger context windows and stronger reasoning, letting developers build more capable agents and retrieval‑augmented applications.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an open‑source framework that lets a language model safely control a computer’s GUI, browser, and shell. Builders can use NOCA as a foundation for agents that automate tasks that have no public API.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate introduces a framework where language‑model agents first propose an action, then a separate check validates the action against the current context before execution. Using this two‑step verification can make autonomous agents more dependable, preventing them from claiming success without actually doing the work.
+- **[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)** (arXiv cs.AI, 7/10) - Researchers released a method to automatically generate user personas from observed behavior and then simulate those users with a language model. This lets developers test conversational agents with realistic, varied users without hand‑crafting scripts.
+
 ## 2026-12-21 08:32
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA introduced NOCA (Open Computer Agent), a framework for building computer-use AI agents that safely automate desktop, browser, and shell actions. It provides AI engineers with concrete patterns for securing and sandboxing agents that directly control computer interfaces.
