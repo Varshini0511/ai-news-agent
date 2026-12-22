@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-22 23:02
+
+- **[rust-v0.181.0-alpha.3](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3)** (OpenAI Codex releases, 8/10) - OpenAI’s Codex team published rust‑v0.181.0‑alpha.3, a new version of the Rust code‑generation model with improved type inference and error messages. Rust developers can now get more accurate AI‑assisted coding suggestions.
+- **[Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595)** (Hacker News, 7/10) - A new research paper shows how to store knowledge for AI models in a much smaller space without losing accuracy. This helps developers who build retrieval‑augmented generation or knowledge‑base systems keep costs and latency low.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 7/10) - DeskEval‑Slides introduces a benchmark that grades how well AI agents can automatically create slide presentations. Builders can use it to test and improve their own presentation‑generation tools with clear, production‑level metrics.
+- **[Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures](https://arxiv.org/abs/2612.31537)** (arXiv cs.AI, 7/10) - Researchers released a multi‑agent virtual counselor that runs large avatar models while keeping no user data after the session. This design lets developers create health‑oriented chat bots that meet strict privacy requirements.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early‑stage security‑oversight agent that watches other AI agents in real time and flags risky actions. It provides a building block for teams who need automatic safety checks on autonomous agents.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - The authors released a simulated environment called “Pirates of America” for testing language‑model agents in conflict and imperfect‑information games. It gives developers a way to stress‑test their agent code before deploying it in real‑world adversarial settings.
+
 ## 2026-12-22 22:32
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time and flags risky behavior. Developers can integrate this safety layer into their own agents to catch problems before they cause harm.
