@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 21:02
+
+- **[OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)** (Hacker News, 7/10) - OpenRouter added a feature called Verified ZDR that lets developers confirm the authenticity of model outputs. This reduces hallucinations and makes it easier to trust LLM responses when building applications.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - The authors launched a simulated world called “Pirates of America” for testing large‑language‑model agents in adversarial and incomplete‑information battles. It gives developers a sandbox to measure how well their agents handle conflict, useful for building more reliable autonomous systems.
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 7/10) - RIPPLE is a method that lets a language‑model agent iteratively improve its own weights by proposing, learning, and judging without any labeled data. It opens a path for building self‑optimizing agents that keep getting better after deployment.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind introduced a built‑in security‑oversight agent that watches other AI agents in real time for unsafe behavior. The tool gives developers an automatic guardrail that can intervene before harmful actions occur.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - DeskEval‑Slides is a new benchmark that measures how accurately language models generate presentation slides. Builders can use it to test and improve agents that create office‑document artefacts.
+
 ## 2026-12-22 20:31
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry platform for a private preview group of customers. Developers can experiment with a fast, low‑cost language model inside Azure, which may reduce compute expenses for prototypes and early‑stage projects.
