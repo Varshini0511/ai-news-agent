@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 14:33
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry private preview, integrated with Azure’s Astra 6.3 platform for large‑scale workloads. Azure developers can start using a fast, low‑cost model for chat, code help, or other AI features before it is generally released.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 7/10) - DeskEval-Slides introduces a benchmark that measures how well large language model agents can generate presentation slides. Builders can use it to test and improve the reliability of their agents that produce office documents.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - Pirates of America provides a simulated environment where multiple AI agents interact in conflict scenarios with imperfect information. It lets developers stress‑test and compare their agentic systems under realistic adversarial conditions.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time and raises alerts when unsafe actions are detected. This provides a concrete example of how builders can embed safety monitors into autonomous systems.
+- **[Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures](https://arxiv.org/abs/2612.31537)** (arXiv cs.AI, 6/10) - The paper describes a privacy‑first, multi‑agent virtual counselor built with large avatar models that never stores user data. The architecture shows how to design AI services that comply with strict data‑retention policies, useful for health or compliance apps.
+
 ## 2026-12-22 14:03
 
 - **[rust-v0.180.0-alpha.27](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27)** (OpenAI Codex releases, 8/10) - OpenAI’s Codex team released version 0.180.0‑alpha.27 of the Rust bindings, adding new functions and bug fixes for generating code from prompts. Rust developers can now more easily embed Codex code‑generation into their tools, speeding up prototyping and automation.
