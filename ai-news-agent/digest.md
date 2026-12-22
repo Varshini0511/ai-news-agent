@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 22:02
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft Azure added OpenAI’s GPT‑Ada model to its Foundry platform under the name “6.3 Astra” in a private preview for select customers. Azure developers can now experiment with a fast, low‑cost language model directly through Azure’s API.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - The authors introduced “Pirates of America,” a simulated game world for testing AI agents in adversarial and incomplete‑information scenarios. It gives developers a sandbox to see how their agents behave under conflict and to improve safety.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - Researchers released DeskEval‑Slides, a benchmark that measures how well AI agents can create presentation slides. Builders can use it to test and compare their slide‑generation code and improve reliability.
+- **[Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures](https://arxiv.org/abs/2612.31537)** (arXiv cs.AI, 6/10) - A new paper describes a privacy‑first virtual counselor that combines large avatar models with a design that never stores user data. This shows how to build multi‑agent health assistants that respect privacy and can be deployed with minimal legal risk.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 6/10) - The .NET MAUI CameraView library was updated to version 9, adding QR code scanning, photo resizing, and live filter effects. App developers can now add these camera features to their .NET mobile apps with less code.
+
 ## 2026-12-22 21:31
 
 - **[Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)** (Hacker News, 7/10) - Google announced that its Gemini model family has been updated with new capabilities and higher performance. The upgrade means developers can get better answer quality and lower latency when using Gemini via the Google AI API.
