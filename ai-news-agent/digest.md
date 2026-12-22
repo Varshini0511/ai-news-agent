@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-22 03:02
+
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 8/10) - The paper studies whether a safety “gate” language model should read an agent’s explanation before approving an action, and finds that doing so catches more errors. Builders of autonomous agents can use this insight to design better guardrails that prevent costly mistakes.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - The paper introduces DuoGate, a two‑stage guard where one model checks the proposed action and another checks the surrounding context, using runtime feedback to improve future decisions. This design helps engineers build agents that are less likely to take wrong actions and can learn from mistakes.
+- **[Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)** (Hacker News, 7/10) - A new text‑to‑speech model called KokoroTTS was released that runs 600‑1200 times faster than typical models and fits in a 0.7 MB file. Its tiny size and speed make it easy to embed speech synthesis in mobile apps or edge devices without needing a cloud service.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs published the Open Computer Agent (NOCA), a prototype that can control a computer through its graphical interface, browser, and command line while keeping actions secure. It shows how to build agents that operate existing software without needing special APIs, useful for automating workflows.
+
 ## 2026-12-22 02:31
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA Labs introduced NOCA, an open‑source framework that lets an AI agent control a computer through its graphical interface, browser, and command line. It provides a ready‑made way to build agents that can automate tasks without needing an API.
