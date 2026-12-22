@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 14:03
+
+- **[rust-v0.180.0-alpha.27](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27)** (OpenAI Codex releases, 8/10) - OpenAI’s Codex team released version 0.180.0‑alpha.27 of the Rust bindings, adding new functions and bug fixes for generating code from prompts. Rust developers can now more easily embed Codex code‑generation into their tools, speeding up prototyping and automation.
+- **[Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing](https://arxiv.org/abs/2612.31632)** (arXiv cs.AI, 7/10) - The paper compares 12 in‑house AI agent services with a commercial platform that offers shared connectors, permission‑aware search, and tooling, and introduces a stochastic model for deciding when to build, buy or share agents. It helps engineers evaluate the cost‑benefit of creating their own agents versus using a hosted service, and gives a quantitative way to plan rollout timing.
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 7/10) - The paper introduces RIPPLE, a method that lets a language model improve its own weights in new environments without any labeled data, using a self‑generated verifier. If it works, developers could create agents that adapt on‑the‑fly to new domains without needing costly supervision.
+- **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)** (Hacker News, 6/10) - A new open‑source platform invites developers to upload logs from their AI agents to a shared repository. The data can speed up research on agent behavior and help you debug your own bots.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - Pirates of America is a simulated environment for testing AI agents in conflict and deception scenarios. Developers can use it to stress‑test multi‑agent systems before deploying them.
+
 ## 2026-12-22 13:31
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry platform alongside the Astra suite, currently in private preview for select customers. This gives Azure developers early access to a fast, low‑cost language model for building large‑scale AI solutions.
