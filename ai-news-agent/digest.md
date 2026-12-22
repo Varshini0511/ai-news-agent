@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 02:31
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA Labs introduced NOCA, an open‑source framework that lets an AI agent control a computer through its graphical interface, browser, and command line. It provides a ready‑made way to build agents that can automate tasks without needing an API.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 7/10) - DuoGate introduces a two‑stage check that looks at both the intended action and the surrounding context before an LLM agent runs it. This framework makes it easier to catch costly errors in autonomous agents, improving reliability for production use.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 6/10) - The paper proposes a retrieval method that separates item sequencing from token generation, aiming to improve recommendation speed and accuracy. Developers building generative search or recommendation systems can adopt the outlined approach.
+
 ## 2026-12-22 02:01
 
 - **[rust-v0.180.0-alpha.21](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21)** (OpenAI Codex releases, 9/10) - OpenAI released a new preview version of its Codex model tuned for the Rust programming language (rust‑v0.180.0-alpha.21). Rust developers can now get more accurate code suggestions and completions directly from the API.
