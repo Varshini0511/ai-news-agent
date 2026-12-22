@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-22 00:31
+
+- **[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)** (Simon Willison, 9/10) - Anthropic released two new models, Claude Opus 5.6 and Claude Sonnet 5.6, with Opus reaching the top spot on an industry performance index at less than half the cost per task of the previous version. This gives builders a more capable and cheaper LLM for any application that needs text generation or reasoning.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs published the Open Computer Agent (NOCA), an open‑source framework that lets AI agents interact with a computer’s graphical interface, browser, and shell securely and at scale. It enables builders to create agents that perform desktop tasks even when no dedicated API exists.
+- **[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)** (arXiv cs.AI, 6/10) - Researchers introduced a method to automatically generate user personas from observed behavior, allowing language models to simulate realistic users. Developers can use these automatically created personas to test and refine conversational agents without manually writing descriptions.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 6/10) - A new paper proposes separating item sequences from token generation in generative recommendation systems, reducing the need for nearest‑neighbor search. This approach can make retrieval‑augmented generation faster and more accurate for developers building recommender models.
+
 ## 2026-12-22 00:01
 
 - **[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)** (Simon Willison, 9/10) - Anthropic launched two updated models, Claude Sonnet 5.6 and Claude Opus 5.6, offering higher capability at the same price as the previous versions. Developers can get better performance for chat and reasoning tasks without extra cost.
