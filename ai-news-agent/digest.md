@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-22 01:01
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA released the Open Computer Agent (NOCA), an open‑source framework that lets LLM‑based agents control a computer’s GUI, browser, and shell securely. It gives builders a ready‑made toolkit for creating agents that can perform tasks without custom APIs.
+- **[T3 Code Nightly 0.1.18-nightly.20261222.6600 (a382090f2ed0)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261222.6600)** (T3 Code releases, 8/10) - T3 Code’s nightly build now supports Claude 5.6 and Sonnet 5.6 models, letting developers call the latest Anthropic models from their code. The update also speeds up pull‑request handling, making AI‑assisted code review faster.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 7/10) - Probability‑Guided Reasoning introduces a test‑time method that steers an LLM’s reasoning path using probability estimates. Developers can adopt this technique to obtain more reliable answers without changing the underlying model.
+- **[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)** (arXiv cs.AI, 6/10) - Researchers introduced a method to build detailed user personas from observed behavior using language models. Developers can use these personas to simulate realistic users when testing conversational agents.
+
 ## 2026-12-22 00:31
 
 - **[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)** (Simon Willison, 9/10) - Anthropic released two new models, Claude Opus 5.6 and Claude Sonnet 5.6, with Opus reaching the top spot on an industry performance index at less than half the cost per task of the previous version. This gives builders a more capable and cheaper LLM for any application that needs text generation or reasoning.
