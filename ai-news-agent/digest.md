@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 23:31
+
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 8/10) - ‘Pirates of America’ is a simulated environment for testing language‑model agents in conflict and imperfect‑information scenarios. It gives developers a sandbox to stress‑test autonomous agents before deploying them in real applications.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 7/10) - DeskEval‑Slides is a benchmark that measures how well AI can create slide presentations. Developers building LLM agents that generate slides can use it to test and improve their output quality.
+- **[Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)** (Hacker News, 6/10) - Mistral announced a Max‑Tier plan that provides $1,800 worth of credit for using its Vibe model. This lets developers try the latest Mistral model at low cost before committing to a paid plan.
+- **[Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures](https://arxiv.org/abs/2612.31537)** (arXiv cs.AI, 6/10) - A privacy‑first multi‑agent virtual counselor was described, using large avatar models without storing user data. The architecture offers a blueprint for building health‑oriented AI assistants that respect user privacy.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time and alerts on risky behavior. This provides a practical safety tool for teams deploying autonomous agents.
+
 ## 2026-12-22 23:02
 
 - **[rust-v0.181.0-alpha.3](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3)** (OpenAI Codex releases, 8/10) - OpenAI’s Codex team published rust‑v0.181.0‑alpha.3, a new version of the Rust code‑generation model with improved type inference and error messages. Rust developers can now get more accurate AI‑assisted coding suggestions.
