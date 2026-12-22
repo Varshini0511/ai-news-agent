@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 10:32
+
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 7/10) - The authors introduced RIPPLE, a technique that lets a language‑model‑based agent adjust its own weights by proposing and testing changes without any labeled data or external teacher. This approach could enable developers to create self‑optimising agents that continue improving after deployment.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - The “Pirates of America” environment simulates conflict scenarios for testing autonomous agents. Developers can run their own agents in this sandbox to see how they behave under adversarial conditions.
+- **[Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs](https://arxiv.org/abs/2612.31696)** (arXiv cs.AI, 6/10) - Researchers released a paper describing a method to detect whether a specific sentence was part of a fine‑tuned language model’s training data by looking at changes in token probabilities. Knowing this helps developers assess privacy risks and add safeguards when they fine‑tune models for their own applications.
+
 ## 2026-12-22 10:02
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 7/10) - Microsoft announced that OpenAI's GPT-Ada model is now available in private preview on the Azure AI Foundry platform. Developers using Azure can apply to test this model within their existing enterprise cloud workflows.
