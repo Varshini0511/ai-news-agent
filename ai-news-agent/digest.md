@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 17:03
+
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 7/10) - Researchers released DeskEval‑Slides, a benchmark that scores how well large language model agents generate presentation slides. It gives builders a way to measure and improve the quality of AI‑generated office documents.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - The authors introduced Pirates of America, a simulated environment for testing agentic systems in conflict and adversarial scenarios. Developers can use it to stress‑test the decision‑making and robustness of their LLM agents before release.
+- **[Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)** (TechCrunch AI, 7/10) - Cognition released its AI coding assistant Devin as a native iPhone and iPad app, allowing users to write code, review pull requests, and merge changes from a mobile device. Developers can now handle simple coding tasks while away from their desktop, increasing flexibility.
+- **[Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures](https://arxiv.org/abs/2612.31537)** (arXiv cs.AI, 6/10) - A new paper describes a privacy‑first, multi‑agent virtual counselor that runs large avatar models without retaining any user data. The architecture shows how to build AI assistants that keep data on the client, useful for compliance‑focused applications.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind demonstrated a security oversight agent that monitors other AI agents in real time and flags risky behavior. Teams deploying autonomous agents can use a similar monitor to catch safety violations early.
+
 ## 2026-12-22 16:31
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in Azure Foundry’s private preview, joining the existing Astra 6.3 model suite. Azure developers can experiment with a faster, cheaper LLM for tasks like classification or summarization, potentially lowering compute costs.
