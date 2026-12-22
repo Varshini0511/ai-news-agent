@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-22 05:31
+
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 6/10) - .NET Blog announced CameraView version 9 for .NET MAUI, adding QR‑code scanning, photo‑effect filters, and live view filters. This gives .NET developers a ready‑made camera component for building richer mobile apps.
+
 ## 2026-12-22 04:31
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs published the Open Computer Agent (NOCA), an open‑source framework that lets a language model control a computer’s GUI, browser, and shell securely and at scale. Developers can plug NOCA into their agents to automate tasks that have no API, speeding up the creation of end‑to‑end AI assistants.
