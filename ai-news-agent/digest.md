@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 11:57
+
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - "Pirates of America" offers a simulated environment to evaluate agentic systems in conflict and imperfect‑information scenarios. Builders can stress‑test their agents in realistic adversarial settings before deployment.
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 7/10) - A new study proposes RIPPLE, a way for a language‑model agent to improve its own weights by generating actions, learning from a built‑in verifier, and evaluating results without any labeled examples. Builders can apply the approach to create agents that keep getting better after they are deployed.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - DeskEval‑Slides presents a benchmark that measures how well language‑model agents can generate presentation slides. Developers can use it to test and improve the quality of their own agent‑generated documents.
+
 ## 2026-12-22 11:33
 
 - **[Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review](https://arxiv.org/abs/2612.31608)** (arXiv cs.AI, 6/10) - A research paper demonstrates using disagreement across multiple LLMs to identify low-confidence outputs and trigger human review. This offers developers a clear pattern for implementing reliable human-in-the-loop checks in data processing pipelines.
