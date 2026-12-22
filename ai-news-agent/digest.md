@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-22 18:39
+
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 7/10) - A new approach lets a language‑model‑based agent improve its own parameters in new environments without any labeled data or external teacher. This could enable self‑optimising agents that keep getting better after deployment.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released a security‑oversight component that monitors AI agents in real time and flags risky behavior. Developers can embed it to add an extra safety layer to autonomous systems.
+- **[Learning Action-Conditioned World Model through Point Trajectory Forecasting](https://arxiv.org/abs/2612.31674)** (arXiv cs.AI, 6/10) - Researchers introduced a method that predicts how the world changes after a robot’s actions by forecasting the motion of points in video. This can be plugged into robot control software to make manipulation more reliable.
+- **[Muse Network by Meta](https://www.producthunt.com/products/muse-by-meta)** (Product Hunt, 6/10) - Meta’s Muse Network, announced on Product Hunt, lets users connect multiple AI agents to collaboratively create plans. It provides a ready‑made framework for building multi‑agent teamwork features.
+
 ## 2026-12-22 18:32
 
 - **[Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)** (Hacker News, 7/10) - Anthropic introduced Rattle, a new lightweight language made mostly from open‑source code for describing agent behavior. It lets developers write concise agent plans without learning a full programming language, speeding up prototype development.
