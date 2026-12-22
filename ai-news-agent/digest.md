@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-22 07:02
+
+- **[Opus is back on top?](https://www.youtube.com/watch?v=ezKv7ToxU60)** (Theo (t3.gg) YouTube, 9/10) - Anthropic released Claude Opus 5.6, the newest version of its Claude large‑language‑model series. The model runs faster, reasons better and writes more reliable code, so developers can build smarter assistants and get higher‑quality code suggestions without extra engineering work.
+
 ## 2026-12-22 06:01
 
 - **[rust-v0.180.0-alpha.23](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23)** (OpenAI Codex releases, 7/10) - OpenAI released an alpha version of Codex tuned for the Rust programming language (rust‑v0.180.0-alpha.23). Rust developers now get autocomplete and suggestion support that understands recent language features, speeding up development.
