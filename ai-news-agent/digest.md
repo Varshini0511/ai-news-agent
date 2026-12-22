@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-22 02:01
+
+- **[rust-v0.180.0-alpha.21](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21)** (OpenAI Codex releases, 9/10) - OpenAI released a new preview version of its Codex model tuned for the Rust programming language (rust‑v0.180.0-alpha.21). Rust developers can now get more accurate code suggestions and completions directly from the API.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), a framework that lets an LLM control a computer through its GUI, browser, and shell safely and at scale. It provides a ready‑to‑use base for building agents that need to operate existing software without custom APIs.
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate adds a lightweight check that makes language‑model agents verify both the action they plan to take and the context they are in before reporting success. This reduces wasted steps and makes autonomous assistants more reliable for real‑world workflows.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 7/10) - A pre‑registered experiment examines whether a safety gate should read an agent’s natural‑language explanation before approving actions. The results give concrete guidance for building more reliable gating mechanisms around AI agents.
+
 ## 2026-12-22 01:31
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs released a paper describing the Open Computer Agent (NOCA), which can operate a computer through its GUI, browser, and command line while maintaining security boundaries. Builders can use the design as a reference for creating agents that automate tasks without relying on specific application APIs.
