@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-22 08:31
+
+- **[Kimi K3.2 Flash](https://www.producthunt.com/products/kimi-ai-assistant)** (Product Hunt, 7/10) - Kimi released the K3.2 Flash model, a lightweight language model optimized for everyday office tasks like drafting emails and summarizing documents. Builders can embed this model in their apps to get fast, low‑cost text generation without needing a large cloud subscription.
+- **[Eleven Lipsync](https://www.producthunt.com/products/elevencreative-by-elevenlabs)** (Product Hunt, 6/10) - Eleven Lipsync launched a tool that automatically syncs a video’s lip movements to dubbed audio using AI. It lets developers add realistic multilingual dubbing to videos without manual animation work, saving time on post‑production.
+
 ## 2026-12-22 08:01
 
 - **[GPT-Ada](https://www.producthunt.com/products/gpt-ada)** (Product Hunt, 8/10) - OpenAI announced GPT‑Ada, a new lightweight model designed for chips, code, and robotics. It runs efficiently on edge hardware and offers low‑latency coding help, letting developers build cost‑effective AI features that can stay on‑device.
