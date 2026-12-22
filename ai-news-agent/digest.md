@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 11:02
+
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 7/10) - The authors released DeskEval‑Slides, a benchmark that grades how well language models generate slide decks from text. Builders can use it to measure and compare the slide‑creation ability of their agents.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - Pirates of America is an open‑source simulation where LLM agents compete in adversarial, hidden‑information games. Engineers can use it to stress‑test decision‑making and conflict handling in their agents.
+- **[Meta Muses can now talk to each other](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces)** (The Verge AI, 7/10) - Meta announced that its Muse agents can now exchange messages and coordinate actions through a Muse Network. Developers can embed collaborative AI assistants that share context across users, opening new multi‑agent application possibilities.
+- **[AI Harms: Taxonomy, Dataset and Real-World Map](https://arxiv.org/abs/2612.31466)** (arXiv cs.AI, 6/10) - A new taxonomy and dataset catalogues real‑world AI harms across many domains. Developers can use this resource to train safety filters or audit their systems for known risk types.
+- **[rust-v0.180.0-alpha.26](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26)** (OpenAI Codex releases, 6/10) - OpenAI released version 0.180.0‑alpha.26 of its Rust client library for the Codex code‑generation model. The update adds support for the latest API endpoints, making it easier for Rust developers to integrate AI‑assisted coding into their tools.
+
 ## 2026-12-22 10:32
 
 - **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 7/10) - The authors introduced RIPPLE, a technique that lets a language‑model‑based agent adjust its own weights by proposing and testing changes without any labeled data or external teacher. This approach could enable developers to create self‑optimising agents that continue improving after deployment.
