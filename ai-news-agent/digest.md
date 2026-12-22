@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 04:01
+
+- **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate proposes a method that checks both the intended action and its surrounding context before an LLM agent carries out a task. This makes agent behavior more reliable, which is useful for anyone building autonomous assistants or bots.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs published the Open Computer Agent (NOCA), an open‑source framework that lets an LLM control a computer through GUI, browser, and shell safely. It enables developers to build agents that automate tasks without custom APIs.
+- **[Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm](https://arxiv.org/abs/2612.29759)** (arXiv cs.AI, 6/10) - A new method called Probability‑Guided Reasoning steers language model generation at test time based on probability estimates. Developers can apply it to obtain more reliable answers from LLMs.
+
 ## 2026-12-22 03:33
 
 - **[[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy](https://latent.space/p/ainews-claude-opus-sonnet-5-6/)** (Latent Space, 9/10) - Anthropic released Claude Opus 5.6 and Sonnet 5.6, which set new performance records while cutting inference cost by about ten times. Developers can use the cheaper, stronger models to run more demanding workloads or lower their cloud bills.
