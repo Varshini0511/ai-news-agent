@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-22 16:03
+
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - The "Pirates of America" environment simulates conflict scenarios for testing AI agents. It lets developers evaluate how agents behave under adversarial conditions, helping build more robust systems.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 7/10) - The .NET MAUI CameraView library was updated to version 9, adding built‑in QR code scanning, photo resizing, and live filter effects. .NET developers can now add these camera features to apps without writing custom image‑processing code.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - The DeskEval‑Slides benchmark measures how well AI agents can generate presentation slides. Developers can use it to test and improve their own slide‑creation pipelines.
+- **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)** (Mistral, 6/10) - Mistral launched the Discovery program, releasing open‑source models, datasets, and tools aimed at scientific research in physics, chemistry, and mathematics. Scientists and engineers can use these freely available resources to build domain‑specific AI applications.
+
 ## 2026-12-22 15:31
 
 - **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 7/10) - Researchers released DeskEval‑Slides, a benchmark that measures how accurately large language model agents can generate presentation slides. Builders can use it to evaluate and improve the slide‑creation capabilities of their agents, leading to more reliable office‑automation tools.
