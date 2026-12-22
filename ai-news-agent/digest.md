@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 10:02
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 7/10) - Microsoft announced that OpenAI's GPT-Ada model is now available in private preview on the Azure AI Foundry platform. Developers using Azure can apply to test this model within their existing enterprise cloud workflows.
+- **[Flytrap](https://www.producthunt.com/products/flytrap-2)** (Product Hunt, 7/10) - Flytrap released an open-source security firewall designed to monitor and restrict malicious behaviors in autonomous AI agents. It gives developers a practical safety layer to protect their agentic systems against unauthorized code execution or exploits.
+- **[T3 Air](https://www.producthunt.com/products/t3-air)** (Product Hunt, 6/10) - T3 Air launched a service offering free cloud-hosted AI agents designed to assist with automated coding tasks. It gives software engineers a way to offload background coding work without consuming local compute resources.
+
 ## 2026-12-22 09:02
 
 - **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 7/10) - .NET MAUI’s CameraView library was updated to version 9.0.0, adding QR‑code scanning, photo‑resize, and live‑filter capabilities. .NET developers can now add richer camera features to mobile apps with less custom code.
