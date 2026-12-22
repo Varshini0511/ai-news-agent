@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-22 19:03
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind published an evaluation of a real-time security oversight agent designed to monitor and prevent unauthorized actions by autonomous AI agents. This is useful for developers needing practical safety and guardrail patterns when running agentic systems in production.
+- **[Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review](https://arxiv.org/abs/2612.31608)** (arXiv cs.AI, 6/10) - This paper demonstrates using disagreement metrics across multiple Large Language Models (LLMs) to automatically identify low-confidence data mappings for human review. It provides a practical human-in-the-loop pattern for engineers building high-accuracy data pipelines and RAG systems.
+
 ## 2026-12-22 18:39
 
 - **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 7/10) - A new approach lets a language‑model‑based agent improve its own parameters in new environments without any labeled data or external teacher. This could enable self‑optimising agents that keep getting better after deployment.
