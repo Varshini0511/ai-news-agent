@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 00:01
+
+- **[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)** (Simon Willison, 9/10) - Anthropic launched two updated models, Claude Sonnet 5.6 and Claude Opus 5.6, offering higher capability at the same price as the previous versions. Developers can get better performance for chat and reasoning tasks without extra cost.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs published a paper on the Open Computer Agent (NOCA), an agent that can operate a computer through its GUI, browser, and shell while maintaining security boundaries. It provides a reference design for developers needing agents to automate tasks that lack an API.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 7/10) - .NET MAUI’s CameraView library was updated to version 9, adding built‑in QR‑code scanning, photo resizing, and live view filters. This gives .NET developers ready‑to‑use camera features without writing custom image‑processing code.
+- **[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)** (arXiv cs.AI, 6/10) - Researchers released a method to create user personas from behavior logs for simulation with language models. Builders of conversational agents can use this to generate realistic test users without manual scripting.
+- **[Delta Steering: Can RLVR Math Reasoning Transfer Across Models?](https://arxiv.org/abs/2612.29747)** (arXiv cs.AI, 6/10) - The authors present Delta Steering, a technique for transferring reinforcement‑learning‑based math reasoning improvements across different language models. This could let developers boost reasoning performance without retraining from scratch.
+
 ## 2026-12-21 23:31
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs introduced the Open Computer Agent (NOCA), an open‑source agent that can control a desktop’s graphical interface, browser, and command line securely. This lets developers add real‑world computer‑use capabilities to their AI agents without writing custom automation code.
