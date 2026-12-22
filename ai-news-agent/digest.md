@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 03:33
+
+- **[[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy](https://latent.space/p/ainews-claude-opus-sonnet-5-6/)** (Latent Space, 9/10) - Anthropic released Claude Opus 5.6 and Sonnet 5.6, which set new performance records while cutting inference cost by about ten times. Developers can use the cheaper, stronger models to run more demanding workloads or lower their cloud bills.
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA released the Open Computer Agent (NOCA), an open‑source agent that can operate a computer’s GUI, browser, and shell safely. Developers can create agents that perform tasks without needing a custom API.
+- **[slean: A faster, drop-in Lean 4 toolchain that just works](https://github.com/vjeux/slean)** (Hacker News, 7/10) - slean is a new drop‑in replacement for the Lean 4 proof‑assistant toolchain that compiles noticeably faster. Engineers can verify code or AI‑generated proofs more quickly using this faster tool.
+- **[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)** (arXiv cs.AI, 6/10) - Researchers introduced a method to build detailed user personas from past behaviour using language models. Builders of simulated users or chatbots can generate more realistic test personas for evaluation.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 6/10) - Authors propose separating item sequencing from token generation in generative recommendation systems. This can improve recommendation quality while avoiding expensive nearest‑neighbor searches.
+
 ## 2026-12-22 03:02
 
 - **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 8/10) - The paper studies whether a safety “gate” language model should read an agent’s explanation before approving an action, and finds that doing so catches more errors. Builders of autonomous agents can use this insight to design better guardrails that prevent costly mistakes.
