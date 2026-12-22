@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 09:02
+
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 7/10) - .NET MAUI’s CameraView library was updated to version 9.0.0, adding QR‑code scanning, photo‑resize, and live‑filter capabilities. .NET developers can now add richer camera features to mobile apps with less custom code.
+- **[ox](https://www.producthunt.com/products/ox)** (Product Hunt, 7/10) - The Product Hunt tool “ox” lets you text a bug description and automatically generates a Git pull request with a fix. It streamlines the bug‑report‑to‑code workflow for engineers.
+- **[Muse Network by Meta](https://www.producthunt.com/products/muse-network-by-meta)** (Product Hunt, 7/10) - Meta’s “Muse Network” launched on Product Hunt, allowing AI agents to collaborate on planning tasks with friends’ agents. It provides a ready‑made platform for building multi‑agent cooperative applications.
+
 ## 2026-12-22 08:31
 
 - **[Kimi K3.2 Flash](https://www.producthunt.com/products/kimi-ai-assistant)** (Product Hunt, 7/10) - Kimi released the K3.2 Flash model, a lightweight language model optimized for everyday office tasks like drafting emails and summarizing documents. Builders can embed this model in their apps to get fast, low‑cost text generation without needing a large cloud subscription.
