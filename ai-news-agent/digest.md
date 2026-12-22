@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-22 04:31
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA‑Labs published the Open Computer Agent (NOCA), an open‑source framework that lets a language model control a computer’s GUI, browser, and shell securely and at scale. Developers can plug NOCA into their agents to automate tasks that have no API, speeding up the creation of end‑to‑end AI assistants.
+- **[rust-v0.180.0-alpha.22](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22)** (OpenAI Codex releases, 7/10) - OpenAI released rust‑v0.180.0‑alpha.22 of Codex, improving Rust code generation and fixing several bugs. Rust programmers can get more accurate suggestions when using the Codex API, making it easier to write and refactor Rust projects.
+- **[Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)** (arXiv cs.AI, 6/10) - Researchers introduced a generative retrieval approach that separates item identifiers from token sequences, avoiding nearest‑neighbor search. The technique can make recommendation systems faster and easier to integrate with large language models, useful for RAG pipelines.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 6/10) - Version 9.0.0 of CameraView for .NET MAUI adds built‑in QR code scanning, photo resizing, and live filter effects. Mobile developers can now add these features without writing custom image‑processing code, speeding up app development.
+
 ## 2026-12-22 04:01
 
 - **[DuoGate: Action and Context Control for Reliable Language Agents](https://arxiv.org/abs/2612.29806)** (arXiv cs.AI, 8/10) - DuoGate proposes a method that checks both the intended action and its surrounding context before an LLM agent carries out a task. This makes agent behavior more reliable, which is useful for anyone building autonomous assistants or bots.
