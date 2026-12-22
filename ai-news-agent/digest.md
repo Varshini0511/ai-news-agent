@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 06:01
+
+- **[rust-v0.180.0-alpha.23](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23)** (OpenAI Codex releases, 7/10) - OpenAI released an alpha version of Codex tuned for the Rust programming language (rust‑v0.180.0-alpha.23). Rust developers now get autocomplete and suggestion support that understands recent language features, speeding up development.
+- **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)** (Hacker News, 6/10) - A community‑built plugin lets a coding assistant automatically switch between two models when one refuses to answer, keeping the code‑generation flow going. This helps developers avoid manual interruptions and get continuous suggestions while they write code.
+- **[v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355)** (Claude Code releases, 6/10) - Claude Code was updated to version 2.1.355, fixing several crashes and making its code‑completion output more reliable. Stable, predictable assistance means developers can trust the tool for longer coding sessions.
+
 ## 2026-12-22 05:31
 
 - **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 6/10) - .NET Blog announced CameraView version 9 for .NET MAUI, adding QR‑code scanning, photo‑effect filters, and live view filters. This gives .NET developers a ready‑made camera component for building richer mobile apps.
