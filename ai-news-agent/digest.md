@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-22 07:31
+
+- **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)** (Hacker News, 6/10) - A new open‑source initiative lets developers upload logs from their AI agents to a shared repository to aid LLM research. The collected logs provide real‑world data that can be used to fine‑tune models or benchmark agent performance.
+
 ## 2026-12-22 07:02
 
 - **[Opus is back on top?](https://www.youtube.com/watch?v=ezKv7ToxU60)** (Theo (t3.gg) YouTube, 9/10) - Anthropic released Claude Opus 5.6, the newest version of its Claude large‑language‑model series. The model runs faster, reasons better and writes more reliable code, so developers can build smarter assistants and get higher‑quality code suggestions without extra engineering work.
