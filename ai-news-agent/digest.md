@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 23:39
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft Azure announced that OpenAI’s GPT‑Ada model is now available in the private‑preview Microsoft Foundry, alongside the Astra 6.3 model. Builders can experiment with a fast, low‑cost language model through Azure’s managed service.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early version of a security‑oversight agent that monitors other AI agents in real time and alerts when risky behavior is detected. This can be used by developers to add an automatic safety check to autonomous systems.
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 6/10) - RIPPLE is a system that lets a language model iteratively improve its own weights without any labeled data, using an internal verifier to judge improvements. It offers a blueprint for self‑improving agents that adapt to new environments with minimal human input.
+
 ## 2026-12-22 23:31
 
 - **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 8/10) - ‘Pirates of America’ is a simulated environment for testing language‑model agents in conflict and imperfect‑information scenarios. It gives developers a sandbox to stress‑test autonomous agents before deploying them in real applications.
