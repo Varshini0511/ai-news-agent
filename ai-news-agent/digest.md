@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-22 12:02
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry platform as part of the 6.3 Astra preview, giving select customers access via Azure. This adds a fast, low‑cost model to the Azure AI suite, useful for building scalable services that need quick inference or cheap embeddings.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - “Pirates of America” is a simulated game world designed to test how language‑model agents behave in conflict and imperfect‑information scenarios. Builders can use it as a sandbox to stress‑test decision‑making logic before deploying agents in real settings.
+- **[Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs](https://arxiv.org/abs/2612.31696)** (arXiv cs.AI, 6/10) - The paper shows how to detect whether a specific sentence was part of a fine‑tuned language model’s training data by looking at token‑level probability changes. Knowing this helps developers assess privacy risks when they fine‑tune large models on proprietary data.
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 6/10) - RIPPLE proposes a way for a language‑model‑based agent to improve its own weights without any labeled data, using a self‑generated verifier. If it works, developers could create agents that keep getting better on new tasks without expensive human supervision.
+
 ## 2026-12-22 11:57
 
 - **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - "Pirates of America" offers a simulated environment to evaluate agentic systems in conflict and imperfect‑information scenarios. Builders can stress‑test their agents in realistic adversarial settings before deployment.
