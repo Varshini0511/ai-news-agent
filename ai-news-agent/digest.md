@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-22 18:03
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that OpenAI's GPT-Ada model is entering private preview inside Azure AI Foundry. Developers building enterprise applications on Azure can now apply for early access to test the model on complex reasoning tasks.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind published an evaluation of a real-time security oversight agent designed to intercept unauthorized AI agent actions. This provides useful architectural patterns for developers who need to secure autonomous agents with system execution permissions.
+
 ## 2026-12-22 17:31
 
 - **[Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)** (Hacker News, 7/10) - Anthropic released Claude Opus version 5.6 and made data retention enabled by default unless turned off. Developers need to be aware of the privacy impact when sending user data to the model.
