@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 08:01
+
+- **[GPT-Ada](https://www.producthunt.com/products/gpt-ada)** (Product Hunt, 8/10) - OpenAI announced GPT‑Ada, a new lightweight model designed for chips, code, and robotics. It runs efficiently on edge hardware and offers low‑latency coding help, letting developers build cost‑effective AI features that can stay on‑device.
+- **[Claude Opus 5.6](https://www.producthunt.com/products/claude-opus-5-6)** (Product Hunt, 8/10) - Anthropic released Claude Opus 5.6, a model tuned for coding, design, and 3D content generation. Builders can use it to write code, create UI layouts, and generate 3D assets with fewer prompts and higher quality output.
+- **[rust-v0.180.0-alpha.24](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑v0.180.0‑alpha.24, adding updated Rust language support and better code generation. This gives developers a more accurate Rust code assistant that can be accessed through the Codex API.
+
 ## 2026-12-22 07:31
 
 - **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)** (Hacker News, 6/10) - A new open‑source initiative lets developers upload logs from their AI agents to a shared repository to aid LLM research. The collected logs provide real‑world data that can be used to fine‑tune models or benchmark agent performance.
