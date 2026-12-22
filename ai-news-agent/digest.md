@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 13:31
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry platform alongside the Astra suite, currently in private preview for select customers. This gives Azure developers early access to a fast, low‑cost language model for building large‑scale AI solutions.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 7/10) - The .NET MAUI CameraView library reached version 9, adding built‑in QR code scanning, photo resizing, and live filter effects. .NET developers can now add these camera capabilities to mobile apps without writing custom image‑processing code.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - The benchmark includes fine‑grained metrics for layout, content relevance, and visual consistency, helping teams spot weaknesses in their agents.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - The platform includes scoring metrics that help compare different agent designs under stress.
+- **[Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing](https://arxiv.org/abs/2612.31632)** (arXiv cs.AI, 6/10) - The model can be plugged into planning tools to quantify trade‑offs for AI‑agent projects.
+
 ## 2026-12-22 13:04
 
 - **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 7/10) - A new framework, RIPPLE, lets a language‑based agent improve its own weights in a new environment without any labeled data or external teacher, using a self‑generated verifier. It provides a blueprint for building self‑optimising agents that can adapt on the fly.
