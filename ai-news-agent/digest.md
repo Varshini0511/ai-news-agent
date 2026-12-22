@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 12:32
+
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 7/10) - DeskEval‑Slides introduces a benchmark that measures how well LLMs can generate PowerPoint slides. You can use it to test your own presentation‑generation agents before deploying them.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - Pirates of America is a simulated game world where multiple AI agents compete under imperfect information. It provides a testbed for measuring how robust your agents are in conflict scenarios.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 7/10) - The .NET MAUI CameraView 9.0 library now supports QR‑code scanning, on‑the‑fly photo resizing, and live filter effects directly in the camera view. .NET developers can add these features to mobile apps without writing custom image‑processing code, speeding up UI development.
+- **[A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model)** (Hacker News, 6/10) - Researchers released a small language model that was assembled by manually selecting and connecting components. The model shows how you can build a lightweight LLM without needing huge training runs.
+- **[Learning Action-Conditioned World Model through Point Trajectory Forecasting](https://arxiv.org/abs/2612.31674)** (arXiv cs.AI, 6/10) - The paper introduces a method that predicts how a scene will change from a robot’s wrist viewpoint by forecasting point trajectories. This helps developers create manipulation agents that can anticipate the results of their actions, improving planning and control.
+
 ## 2026-12-22 12:02
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry platform as part of the 6.3 Astra preview, giving select customers access via Azure. This adds a fast, low‑cost model to the Azure AI suite, useful for building scalable services that need quick inference or cheap embeddings.
