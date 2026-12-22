@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-22 15:31
+
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 7/10) - Researchers released DeskEval‑Slides, a benchmark that measures how accurately large language model agents can generate presentation slides. Builders can use it to evaluate and improve the slide‑creation capabilities of their agents, leading to more reliable office‑automation tools.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - A new simulated environment called Pirates of America was made available for testing AI agents in conflict and adversarial situations. Developers can run their agents in this sandbox to see how they handle competition and incomplete information, helping to harden safety and decision‑making before real‑world use.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 7/10) - The .NET MAUI CameraView library was updated to version 9, adding QR‑code scanning, photo resizing, and live filter effects. .NET developers can now add these vision features to mobile apps without extra libraries.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind introduced an internal security‑oversight agent that monitors other AI agents in real time for risky behavior. Builders of autonomous agents can use this as a template for adding safety checks to their systems.
+- **[rust-v0.180.0-alpha.28](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28)** (OpenAI Codex releases, 7/10) - OpenAI released an alpha version of its Codex model for Rust language support (rust‑v0.180.0-alpha.28). Rust programmers can get code completions and suggestions directly in their IDEs, speeding up development.
+
 ## 2026-12-22 15:02
 
 - **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 8/10) - The Pirates of America suite provides a simulated conflict environment for testing LLM‑based agents under adversarial and incomplete‑information scenarios. It gives developers a playground to stress‑test their agent frameworks before deployment.
