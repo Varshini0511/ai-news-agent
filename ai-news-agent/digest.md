@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 16:31
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in Azure Foundry’s private preview, joining the existing Astra 6.3 model suite. Azure developers can experiment with a faster, cheaper LLM for tasks like classification or summarization, potentially lowering compute costs.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - The “Pirates of America” project provides a simulated environment for testing AI agents in conflict and adversarial scenarios. Builders can use it to stress‑test their agent logic before deployment.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind released an early version of a security‑oversight agent that monitors other AI agents in real time and can intervene if unsafe actions are detected. This tool gives developers a built‑in safety layer when deploying autonomous agents, reducing the risk of unexpected behavior.
+
 ## 2026-12-22 16:03
 
 - **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - The "Pirates of America" environment simulates conflict scenarios for testing AI agents. It lets developers evaluate how agents behave under adversarial conditions, helping build more robust systems.
