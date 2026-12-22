@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-22 21:31
+
+- **[Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)** (Hacker News, 7/10) - Google announced that its Gemini model family has been updated with new capabilities and higher performance. The upgrade means developers can get better answer quality and lower latency when using Gemini via the Google AI API.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind published an architectural research report on using a secondary runtime oversight agent to actively monitor and evaluate primary AI agents. This provides software engineers a concrete architectural pattern for preventing unintended actions and enforcing security boundaries in autonomous workflows.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - The “Pirates of America” project released an open‑source simulated environment for testing agentic AI systems in adversarial, conflict‑type scenarios. Builders can use it to stress‑test their multi‑agent pipelines and safety checks before deploying real‑world bots.
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 6/10) - Researchers created RIPPLE, a training method allowing AI agents to recursively refine their own internal model weights without human supervision or labeled datasets. This offers developers a potential path toward building autonomous agents that continuously self-improve in new environments.
+
 ## 2026-12-22 21:02
 
 - **[OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)** (Hacker News, 7/10) - OpenRouter added a feature called Verified ZDR that lets developers confirm the authenticity of model outputs. This reduces hallucinations and makes it easier to trust LLM responses when building applications.
