@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 01:31
+
+- **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 7/10) - NVIDIA‑Labs released a paper describing the Open Computer Agent (NOCA), which can operate a computer through its GUI, browser, and command line while maintaining security boundaries. Builders can use the design as a reference for creating agents that automate tasks without relying on specific application APIs.
+- **[Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates](https://arxiv.org/abs/2612.29776)** (arXiv cs.AI, 7/10) - Researchers propose a test to see if a gating language model should read an agent's explanation before allowing an action. This helps developers build safer agents by showing when explanations improve gate decisions.
+- **[Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets](https://arxiv.org/abs/2612.29781)** (arXiv cs.AI, 7/10) - The paper introduces a method that coordinates several small language models to solve math problems while staying under tight token limits. Builders can apply this idea to create cheaper multi‑model agents that still handle complex reasoning.
+
 ## 2026-12-22 01:01
 
 - **[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)** (arXiv cs.AI, 8/10) - NVIDIA released the Open Computer Agent (NOCA), an open‑source framework that lets LLM‑based agents control a computer’s GUI, browser, and shell securely. It gives builders a ready‑made toolkit for creating agents that can perform tasks without custom APIs.
