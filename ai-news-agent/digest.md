@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-22 13:04
+
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 7/10) - A new framework, RIPPLE, lets a language‑based agent improve its own weights in a new environment without any labeled data or external teacher, using a self‑generated verifier. It provides a blueprint for building self‑optimising agents that can adapt on the fly.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - The DeskEval‑Slides benchmark measures how well language‑model agents can create presentation slides. Builders can use it to test and compare the slide‑generation capabilities of their agents.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - The "Pirates of America" environment simulates conflict scenarios for testing agentic AI systems. It gives developers a sandbox to evaluate how their agents handle adversarial and imperfect‑information situations.
+
 ## 2026-12-22 12:32
 
 - **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 7/10) - DeskEval‑Slides introduces a benchmark that measures how well LLMs can generate PowerPoint slides. You can use it to test your own presentation‑generation agents before deploying them.
