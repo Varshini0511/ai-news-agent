@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-22 18:32
+
+- **[Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)** (Hacker News, 7/10) - Anthropic introduced Rattle, a new lightweight language made mostly from open‑source code for describing agent behavior. It lets developers write concise agent plans without learning a full programming language, speeding up prototype development.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - The open‑source simulator Pirates of America provides a conflict‑rich environment where multiple LLM agents interact with hidden information. It gives AI engineers a sandbox for stress‑testing multi‑agent coordination, safety, and strategy logic.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind published an evaluation of a real-time security oversight agent designed to monitor and constrain active AI agents. It provides practical architectural concepts for builders looking to implement runtime guardrails and safety controls on autonomous workflows.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - A team released DeskEval‑Slides, a benchmark that evaluates how well LLM agents generate PowerPoint presentations. Developers can use the benchmark to test and compare their own slide‑generation pipelines before deployment.
+
 ## 2026-12-22 18:03
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that OpenAI's GPT-Ada model is entering private preview inside Azure AI Foundry. Developers building enterprise applications on Azure can now apply for early access to test the model on complex reasoning tasks.
