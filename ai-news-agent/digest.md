@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-22 11:33
+
+- **[Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review](https://arxiv.org/abs/2612.31608)** (arXiv cs.AI, 6/10) - A research paper demonstrates using disagreement across multiple LLMs to identify low-confidence outputs and trigger human review. This offers developers a clear pattern for implementing reliable human-in-the-loop checks in data processing pipelines.
+
 ## 2026-12-22 11:02
 
 - **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 7/10) - The authors released DeskEval‑Slides, a benchmark that grades how well language models generate slide decks from text. Builders can use it to measure and compare the slide‑creation ability of their agents.
