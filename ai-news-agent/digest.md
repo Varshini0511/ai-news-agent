@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-22 19:31
+
+- **[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)** (OpenAI Blog, 9/10) - OpenAI announced a new version of ChatGPT for financial services called GPT‑6.3 Astra, which can reason about money, search financial data, and screen companies. This gives developers a ready‑made model that can be embedded in banking apps or investment tools without building their own finance‑specific AI.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early prototype of a security‑oversight agent that watches other AI agents in real time and flags risky behavior. Developers can integrate similar monitoring to make autonomous systems safer.
+- **[rust-v0.181.0-alpha.1](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1)** (OpenAI Codex releases, 7/10) - OpenAI’s Codex team published version 0.181.0‑alpha.1 of the Rust client library, adding new endpoints and performance fixes. Rust programmers can now call OpenAI’s code‑generation models more easily from their projects.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - The DeskEval‑Slides benchmark was released to measure how well AI agents can create slide decks. Developers can use the test set to evaluate and improve their own presentation‑generation agents.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - The "Pirates of America" environment was released to test AI agents in conflict and incomplete‑information scenarios. It offers a sandbox for developers to stress‑test their own autonomous agents.
+- **[Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing](https://arxiv.org/abs/2612.31632)** (arXiv cs.AI, 6/10) - The authors present a quantitative model that weighs the cost, value, reuse potential, and timing of building, buying, or sharing enterprise AI agents. Builders can use the framework to decide whether to invest in a custom solution or adopt an existing platform.
+
 ## 2026-12-22 19:03
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind published an evaluation of a real-time security oversight agent designed to monitor and prevent unauthorized actions by autonomous AI agents. This is useful for developers needing practical safety and guardrail patterns when running agentic systems in production.
