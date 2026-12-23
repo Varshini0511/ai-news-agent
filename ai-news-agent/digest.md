@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-23 12:32
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft Azure has placed OpenAI’s GPT‑Ada model into its Foundry platform in a private preview, giving enterprise customers access to a fast, low‑cost text model. Developers can now use Ada for cheap completions, classifications, or routing inside Azure‑hosted AI pipelines.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 8/10) - The CoPack‑Agents paper introduces techniques that reclaim memory without swapping and schedule key‑value storage for many agents sharing a single server. This makes it practical to run dozens of stateful agents on modest hardware.
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV presents a learned sparse‑attention model and a tiered key‑value cache that reduces GPU memory use when serving large language models. This technique helps scale chat or tool‑using agents without extra hardware.
+- **[Think in Language, Act in Code: Searching Programmatic Policies via Natural Language](https://arxiv.org/abs/2612.35844)** (arXiv cs.AI, 8/10) - The paper demonstrates a method where a large language model writes code that implements a reinforcement‑learning policy, and then searches natural‑language prompts to improve that code. This provides a concrete way to turn plain text instructions into executable, low‑level agent policies.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind introduced a real‑time security‑oversight agent that monitors other AI agents and can intervene when unsafe actions are detected. It offers a plug‑in safety layer that developers can add to autonomous systems to improve security and compliance.
+
 ## 2026-12-23 12:03
 
 - **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV introduces a sparse‑attention mechanism with tiered key‑value caching that keeps large conversation histories off the GPU memory. This technique lets developers serve long‑running LLM chat or coding agents more cheaply.
