@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-23 11:32
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft added OpenAI's GPT-Ada and the 6.3 Astra frontier model to Azure AI Foundry in private preview. This gives Azure and .NET developers early cloud access to new high-capability models within enterprise security boundaries.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind published an evaluation of a specialized security agent designed to monitor autonomous AI agents in real time. It offers a practical reference pattern for developers looking to build runtime guardrails and safety layers into agentic systems.
+- **[Think in Language, Act in Code: Searching Programmatic Policies via Natural Language](https://arxiv.org/abs/2612.35844)** (arXiv cs.AI, 6/10) - Researchers introduced a framework that uses natural language reasoning to generate and refine executable code for agent control policies. This technique helps builders create more reliable and interpretable AI agents by separating high-level reasoning from code execution.
+
 ## 2026-12-23 11:02
 
 - **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV introduces a way to store only the most important parts of the key‑value cache that LLMs use during long conversations, moving the rest to regular RAM. This reduces GPU memory use, allowing larger or more concurrent chat agents.
