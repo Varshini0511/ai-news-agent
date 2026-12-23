@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-23 05:31
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in the Azure Foundry service alongside the Astra 6.3 model, in a private preview. This gives Azure customers access to a fast, cheap language model for building scalable AI features.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early assessment of a built‑in security‑oversight agent that watches other AI agents in real time. Builders can use this approach to add automatic safety checks to their autonomous agents.
+- **[rust-v0.181.0-alpha.6](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6)** (OpenAI Codex releases, 6/10) - OpenAI’s Codex model was updated with a new Rust language package, version 0.181.0‑alpha. This lets developers generate and edit Rust code more reliably when integrating Codex into IDEs or automation tools.
+
 ## 2026-12-23 05:01
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early prototype of a real‑time security‑oversight agent that watches other AI agents and warns when they try unsafe actions. Adding this guard can help developers keep autonomous agents safe and compliant.
