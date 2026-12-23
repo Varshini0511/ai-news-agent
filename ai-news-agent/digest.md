@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-23 18:02
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in the Azure Foundry service under the name 6.3 Astra, initially for a private preview group. Azure developers can now call a fast, low‑cost language model directly from the cloud platform for their applications.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time and flags risky actions. This provides a template for developers who want to add automated safety checks to autonomous systems.
+- **[Think in Language, Act in Code: Searching Programmatic Policies via Natural Language](https://arxiv.org/abs/2612.35844)** (arXiv cs.AI, 7/10) - The paper proposes a system that translates natural‑language descriptions into executable code that can act as policies for reinforcement‑learning agents. It shows a path for developers to let language models generate controllable agent behavior without hand‑coding every rule.
+
 ## 2026-12-23 17:34
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in the Azure Foundry private preview alongside the Astra 6.3 model suite. Developers can call Ada’s fast, low‑cost language capabilities directly from Azure, expanding the set of affordable models for production apps.
