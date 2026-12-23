@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-23 19:01
+
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV introduces a learned attention mechanism and a two‑level key‑value cache that moves old context to host memory, cutting GPU memory use. This lets developers serve longer conversations or code‑assistant sessions on cheaper GPUs.
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in the Microsoft Foundry private preview, alongside the Astra 6.3 model. Azure developers can experiment with a fast, inexpensive LLM for building low‑latency applications once access is granted.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 7/10) - Researchers released CoPack-Agents, a set of system changes that let dozens of stateful AI agents run on a single machine without swapping memory. This helps developers who need many agents on limited RAM, reducing latency and cost.
+- **[Think in Language, Act in Code: Searching Programmatic Policies via Natural Language](https://arxiv.org/abs/2612.35844)** (arXiv cs.AI, 7/10) - A new paper shows how to turn natural‑language prompts into code that defines reinforcement‑learning policies, letting an LLM search for effective programmatic actions. Builders of autonomous agents can use this approach to generate and test policies without hand‑coding them.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind released an early version of a security‑oversight agent that monitors other AI agents in real time to detect unsafe behavior. Developers can incorporate similar watchdog components to improve safety of autonomous systems.
+
 ## 2026-12-23 18:33
 
 - **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 8/10) - CoPack‑Agents introduces methods to run dozens of stateful AI agents on a single low‑memory machine by eliminating swap and scheduling memory efficiently. This lets developers build large agent fleets without costly hardware.
