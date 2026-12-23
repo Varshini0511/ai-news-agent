@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-23 02:02
+
+- **[rust-v0.181.0-alpha.4](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4)** (OpenAI Codex releases, 9/10) - OpenAI published a new alpha version of its Codex model tuned for Rust (rust‑v0.181.0‑alpha.4). The update improves code completion accuracy, giving Rust developers a stronger AI assistant for writing and reviewing code.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - DeskEval‑Slides introduces a benchmark for measuring how well AI agents can generate slide decks. Developers can use it to test and compare their own presentation‑generation pipelines.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - “Pirates of America” is an open‑source simulated world for testing AI agents in conflict and imperfect‑information scenarios. It gives developers a sandbox to evaluate how robust their agent code is under adversarial conditions.
+- **[Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs](https://arxiv.org/abs/2612.31696)** (arXiv cs.AI, 6/10) - Researchers released a paper describing a way to detect whether a specific piece of text was part of a fine‑tuned language model’s training data. This helps developers understand privacy risks when they fine‑tune models on proprietary data.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind released an early prototype of a security‑oversight agent that watches other AI agents in real time for unsafe behavior. Developers can embed such oversight to catch policy violations before they cause problems.
+
 ## 2026-12-23 01:31
 
 - **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 8/10) - A new open‑source simulation called “Pirates of America” provides a sandbox where LLM‑based agents can be evaluated in competitive, adversarial scenarios with hidden information. Builders can use it to stress‑test agent strategies before deploying them in real‑world applications.
