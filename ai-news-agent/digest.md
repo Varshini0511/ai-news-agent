@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-23 07:31
+
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV presents a learned sparse‑attention method with tiered key‑value caching that keeps long chat histories in host memory instead of GPU memory. This lets developers serve large‑scale LLM applications with lower hardware costs.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early prototype that monitors AI agents in real time and blocks unsafe actions. Developers can adopt this safety‑oversight approach to add an extra protection layer around their autonomous agents.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 7/10) - The paper introduces CoPack‑Agents, a system that reclaims memory and schedules key‑value data for many AI agents sharing a single machine. This helps developers run dozens of stateful agents alongside a local LLM without exhausting RAM.
+- **[Think in Language, Act in Code: Searching Programmatic Policies via Natural Language](https://arxiv.org/abs/2612.35844)** (arXiv cs.AI, 7/10) - Researchers published a paper showing how a language model can search for low‑level code policies based on natural‑language descriptions. This makes it easier for developers to convert high‑level instructions into executable behavior for reinforcement‑learning agents.
+
 ## 2026-12-23 07:02
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft Azure’s Foundry service added OpenAI’s GPT‑Ada model as part of its 6.3 Astra private preview, making the smaller, faster model available to select customers via the cloud. Azure developers can now experiment with a cost‑effective model for tasks like text generation or classification within the Foundry platform.
