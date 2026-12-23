@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-23 12:03
+
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV introduces a sparse‑attention mechanism with tiered key‑value caching that keeps large conversation histories off the GPU memory. This technique lets developers serve long‑running LLM chat or coding agents more cheaply.
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that the GPT‑Ada model is now available in its Azure Foundry platform for a limited group of customers. Developers can call this smaller, faster model through Azure APIs to add conversational or coding capabilities with lower cost than larger models.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 7/10) - The CoPack‑Agents paper presents techniques to run dozens of stateful AI agents on a single low‑memory Linux machine without swapping to disk. This helps developers deploy large agent fleets on cheap hardware.
+- **[FlipPy: Pythonic Probabilistic Programming](https://arxiv.org/abs/2612.35808)** (arXiv cs.AI, 7/10) - FlipPy is a new Python library for probabilistic programming that lets you write statistical models in a natural, Pythonic way. Data‑science and AI developers can use it to prototype Bayesian models without heavy math syntax.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released a prototype security‑oversight agent that watches other AI agents in real time and flags risky behavior. This tool can help engineers building autonomous agents to add a safety layer without writing their own monitoring system.
+- **[rust-v0.181.0-alpha.9](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9)** (OpenAI Codex releases, 7/10) - OpenAI published a new alpha version of the Codex model fine‑tuned for Rust code generation (rust‑v0.181.0-alpha.9). Rust developers can now get code completions and suggestions directly from the OpenAI API, speeding up programming in that language.
+
 ## 2026-12-23 11:45
 
 - **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV introduces a learned sparse attention mechanism with a tiered key‑value cache that moves old attention data to system RAM, reducing GPU memory pressure. This technique can lower serving costs for long‑running LLM applications.
