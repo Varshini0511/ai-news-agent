@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-23 00:02
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind announced a built‑in security‑oversight agent that monitors other AI agents in real time for unsafe actions. Developers can integrate this guardrail to reduce the chance of harmful behavior in autonomous systems.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - Researchers introduced Pirates of America, a simulation tool to evaluate AI agents in dynamic conflict scenarios with hidden information. It is useful for software engineers needing to stress-test agentic decision-making and tool use under adversarial conditions.
+- **[Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing](https://arxiv.org/abs/2612.31632)** (arXiv cs.AI, 6/10) - A study presents a mathematical model comparing the costs and efficiency of custom enterprise AI agents against off-the-shelf platforms. It helps software architects evaluate whether to build custom agent infrastructure or buy existing commercial platforms.
+
 ## 2026-12-22 23:39
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft Azure announced that OpenAI’s GPT‑Ada model is now available in the private‑preview Microsoft Foundry, alongside the Astra 6.3 model. Builders can experiment with a fast, low‑cost language model through Azure’s managed service.
