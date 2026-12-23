@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-23 04:31
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in Azure Foundry, joining the Astra 6.3 model in a private‑preview rollout. Engineers can tap a low‑cost, high‑throughput LLM through Azure’s managed service without managing their own infrastructure.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released a real‑time security‑oversight agent that monitors other AI agents and flags unsafe actions as they happen. This safety layer can be integrated into autonomous systems to catch risky behavior before it causes problems.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - The “Pirates of America” environment simulates conflict scenarios for testing agentic AI systems under adversarial conditions. It provides a sandbox you can use to benchmark the robustness of your own agents.
+- **[Interactions between tree search and task simplification in planning](https://arxiv.org/abs/2612.31704)** (arXiv cs.AI, 6/10) - A new study shows how combining tree‑search with task simplification can speed up planning by reducing the search space. Builders of AI planners can apply these ideas to create faster, more scalable decision‑making agents.
+
 ## 2026-12-23 04:28
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that OpenAI’s GPT‑Ada (a small, fast Generative Pre‑trained Transformer model) is now available in Azure Foundry 6.3 Astra private preview. Azure developers can use it for low‑latency tasks such as classification or autocomplete within Microsoft’s managed cloud environment.
