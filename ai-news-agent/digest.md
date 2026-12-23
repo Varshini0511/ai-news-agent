@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-23 16:32
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft announced that OpenAI's new GPT-Ada model is entering private preview inside Azure AI Foundry. Azure developers can apply for early access to test this frontier intelligence model on complex enterprise workloads.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 7/10) - The CoPack‑Agents paper introduces a system that reclaims memory without swapping and schedules key‑value storage for many agents on a single low‑memory Linux host. This lets you run dozens of agents on a cheap server.
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 7/10) - DemandKV proposes storing only the most important parts of the key‑value cache for large language models and offloading the rest to cheaper memory. This cuts GPU memory use for long conversations or code‑generation tasks.
+- **[HERMES: A Pre-trained Foundation Model for Intraday Forecasting](https://arxiv.org/abs/2612.35709)** (arXiv cs.AI, 6/10) - HERMES is a pre‑trained model that predicts minute‑by‑minute price, volume and volatility for financial markets. You can use it directly or fine‑tune it for fast market forecasting.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind published an evaluation of a real-time security oversight agent built to monitor and restrict autonomous AI behaviors. It offers developers useful architectural patterns for adding security guardrails and audit logging to AI agent systems.
+
 ## 2026-12-23 16:01
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Azure Foundry’s private preview now offers OpenAI’s GPT‑Ada model alongside Astra 6.3, giving customers a fast, low‑cost language model for building intelligent applications. Azure developers can call Ada through the same Foundry API, simplifying experimentation and scaling.
