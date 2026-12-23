@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-23 17:03
+
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 8/10) - Researchers released CoPack‑Agents, a system that cuts swap usage and improves scheduling when many stateful AI agents share one low‑memory machine. This lets developers run dozens of agents on cheap hardware without crashes.
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV proposes a sparse‑attention technique that moves part of the key‑value cache to regular memory, allowing longer conversation histories on the same GPU. This lets developers serve chat‑style apps with more turns without extra hardware.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released a prototype security‑oversight agent that watches other AI agents in real time and can stop unsafe actions. This could become a building block for developers who want safer autonomous agents.
+- **[FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728)** (arXiv cs.AI, 7/10) - FinMAS analyzes indirect prompt‑injection attacks where one agent reads untrusted data that influences another agent’s actions in financial systems. The findings help developers design safer multi‑agent pipelines that isolate external input.
+
 ## 2026-12-23 16:32
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft announced that OpenAI's new GPT-Ada model is entering private preview inside Azure AI Foundry. Azure developers can apply for early access to test this frontier intelligence model on complex enterprise workloads.
