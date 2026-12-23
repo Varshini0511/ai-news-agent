@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-23 20:02
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that OpenAI's new GPT-Ada model is now available in private preview on Microsoft Azure AI Foundry. This gives enterprise developers on Azure early access to integrate new frontier models into their cloud workflows.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 7/10) - The CoPack‑Agents paper presents methods to avoid Linux swap and schedule key‑value caches when many stateful agents share a single low‑memory machine. Developers can use these techniques to run dozens of agents alongside a local LLM without running out of RAM.
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 7/10) - DemandKV proposes a sparse attention technique with tiered key‑value caching that keeps LLM memory usage low for long conversations. This can cut GPU memory costs for chat‑style or multi‑turn applications.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind shared an assessment of a built-in security oversight system that monitors autonomous AI agents in real time. This highlights practical strategies for adding runtime safety guardrails and policy enforcement to agentic application architectures.
+- **[HERMES: A Pre-trained Foundation Model for Intraday Forecasting](https://arxiv.org/abs/2612.35709)** (arXiv cs.AI, 6/10) - HERMES introduces a pre‑trained model that forecasts minute‑level market volatility and trading volume. Finance developers can fine‑tune it for trading or risk‑management tools without training a model from scratch.
+
 ## 2026-12-23 19:31
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft has added OpenAI’s GPT‑Ada model to its Azure Foundry platform in a private preview called 6.3 Astra. Azure developers can now call this smaller, faster language model for custom workloads, expanding the range of available AI services.
