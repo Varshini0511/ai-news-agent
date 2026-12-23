@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-23 03:31
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released a built‑in security monitor that watches an AI agent’s actions in real time and flags risky behavior. Developers can embed this safety layer to reduce the chance of unintended or harmful actions by autonomous agents.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 6/10) - ‘Pirates of America’ is an open‑source simulated environment for testing agentic AI in adversarial and incomplete‑information scenarios. Developers can use it to stress‑test their agents before deployment.
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 6/10) - The work introduces a technique where a language agent repeatedly proposes solutions, learns from them, and judges its own answers, updating its weights without any labeled data. This could let developers create agents that keep improving on new problems without needing large curated training sets.
+
 ## 2026-12-23 03:02
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry service as part of the 6.3 Astra preview for select customers. Engineers can access a fast, low‑cost LLM directly through Azure, making it easier to build scalable applications.
