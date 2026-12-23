@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-23 11:02
+
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV introduces a way to store only the most important parts of the key‑value cache that LLMs use during long conversations, moving the rest to regular RAM. This reduces GPU memory use, allowing larger or more concurrent chat agents.
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry platform alongside the 6.3 Astra model, initially through a private preview for select customers. Developers on Azure can start using the smaller, faster Ada model for cheap, low‑latency tasks like classification or autocomplete.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 7/10) - The CoPack‑Agents paper presents techniques to avoid using swap memory and to schedule key‑value data for many agents running together on a low‑memory Linux box. This helps you run dozens of stateful agents on a single cheap server.
+- **[FlipPy: Pythonic Probabilistic Programming](https://arxiv.org/abs/2612.35808)** (arXiv cs.AI, 7/10) - FlipPy is a new Python library that lets you write probabilistic models using familiar Python code and run inference automatically. It simplifies adding uncertainty reasoning to AI applications.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 7/10) - The .NET MAUI CameraView library was updated to version 9, adding built‑in QR code scanning, photo resizing, and live filter effects. .NET developers can now add these camera features to mobile apps without writing custom image‑processing code.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind released a prototype “security oversight” agent that watches other AI agents in real time and flags unsafe behavior. If integrated, it could give developers an automated safety layer for autonomous systems.
+
 ## 2026-12-23 10:32
 
 - **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV introduces a learned sparse attention technique that stores only the most important parts of a language model’s memory history, cutting GPU memory use while preserving quality. Developers can run longer conversations or more agents on the same hardware.
