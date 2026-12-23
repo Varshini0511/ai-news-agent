@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-23 01:31
+
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 8/10) - A new open‑source simulation called “Pirates of America” provides a sandbox where LLM‑based agents can be evaluated in competitive, adversarial scenarios with hidden information. Builders can use it to stress‑test agent strategies before deploying them in real‑world applications.
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - OpenAI's GPT‑Ada model is now available in Microsoft Foundry's private preview, offering a smaller, cheaper model for Azure customers. Developers get a low‑cost option for building and scaling AI features in their apps.
+- **[RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision](https://arxiv.org/abs/2612.31742)** (arXiv cs.AI, 7/10) - RIPPLE shows a language model can improve its own weights by proposing solutions, learning from them, and judging the results, all without any labeled data. This could let engineers create agents that continue to get better after they are deployed.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released a security‑oversight agent that watches other AI systems in real time and raises alerts if unsafe behavior is detected. This gives developers an automated way to add safety monitoring to their autonomous agents.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - Researchers released the DeskEval‑Slides benchmark, which tests how accurately language models can create presentation slides from text prompts. It gives developers a concrete way to measure and improve the reliability of slide‑generation agents.
+
 ## 2026-12-23 01:01
 
 - **[AI Harms: Taxonomy, Dataset and Real-World Map](https://arxiv.org/abs/2612.31466)** (arXiv cs.AI, 7/10) - The DeskEval‑Slides paper introduces a fine‑grained benchmark for evaluating how well language models can generate presentation slides. It gives builders a concrete way to measure and improve the reliability of AI‑generated office documents.
