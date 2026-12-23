@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-23 02:31
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft’s Azure Foundry added OpenAI’s GPT‑Ada model to its 6.3 Astra offering in a private preview. Azure developers can now access a fast, cheap language model for building low‑latency applications.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - “Pirates of America” introduces a simulated game world for testing AI agents in conflict and incomplete‑information scenarios. You can run your own agents in this environment to benchmark robustness and adversarial behavior.
+- **[T3 Code Nightly 0.1.18-nightly.20261223.6656 (513119bf6dd4)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261223.6656)** (T3 Code releases, 7/10) - T3 Code nightly 0.1.18 adds clickable file links in chat and deeper integration with GitHub Enterprise pull‑request details. Developers using the tool can jump straight from an AI suggestion to the relevant code view.
+- **[DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)** (arXiv cs.AI, 6/10) - The DeskEval‑Slides benchmark provides a set of slides and evaluation metrics to test how well language‑model agents can create presentation decks. You can use it to compare different agent frameworks for office‑automation tasks.
+- **[Learning Action-Conditioned World Model through Point Trajectory Forecasting](https://arxiv.org/abs/2612.31674)** (arXiv cs.AI, 6/10) - Researchers introduced a method that predicts how the world changes from a robot’s wrist view by forecasting point trajectories. This could help developers of manipulation robots or simulation agents to plan more precise actions.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 6/10) - .NET MAUI’s CameraView library version 9 adds QR‑code scanning, photo resizing, and live filter effects. Mobile developers can now add these features without writing custom image‑processing code.
+
 ## 2026-12-23 02:02
 
 - **[rust-v0.181.0-alpha.4](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4)** (OpenAI Codex releases, 9/10) - OpenAI published a new alpha version of its Codex model tuned for Rust (rust‑v0.181.0‑alpha.4). The update improves code completion accuracy, giving Rust developers a stronger AI assistant for writing and reviewing code.
