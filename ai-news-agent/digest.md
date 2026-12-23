@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-23 03:02
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry service as part of the 6.3 Astra preview for select customers. Engineers can access a fast, low‑cost LLM directly through Azure, making it easier to build scalable applications.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early prototype of a security‑oversight agent that watches other AI agents in real time and flags unsafe behavior. This could become a building block for developers who need runtime safety checks for their autonomous systems.
+- **[Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing](https://arxiv.org/abs/2612.31632)** (arXiv cs.AI, 6/10) - The authors present a mathematical model that compares building your own AI agent service, buying a commercial platform, or sharing resources, taking into account cost, value, reuse, and rollout timing. This helps engineers decide whether to invest in custom agents or use existing platforms.
+- **[Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs](https://arxiv.org/abs/2612.31696)** (arXiv cs.AI, 6/10) - Researchers propose Diana, a technique that measures how likely a fine‑tuned language model reveals whether a specific sentence was in its training data. This gives engineers a practical way to test and reduce privacy risks in their custom LLM deployments.
+
 ## 2026-12-23 02:31
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft’s Azure Foundry added OpenAI’s GPT‑Ada model to its 6.3 Astra offering in a private preview. Azure developers can now access a fast, cheap language model for building low‑latency applications.
