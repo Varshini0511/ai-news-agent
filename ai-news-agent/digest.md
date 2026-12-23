@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-23 17:34
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in the Azure Foundry private preview alongside the Astra 6.3 model suite. Developers can call Ada’s fast, low‑cost language capabilities directly from Azure, expanding the set of affordable models for production apps.
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV introduces a learned sparse attention technique with tiered key‑value caching to keep LLM memory usage low while serving long conversations. This enables developers to run large language models more cheaply on limited hardware.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time and flags unsafe actions. Integrating such a guard could help developers deploy autonomous agents with an extra safety net.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 7/10) - Researchers released CoPack‑Agents, a system that reclaims memory without swapping and schedules key‑value caches for many agents sharing one model. This helps developers run dozens of stateful agents on a single machine with limited RAM.
+- **[Think in Language, Act in Code: Searching Programmatic Policies via Natural Language](https://arxiv.org/abs/2612.35844)** (arXiv cs.AI, 7/10) - The paper presents a way to turn natural‑language instructions into short pieces of code that act as policies for reinforcement‑learning agents. This lets developers search for effective programmatic policies without writing the code themselves.
+
 ## 2026-12-23 17:03
 
 - **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 8/10) - Researchers released CoPack‑Agents, a system that cuts swap usage and improves scheduling when many stateful AI agents share one low‑memory machine. This lets developers run dozens of agents on cheap hardware without crashes.
