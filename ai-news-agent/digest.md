@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-23 11:45
+
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV introduces a learned sparse attention mechanism with a tiered key‑value cache that moves old attention data to system RAM, reducing GPU memory pressure. This technique can lower serving costs for long‑running LLM applications.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 7/10) - The CoPack‑Agents paper presents techniques to reclaim memory without swapping and to schedule key‑value caches for many agents sharing one machine. This helps developers run dozens of stateful agents on limited RAM servers.
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 7/10) - Microsoft announced that the GPT‑Ada model is now available in Azure Foundry’s private preview, labeled as part of the 6.3 Astra release. Developers can access a fast, low‑cost language model through Azure’s standard API, which can reduce expenses for text‑heavy workloads.
+- **[FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728)** (arXiv cs.AI, 6/10) - FinMAS studies how indirect prompt injection attacks affect financial multi‑agent systems that read external data. The findings guide developers on isolating untrusted inputs to keep agents safe.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind released a prototype that monitors AI agents in real time and flags potentially unsafe actions. Builders of autonomous systems can adopt similar oversight mechanisms to improve the safety of their agents.
+
 ## 2026-12-23 11:32
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft added OpenAI's GPT-Ada and the 6.3 Astra frontier model to Azure AI Foundry in private preview. This gives Azure and .NET developers early cloud access to new high-capability models within enterprise security boundaries.
