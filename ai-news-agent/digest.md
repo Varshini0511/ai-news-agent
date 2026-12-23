@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-23 01:01
+
+- **[AI Harms: Taxonomy, Dataset and Real-World Map](https://arxiv.org/abs/2612.31466)** (arXiv cs.AI, 7/10) - The DeskEval‑Slides paper introduces a fine‑grained benchmark for evaluating how well language models can generate presentation slides. It gives builders a concrete way to measure and improve the reliability of AI‑generated office documents.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - ‘Pirates of America’ is a simulated environment designed to test agentic AI systems in adversarial and incomplete‑information scenarios. Developers can use it to stress‑test their LLM‑based agents before deploying them in real‑world conflict‑heavy tasks.
+- **[Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures](https://arxiv.org/abs/2612.31537)** (arXiv cs.AI, 6/10) - The paper presents a privacy‑first, multi‑agent virtual counselor that runs large avatar models without retaining any user data. It shows how to build AI assistants that comply with strict data‑privacy rules, useful for health‑care and other sensitive applications.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind released an internal security‑oversight agent that monitors other AI agents in real time for unsafe behavior and logs violations. Developers building autonomous agents can integrate similar checks to catch risky actions before they cause problems.
+
 ## 2026-12-23 00:31
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft’s Azure Foundry added OpenAI’s GPT‑Ada model to its suite, making a fast, low‑cost language model available to select customers. Developers can now run inexpensive inference for chat or classification inside Azure, lowering experiment costs.
