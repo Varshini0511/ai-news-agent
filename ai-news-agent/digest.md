@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-23 19:31
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft has added OpenAI’s GPT‑Ada model to its Azure Foundry platform in a private preview called 6.3 Astra. Azure developers can now call this smaller, faster language model for custom workloads, expanding the range of available AI services.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 7/10) - The paper CoPack‑Agents introduces techniques to run many stateful AI agents on a single low‑memory Linux server without swapping to disk. These tricks let developers build large agent fleets on modest hardware, reducing cloud costs.
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 7/10) - DemandKV presents a method that learns to store only the most important parts of attention history and moves older data to slower memory, allowing larger conversation windows. This can lower GPU memory needs for chat‑based applications, enabling cheaper serving.
+- **[Think in Language, Act in Code: Searching Programmatic Policies via Natural Language](https://arxiv.org/abs/2612.35844)** (arXiv cs.AI, 7/10) - The paper introduces a method to turn natural‑language descriptions into small programs that control reinforcement‑learning agents. It shows a way to search for effective policies without hand‑coding them, which can speed up agent development.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 7/10) - CameraView version 9 for .NET MAUI adds built‑in QR‑code scanning, image resizing, and live video filters. The new features let mobile developers add vision capabilities without writing native code.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind released a prototype security‑oversight agent that watches other AI agents in real time and flags risky actions. The system shows how developers can embed safety checks directly into autonomous agents.
+
 ## 2026-12-23 19:01
 
 - **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - DemandKV introduces a learned attention mechanism and a two‑level key‑value cache that moves old context to host memory, cutting GPU memory use. This lets developers serve longer conversations or code‑assistant sessions on cheaper GPUs.
