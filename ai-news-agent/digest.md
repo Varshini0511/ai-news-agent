@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-23 04:28
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that OpenAI’s GPT‑Ada (a small, fast Generative Pre‑trained Transformer model) is now available in Azure Foundry 6.3 Astra private preview. Azure developers can use it for low‑latency tasks such as classification or autocomplete within Microsoft’s managed cloud environment.
+- **[Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios](https://arxiv.org/abs/2612.31562)** (arXiv cs.AI, 7/10) - “Pirates of America” is an open simulation environment for testing agentic systems in conflict and imperfect‑information scenarios. Builders can use it to stress‑test their AI agents before deployment.
+- **[Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review](https://arxiv.org/abs/2612.31608)** (arXiv cs.AI, 7/10) - The study shows how asking multiple LLMs to disagree can signal when a system should ask a human for help. This technique can be added to pipelines to reduce costly mistakes.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early version of a built‑in security‑oversight agent that watches other AI agents in real time for unsafe behavior. Developers can integrate it into agent frameworks to add automatic safety checks during execution.
+- **[Learning Action-Conditioned World Model through Point Trajectory Forecasting](https://arxiv.org/abs/2612.31674)** (arXiv cs.AI, 6/10) - Researchers released a new model that predicts how objects move from a robot’s wrist viewpoint using point‑trajectory forecasting. This lets developers of manipulation robots simulate action outcomes more accurately, improving policy learning.
+
 ## 2026-12-23 04:01
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in the Azure Foundry private preview together with Astra 6.3. This gives Azure customers a fast, lower‑cost model for building and scaling AI services.
