@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-23 05:01
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early prototype of a real‑time security‑oversight agent that watches other AI agents and warns when they try unsafe actions. Adding this guard can help developers keep autonomous agents safe and compliant.
+
 ## 2026-12-23 04:31
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in Azure Foundry, joining the Astra 6.3 model in a private‑preview rollout. Engineers can tap a low‑cost, high‑throughput LLM through Azure’s managed service without managing their own infrastructure.
