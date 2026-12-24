@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 17:31
+
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Anthropic upgraded its Claude Opus and Sonnet models to version 5.6, offering 1 million‑token context windows and publishing new pricing. The larger context lets developers build longer chats or more detailed code analysis without hitting limits.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind introduced a real‑time security‑oversight agent that watches other AI agents and flags unsafe actions. Adding such a guard gives developers an extra safety layer for autonomous systems without building it from scratch.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 6/10) - The authors introduce a benchmark that evaluates AI agents on live production systems instead of static test sets. Engineers can use it to compare agents on real‑world reliability, latency, and cost.
+- **[MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)** (arXiv cs.AI, 6/10) - A new dataset of math problems with automatically graded, executable answers is released, covering both natural‑language and symbolic solutions. It lets AI developers test and improve the mathematical reasoning of their models.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 6/10) - A multi‑agent system called SHARP uses language models to price corporate bonds by adapting to market liquidity and volatility. It provides a concrete example of hierarchical reasoning pipelines for finance‑focused AI projects.
+
 ## 2026-12-24 17:01
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an internal security‑oversight agent that watches other AI agents in real time and flags risky actions. Teams building autonomous agents can plug this in to get automatic safety monitoring without writing their own checks.
