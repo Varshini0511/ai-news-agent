@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-24 19:31
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released a built‑in security oversight agent that monitors other AI agents in real time and can intervene if unsafe actions are detected. Teams can plug this into their agent systems to add an extra safety layer without building their own monitoring.
+- **[The Death of Human Code Review? — Greptile CEO Daksh Gupta](https://latent.space/p/greptile/)** (Latent Space, 7/10) - Greptile let its AI code‑review bot merge pull requests automatically after customers approved it. This shows a real‑world way to automate code reviews and cut manual work for developers.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) provides tests that run AI agents on live production systems. Builders can use it to evaluate how their agents handle real‑world constraints and reliability issues.
+- **[Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits](https://arxiv.org/abs/2612.37982)** (arXiv cs.AI, 7/10) - The “Glass‑Box Your Compaction” technique lets developers edit the graph that stores an agent’s memory to keep important facts while shrinking context size. This keeps agents fast and accurate during long conversations.
+- **[Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](https://arxiv.org/abs/2612.38007)** (arXiv cs.AI, 7/10) - The authors propose a three‑level framework to evaluate errors that appear in multi‑agent workflows when the final outcome is only verified by a human. Builders can use the framework to systematically locate and fix reliability problems in their agent pipelines.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 6/10) - Claude Code 2.1.354 introduces Claude Opus 5.6 and Claude Sonnet 5.6 models with 1 million token context windows and updated pricing. Longer context lets developers handle larger codebases or documentation in a single request.
+
 ## 2026-12-24 19:03
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Claude released new Opus 5.6 and Sonnet 5.6 models with a 1‑million token context window and updated pricing. The larger context lets developers feed much longer code or documents to the model, enabling more complex reasoning and fewer API calls.
