@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-24 09:33
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry platform for a private preview of select customers. This gives Azure developers early access to a fast, low‑cost model for building large‑scale or real‑time AI services.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Claude’s Opus 5.6 and Sonnet 5.6 models were added as defaults, offering 1 million token context windows with new pricing (Opus $4/ M token, Sonnet $2/ M token). Builders gain higher‑capacity, cost‑effective models for large‑scale or long‑context applications.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The study shows that an 8‑billion‑parameter language model can act as the planner in an autonomous system, not just as a simple tool executor. This suggests developers can build cheaper end‑to‑end agents without always calling larger, expensive models.
+- **[Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://arxiv.org/abs/2612.38033)** (arXiv cs.AI, 7/10) - The paper introduces a method that lets web‑based agents understand interactive elements by filtering the Document Object Model rather than using static screenshots. Developers of browser assistants can make their bots react faster to dynamic pages.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 6/10) - The paper introduces SHARP, a pipeline of multiple language‑model agents that adjusts its approach based on a bond’s liquidity and market volatility. Builders can use the design as a template for creating agent systems that specialize to changing data conditions.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 6/10) - The .NET MAUI CameraView library reached version 9, adding QR‑code scanning, photo resizing, and live‑filter effects for mobile apps. .NET developers can now add these visual features without writing custom image‑processing code.
+
 ## 2026-12-24 09:03
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Anthropic updated Claude Code to add support for new Claude Opus 5.6 and Sonnet 5.6 models featuring 1 million token context windows. This allows developers to process and edit much larger codebases directly within their CLI (command-line interface) tool.
