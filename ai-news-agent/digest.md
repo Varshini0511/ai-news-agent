@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-24 20:02
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a real‑time security oversight agent that watches other AI agents and blocks unsafe actions as they happen. Developers can add this safety monitor to their own agents without building a custom oversight system.
+- **[Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](https://arxiv.org/abs/2612.38007)** (arXiv cs.AI, 7/10) - Researchers introduced a three‑level framework that classifies errors in multi‑agent workflows as originating in individual agents, their interactions, or the overall system. This gives developers a clear method for diagnosing and fixing reliability problems in complex agent pipelines.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The paper shows that an 8 billion‑parameter language model can act as the planner in an autonomous agent, not just as a cheap executor that calls tools. Builders can therefore use smaller, cheaper models for full‑stack planning, cutting cloud costs and latency.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 6/10) - Researchers introduced the Production Engineering Benchmark (PEB) to grade AI agents on live, dynamic infrastructure tasks rather than static code puzzles. This gives developers a realistic evaluation framework for testing AI agents meant to handle system operations and production debugging.
+
 ## 2026-12-24 19:31
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released a built‑in security oversight agent that monitors other AI agents in real time and can intervene if unsafe actions are detected. Teams can plug this into their agent systems to add an extra safety layer without building their own monitoring.
