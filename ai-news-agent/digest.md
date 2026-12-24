@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-24 15:33
+
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Claude rolled out new Opus and Sonnet 5.6 models with a 1‑million‑token context window and updated pricing ($4/$20 per million tokens for Opus, $2/$10 for Sonnet). The larger context and lower cost enable developers to build longer‑context RAG and multi‑turn agents more efficiently.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 8/10) - A new Production Engineering Benchmark grades AI agents by how they perform on real‑world engineering tasks in live systems. It gives developers a practical way to evaluate and improve agents before deploying them.
+- **[MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)** (arXiv cs.AI, 7/10) - MathStack‑DE is a large corpus of natural‑language math problems with automatically executable grading scripts and many parameter variations. It lets developers create and test math tutoring or assessment tools with instant feedback.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - Researchers released SHARP, a hierarchical multi‑agent system that tailors its reasoning to a bond's liquidity and market volatility. It shows how to build domain‑specific agents that dynamically choose tools and reasoning depth, useful for finance‑focused AI apps.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind released an early prototype that monitors AI agents in real time and can intervene when unsafe actions are detected. This provides a reference model for adding built‑in safety checks to autonomous systems.
+- **[rust-v0.181.0-alpha.17](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17)** (OpenAI Codex releases, 6/10) - OpenAI released version 0.181.0-alpha.17 of the Codex library for the Rust programming language. This update adds new language bindings and bug fixes, making it easier for Rust developers to integrate Codex's code‑generation capabilities into their projects.
+
 ## 2026-12-24 15:02
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The authors introduce a benchmark that evaluates AI agents on live production‑system tasks instead of static test suites. Builders can use it to measure how well their agents handle real‑world constraints like latency and error handling.
