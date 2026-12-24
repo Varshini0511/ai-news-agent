@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-24 16:01
+
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Claude Code 2.1.354 adds two new Claude models—Opus 5.6 and Sonnet 5.6—with a 1 million token context window and updated pricing. The larger context helps developers build more extensive prompts for coding assistance without extra chunking.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - Researchers released the Production Engineering Benchmark, which evaluates AI agents on real‑world engineering tasks instead of static tests. Builders can use it to compare how well their agents handle live system interactions.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - SHARP is a multi‑agent pipeline that prices corporate bonds by adapting to market liquidity and volatility. It showcases a practical example of hierarchical agent reasoning that developers can adapt to other finance or decision‑making tasks.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The study shows that an 8‑billion‑parameter language model can plan actions on its own, rather than only executing commands from a larger model. This suggests developers can build cheaper, self‑contained agents without always calling a very large model.
+
 ## 2026-12-24 15:33
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Claude rolled out new Opus and Sonnet 5.6 models with a 1‑million‑token context window and updated pricing ($4/$20 per million tokens for Opus, $2/$10 for Sonnet). The larger context and lower cost enable developers to build longer‑context RAG and multi‑turn agents more efficiently.
