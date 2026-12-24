@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 18:31
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - Google DeepMind released an early version of a security‑oversight agent that watches AI actions in real time and blocks unsafe behavior. This provides developers with a built‑in safety layer for any agent they deploy.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - A new Production Engineering Benchmark (PEB) evaluates AI agents on live‑system tasks instead of static, frozen tests. Builders can use PEB to see how their agents behave in real‑world production scenarios before shipping them.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The study shows that an 8‑billion‑parameter language model can act as the planner in an autonomous agent, handling decisions without delegating to a larger model. This reduces compute costs for developers building operational agents.
+- **[Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://arxiv.org/abs/2612.38033)** (arXiv cs.AI, 7/10) - A new method lets web‑automation agents understand dynamic changes in a page’s Document Object Model instead of relying on static snapshots. Developers can build more reliable bots that interact with modern, interactive websites.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 7/10) - Claude’s Opus model was updated to version 5.6 with a 1 million‑token context window, making it the default for most plans. The larger context lets developers build applications that need to process much longer texts without breaking.
+
 ## 2026-12-24 18:01
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Claude’s API now defaults to new Opus 5.6 (1 million token context, $4 per million tokens) and Sonnet 5.6 (same context, $2 per million tokens). The larger context windows and lower prices let developers build more complex prompts without extra cost.
