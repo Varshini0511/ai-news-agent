@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-24 04:35
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - OpenAI’s GPT‑Ada model is now available in Azure Foundry’s Astra 6.3 private preview, giving customers a fast, low‑cost LLM via Azure. Builders can use it for cheap inference or latency‑sensitive workloads.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Claude Code v2.1.354 introduces Claude Opus 5.6 and Claude Sonnet 5.6 as the default models, each offering a 1‑million‑token context window with updated pricing. Developers now have access to higher‑capacity models for large‑scale coding or reasoning tasks.
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 7/10) - Researchers released CoPack‑Agents, a system that reclaims memory and schedules key‑value stores so dozens of agents can share one small‑RAM machine. This makes it practical to run many stateful agents on inexpensive hardware.
+- **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 7/10) - DemandKV introduces a sparse‑attention technique with tiered key‑value caching that keeps LLM memory usage low while serving many turns. This can lower GPU memory costs for chat‑style applications.
+- **[Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)** (Hacker News, 6/10) - A Hacker News thread evaluates Firecracker and GVisor as sandbox environments for running AI agents safely. Knowing the strengths of each helps you pick a container system that isolates agents without hurting performance.
+- **[HERMES: A Pre-trained Foundation Model for Intraday Forecasting](https://arxiv.org/abs/2612.35709)** (arXiv cs.AI, 6/10) - The HERMES model is a pre‑trained neural network designed to predict minute‑by‑minute market volatility and trading volume. If you are building trading bots, you can fine‑tune it instead of training a model from scratch.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind released an internal security‑oversight agent that monitors AI agents in real time for unsafe behavior. It provides a ready‑made safety layer that developers can plug into autonomous systems.
+
 ## 2026-12-24 04:31
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Claude Code 2.1.354 adds new Claude Opus 5.6 and Claude Sonnet 5.6 models with a 1 million‑token context window and updated pricing. The larger context lets developers handle longer texts without splitting them, enabling richer applications.
