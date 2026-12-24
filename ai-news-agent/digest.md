@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 15:02
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The authors introduce a benchmark that evaluates AI agents on live production‑system tasks instead of static test suites. Builders can use it to measure how well their agents handle real‑world constraints like latency and error handling.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 7/10) - Anthropic updated the Claude Code command-line tool with support for expanded model defaults and 1-million token context options. This gives developers updated CLI tools for interacting with long-context Claude models directly from their terminal.
+- **[MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)** (arXiv cs.AI, 6/10) - The authors release a large dataset of natural‑language math problems with executable grading scripts, enabling automatic assessment of math reasoning. Developers can use it to train or evaluate models that need to solve symbolic problems.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 6/10) - The authors present SHARP, a multi‑agent pipeline that uses LLMs to price corporate bonds by adapting to liquidity and market volatility. The architecture demonstrates how to chain agents for complex financial reasoning, which can be adapted to other domain‑specific tasks.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind detailed a security oversight system that monitors AI agent actions in real time to prevent dangerous behavior. This provides valuable architectural guidance for developers building runtime guardrails for autonomous agents.
+
 ## 2026-12-24 14:33
 
 - **[Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)** (Hacker News, 6/10) - A practical evaluation compared model and system performance on complex tasks beyond standard static benchmark scores. It gives developers realistic insights on latency, cost, and accuracy tradeoffs when choosing models for production.
