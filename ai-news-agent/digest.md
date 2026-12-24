@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-24 05:31
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in the Azure Foundry 6.3 Astra preview. The low‑cost, fast model gives developers a cheaper option for high‑volume or latency‑sensitive AI workloads.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Claude Code 2.1.354 adds Claude Opus 5.6 and Claude Sonnet 5.6, both offering a 1‑million‑token context window and new per‑token pricing. The larger context lets developers build more complex prompts and the lower cost makes heavy usage cheaper.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early prototype of a security‑oversight agent that watches other AI agents in real time and flags unsafe actions. Builders can embed this guard‑rail to improve safety of autonomous systems.
+
 ## 2026-12-24 05:01
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in the Azure Foundry 6.3 Astra environment, currently in private preview for select customers. This gives developers early access to a fast, low‑cost language model that can be used for large‑scale or latency‑sensitive applications.
