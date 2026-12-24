@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-24 21:01
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) measures how AI agents perform on real‑world engineering tasks rather than static toy tests. Builders can use it to compare their agents against a realistic workload before deploying them.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The authors show that an 8‑billion‑parameter language model can plan tasks on its own instead of only acting as a low‑level executor. This means developers can build cheaper, self‑directed agents without always calling a larger, more expensive model for planning.
+- **[Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://arxiv.org/abs/2612.38033)** (arXiv cs.AI, 7/10) - A new technique filters the web page’s Document Object Model (DOM) so that large‑language‑model agents only see parts that change with user interaction. Web‑automation developers can use this to make agents faster and more accurate when navigating dynamic sites.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early version of a security‑oversight module that watches AI agents in real time and blocks unsafe actions. Developers can integrate this guard into their own agents to add an extra layer of safety without writing custom security code.
+
 ## 2026-12-24 20:31
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time and blocks unsafe actions. This tool gives developers a built‑in safety layer for autonomous systems, reducing the need to write custom monitoring code.
