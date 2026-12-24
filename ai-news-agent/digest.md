@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 11:32
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 8/10) - The Production Engineering Benchmark (PEB) evaluates AI agents on live production scenarios rather than static tests. You can use it to see how well your own agent handles real‑world failures and latency.
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft added the GPT‑Ada model to its Foundry platform, alongside the Astra model, making a fast, low‑cost language model available to select customers. Developers can now experiment with a cheaper model for prototypes and large‑scale workloads on Azure.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 7/10) - Claude Code version 2.1.354 added support for Claude Opus 5.6 and Sonnet 5.6 models featuring a 1-million token context window. Developers can now use these upgraded models as default options directly within their terminal workflows.
+- **[MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)** (arXiv cs.AI, 6/10) - MathStack‑DE releases a large set of math problems with automatically graded answers, allowing step‑by‑step evaluation of reasoning. It’s a handy benchmark for tutoring bots or math‑focused assistants.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 6/10) - The study tests whether an 8‑billion‑parameter model can plan tasks on its own instead of just executing commands from larger models. If successful, developers could run cheaper agents without relying on expensive big models.
+
 ## 2026-12-24 11:03
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Claude Code version 2.1.354 added support for Claude Opus 5.6 and Sonnet 5.6 models featuring 1M token context windows. Developers gain access to updated model defaults and larger context capacities directly inside their coding terminal.
