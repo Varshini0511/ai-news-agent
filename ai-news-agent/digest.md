@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-24 18:01
+
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Claude’s API now defaults to new Opus 5.6 (1 million token context, $4 per million tokens) and Sonnet 5.6 (same context, $2 per million tokens). The larger context windows and lower prices let developers build more complex prompts without extra cost.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The paper introduces the Production Engineering Benchmark (PEB), which evaluates AI agents on live production tasks rather than static, frozen tests. It gives engineers a practical way to measure whether an agent will work reliably in real‑world systems.
+- **[MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)** (arXiv cs.AI, 6/10) - A new math dataset called MathStack‑DE provides automatically graded problems with random parameters, creating many variations of each question. Developers can use it to test a model's math solving ability in a realistic, repeatable manner.
+- **[From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models](https://arxiv.org/abs/2612.37882)** (arXiv cs.AI, 6/10) - Researchers show that large language models still stumble on multi‑step reasoning problems, even after succeeding on math competition benchmarks. This highlights gaps that developers should test for when using models for complex problem solving.
+
 ## 2026-12-24 17:31
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Anthropic upgraded its Claude Opus and Sonnet models to version 5.6, offering 1 million‑token context windows and publishing new pricing. The larger context lets developers build longer chats or more detailed code analysis without hitting limits.
