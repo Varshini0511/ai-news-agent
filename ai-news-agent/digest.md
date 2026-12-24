@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-24 05:01
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft announced that OpenAI’s GPT‑Ada model is now available in the Azure Foundry 6.3 Astra environment, currently in private preview for select customers. This gives developers early access to a fast, low‑cost language model that can be used for large‑scale or latency‑sensitive applications.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Anthropic updated Claude with Opus 5.6 and Sonnet 5.6 models, each supporting up to 1 million tokens of context and new pricing tiers. The larger context window lets developers write longer prompts and keep more conversation history without chopping text.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released a prototype security‑oversight agent that monitors other AI agents in real time and can stop unsafe actions. Builders can use the same idea to add a safety layer around autonomous agents they deploy.
+- **[Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)** (Hacker News, 6/10) - An article compares two lightweight sandbox technologies, Firecracker and GVisor, for isolating AI agents. Knowing the performance and security trade‑offs helps developers pick the right sandbox when building safe, multi‑agent systems.
+
 ## 2026-12-24 04:35
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - OpenAI’s GPT‑Ada model is now available in Azure Foundry’s Astra 6.3 private preview, giving customers a fast, low‑cost LLM via Azure. Builders can use it for cheap inference or latency‑sensitive workloads.
