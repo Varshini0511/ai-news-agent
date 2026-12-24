@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-24 23:40
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) introduces a set of live‑system tests for evaluating AI agents that operate in real production environments. Builders can use it to measure how robust their agents are before deployment.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - SHARP is a multi‑agent pipeline that automatically adjusts its reasoning steps to price corporate bonds based on market liquidity and volatility. It serves as a concrete example of building a specialized financial agent that other developers can adapt.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind released an early version of a built‑in security‑oversight agent that monitors other AI agents in real time and blocks unsafe actions. Developers can embed this guard into their pipelines to catch dangerous behavior without writing custom checks.
+- **[MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)** (arXiv cs.AI, 6/10) - MathStack‑DE is a new dataset that pairs natural‑language math problems with automatically generated answer checks that can be executed by a program. It provides a ready‑made source for training or testing math‑reasoning AI.
+
 ## 2026-12-24 23:31
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - A new benchmark called Production Engineering Benchmark tests AI agents on live production-like tasks instead of static tests. It lets engineers measure how well agents will work in real systems before deployment.
