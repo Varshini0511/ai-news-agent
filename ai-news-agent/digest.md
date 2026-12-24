@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-24 10:05
+
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Anthropic released updated versions of its Claude Opus and Claude Sonnet models (5.6) with a 1 million‑token context window and new pricing of $4 per million tokens for Opus and $2 per million for Sonnet. The larger context lets developers handle longer inputs or more detailed retrieval‑augmented generation, and the lower per‑token cost reduces the expense of building AI‑driven applications.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) was introduced to test AI agents on live production‑like environments instead of static datasets. It gives developers a realistic way to measure how well their agents will perform in real systems.
+- **[MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)** (arXiv cs.AI, 6/10) - The MathStack‑DE dataset provides math problems with randomly generated parameters and an executable grader for each answer. It can be used to benchmark or train models that need reliable math reasoning.
+- **[From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models](https://arxiv.org/abs/2612.37882)** (arXiv cs.AI, 6/10) - A study compares large language model performance on math Olympiad problems versus everyday word problems, exposing gaps in multi‑step reasoning. The findings help engineers focus on training data or prompting strategies for better logical flow.
+
 ## 2026-12-24 09:33
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry platform for a private preview of select customers. This gives Azure developers early access to a fast, low‑cost model for building large‑scale or real‑time AI services.
