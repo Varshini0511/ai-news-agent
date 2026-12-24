@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-24 12:03
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - OpenAI’s GPT‑Ada model is now available in Microsoft’s Foundry platform for a limited set of customers. This gives Azure developers access to a fast, low‑cost model for prototyping and production workloads.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Anthropic updated Claude Code to version 2.1.354, introducing Claude Opus 5.6 and Sonnet 5.6 models with a 1 million token context window. This lets developers process significantly larger codebases and longer prompt contexts directly within their command line.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - Researchers introduced the Production Engineering Benchmark to evaluate autonomous AI agents on live, changing software engineering environments. This gives builders a realistic testing framework to accurately measure how AI agents handle real-world operational and coding tasks.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 7/10) - CameraView 9.0 for .NET MAUI adds built‑in QR‑code scanning, photo resizing, and live‑filter effects. .NET developers can now add these camera features without writing custom native code.
+- **[Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)** (Hacker News, 6/10) - A practical study compared performance trade-offs between Neon and Anthropic's Claude Opus models using non-standard real-world workloads. This gives developers empirical data to choose the right language model for specific production tasks beyond static benchmarks.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 6/10) - The authors test whether an 8‑billion‑parameter model can plan tasks on its own instead of only calling tools. The results suggest small models can act as lightweight planners in edge deployments.
+- **[Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://arxiv.org/abs/2612.38033)** (arXiv cs.AI, 6/10) - A new technique filters DOM elements based on how interactive they are, improving web‑agent performance compared to using full page snapshots. It helps developers build faster LLM‑driven browsers or assistants.
+
 ## 2026-12-24 11:32
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 8/10) - The Production Engineering Benchmark (PEB) evaluates AI agents on live production scenarios rather than static tests. You can use it to see how well your own agent handles real‑world failures and latency.
