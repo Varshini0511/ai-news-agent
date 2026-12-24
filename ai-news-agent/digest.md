@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-24 07:01
+
+- **[Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)** (Hacker News, 9/10) - Neutrino‑2 is a new 26 billion‑parameter language model that runs in just 4.8 GB of RAM, allowing inference on a single consumer‑grade GPU. Developers can now run a strong model locally without needing expensive multi‑GPU servers.
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft Azure announced that OpenAI’s GPT‑Ada model is now available in the Foundry platform in private preview. Engineers can try a faster, cheaper model for prototypes and large‑scale workloads.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 8/10) - SHARP is a multi‑agent LLM pipeline that prices corporate bonds by adapting to liquidity and market volatility. It provides a practical example of building a financial decision‑making agent that can be adapted to other domains.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Claude Code 2.1.354 adds new Claude Opus 5.6 and Claude Sonnet 5.6 models with a 1 million token context window and updated pricing. The larger context helps developers work with bigger codebases using the AI assistant.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) grades AI agents on live production‑system tasks rather than static tests. It gives builders a realistic way to measure how well an agent will perform in real‑world services.
+- **[From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models](https://arxiv.org/abs/2612.37882)** (arXiv cs.AI, 6/10) - A new study shows large language models still miss reasoning steps on multi‑constraint word problems despite high benchmark scores. The findings point out where additional prompting or tool use is needed for reliable reasoning.
+
 ## 2026-12-24 06:31
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Claude’s latest release adds Opus 5.6 and Sonnet 5.6 models with 1 million‑token context and new pricing ($4/$20 per M tokens for Opus, $2/$10 for Sonnet). Larger context enables longer conversations and the clear pricing helps developers budget API usage.
