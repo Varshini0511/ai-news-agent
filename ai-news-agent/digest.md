@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 16:31
+
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Claude added Opus 5.6 and Sonnet 5.6 models with a 1 million‑token context window and updated pricing (Opus $4 per M tokens, Sonnet $2 per M). The larger context lets developers handle much longer texts in a single request, and the clear pricing aids budgeting.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) evaluates AI agents by running them on real‑world production systems instead of static tests. Builders can use this benchmark to see how their agents handle live workloads and reliability challenges.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - The SHARP paper introduces a multi‑agent LLM pipeline that adjusts its reasoning based on a bond’s liquidity and current market volatility. This shows a practical way to build domain‑specific financial agents that can handle noisy, fast‑moving data.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The study demonstrates that an 8 billion‑parameter language model can act as the planner in autonomous agents, reducing the need for larger, more expensive models. This enables cheaper, faster agents that run on modest hardware.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind announced a built‑in security oversight agent that watches other AI agents in real time and flags risky actions. This gives developers an extra safety monitor that can intervene before harmful behavior occurs.
+
 ## 2026-12-24 16:01
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Claude Code 2.1.354 adds two new Claude models—Opus 5.6 and Sonnet 5.6—with a 1 million token context window and updated pricing. The larger context helps developers build more extensive prompts for coding assistance without extra chunking.
