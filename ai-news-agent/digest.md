@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-24 07:32
+
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft’s Azure Foundry now offers OpenAI’s GPT‑Ada model as part of the 6.3 Astra preview for select customers. Developers can experiment with a faster, cheaper model for inference directly through Azure’s AI platform.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - Researchers introduced the Production Engineering Benchmark (PEB) to evaluate AI agents in live environments rather than static test suites. This helps developers building autonomous coding and DevOps agents measure model performance against real-world systems.
+- **[Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits](https://arxiv.org/abs/2612.37982)** (arXiv cs.AI, 7/10) - Researchers introduce a method to edit a graph that represents an agent’s working memory, making the agent’s memory reduction steps transparent and controllable. Builders of autonomous agents can use this to debug and fine‑tune memory usage without losing performance.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The study shows that an 8‑billion‑parameter language model can perform high‑level planning for autonomous tasks, not just act as a low‑level executor. This suggests developers can run cheaper models for full agent control, reducing cloud costs.
+- **[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)** (.NET Blog, 6/10) - The .NET MAUI CameraView library version 9 adds QR‑code scanning, image resizing, and live filter effects for the camera preview. Mobile developers can now add these features without writing custom image‑processing code.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind released an early prototype of a security‑oversight agent that watches other AI agents in real time and blocks unsafe actions. This could become a plug‑in for developers who need an extra safety layer around autonomous systems.
+
 ## 2026-12-24 07:01
 
 - **[Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)** (Hacker News, 9/10) - Neutrino‑2 is a new 26 billion‑parameter language model that runs in just 4.8 GB of RAM, allowing inference on a single consumer‑grade GPU. Developers can now run a strong model locally without needing expensive multi‑GPU servers.
