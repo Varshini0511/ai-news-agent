@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-24 22:31
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - Google DeepMind announced an internal security‑oversight agent that watches other AI agents in real time for risky behavior. Teams can use this as a template to add continuous safety checks to their own agents.
+- **[Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](https://arxiv.org/abs/2612.38007)** (arXiv cs.AI, 7/10) - Researchers introduced a three‑level framework for checking where errors occur in multi‑agent production pipelines. It helps developers pinpoint whether mistakes come from the agents, the data they use, or the surrounding system, making debugging easier.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The paper shows that an 8‑billion‑parameter language model can plan its own actions instead of relying on a larger model. This means you can build cheaper autonomous agents that still handle complex tasks.
+- **[Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://arxiv.org/abs/2612.38033)** (arXiv cs.AI, 7/10) - The authors created a method that lets web‑based LLM agents understand interactive page elements by filtering the DOM rather than using static screenshots. Builders can make agents that navigate sites more reliably and with less visual noise.
+
 ## 2026-12-24 22:01
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 8/10) - The Production Engineering Benchmark (PEB) was introduced to test AI agents on real‑world production tasks instead of static datasets. It gives engineers a way to measure whether their agents can handle live system interactions before deployment.
