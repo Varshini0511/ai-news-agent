@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 19:03
+
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Claude released new Opus 5.6 and Sonnet 5.6 models with a 1‑million token context window and updated pricing. The larger context lets developers feed much longer code or documents to the model, enabling more complex reasoning and fewer API calls.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind announced an early version of a security‑monitoring component that watches AI agents in real time for risky actions. Integrating this can help developers add a safety guardrail without building their own monitoring system.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) paper introduces a suite of tests that run AI agents on real‑world production workloads. Builders can use it to measure how well their agents perform under live conditions.
+- **[Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits](https://arxiv.org/abs/2612.37982)** (arXiv cs.AI, 7/10) - The Glass‑Box Your Compaction paper introduces a method to visualize and edit the memory graph that agents use to compress conversation history. It gives engineers a way to control agent memory size without hurting task success.
+- **[Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](https://arxiv.org/abs/2612.38007)** (arXiv cs.AI, 7/10) - A new research paper proposes a three‑level framework for checking where mistakes happen in multi‑agent systems that operate in real‑world settings. It helps developers pinpoint and fix errors in complex agent pipelines, improving reliability.
+
 ## 2026-12-24 19:02
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The new Production Engineering Benchmark (PEB) evaluates AI agents on live production‑grade tasks instead of static test sets. Builders can use PEB to measure how well their agents handle real‑world reliability and performance constraints.
