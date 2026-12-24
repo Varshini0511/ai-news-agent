@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-24 08:32
+
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Anthropic announced Claude Code version 2.1.354, adding two new models: Claude Opus 5.6 and Claude Sonnet 5.6, each supporting up to 1 million tokens of context. The larger context lets developers work with longer codebases or documents in a single request, and the pricing tiers are clearly listed.
+- **[v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)** (OpenAI Agents SDK, 7/10) - OpenAI released version 0.30.0 of its Agents SDK, adding the ability to set the format of the first user input and to feed additional input while an agent is waiting for a hand‑off. These changes make it easier to build reliable multi‑step agents that can pause, resume, and enforce safety rules without extra code.
+
 ## 2026-12-24 08:02
 
 - **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 9/10) - Microsoft’s Azure Foundry private preview now offers OpenAI’s GPT‑Ada model alongside the Astra 6.3 model. Builders can access a fast, low‑cost model for tasks that need many queries, expanding options for cloud‑based AI services.
