@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-24 14:33
+
+- **[Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)** (Hacker News, 6/10) - A practical evaluation compared model and system performance on complex tasks beyond standard static benchmark scores. It gives developers realistic insights on latency, cost, and accuracy tradeoffs when choosing models for production.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 6/10) - A paper introduced the Production Engineering Benchmark to evaluate AI coding agents on live production environments instead of frozen test suites. It provides developers building software agents with a realistic framework for testing dynamic deployment tasks.
+
 ## 2026-12-24 14:02
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Claude Code released version 2.1.354, setting Claude Opus 5.6 and Sonnet 5.6 with 1-million-token context windows as the new default models. Developers get immediate access to larger context windows and updated model pricing for complex coding and agent workflows.
