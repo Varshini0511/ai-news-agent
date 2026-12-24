@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-24 17:01
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an internal security‑oversight agent that watches other AI agents in real time and flags risky actions. Teams building autonomous agents can plug this in to get automatic safety monitoring without writing their own checks.
+- **[Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](https://arxiv.org/abs/2612.38007)** (arXiv cs.AI, 7/10) - The paper proposes a three‑level framework for checking where mistakes happen in multi‑agent pipelines that operate under uncertainty, such as medical triage or security alerts. Builders can use this checklist to locate and fix errors in their own agent workflows before they reach users.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - Researchers show that an 8 billion‑parameter language model can act as the planner in an autonomous system instead of relying on a larger model for all decisions. This means cheaper models can run more of the reasoning work, reducing cost for production agents.
+- **[rust-v0.181.0-alpha.18](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version rust‑0.181.0‑alpha.18, which improves code suggestions and error detection for the Rust programming language. Rust developers can now get more accurate AI‑generated snippets and faster compile‑time fixes.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 6/10) - The Production Engineering Benchmark (PEB) evaluates AI agents on real‑world production tasks instead of static tests. Builders can use it to measure how well their agents handle live system interactions.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 6/10) - Claude Code 2.1.354 adds two new Claude models (Opus 5.6 and Sonnet 5.6) that support up to 1 million tokens of context and have updated pricing. Larger context windows let developers ask the assistant to consider whole files or long logs in one request.
+
 ## 2026-12-24 16:31
 
 - **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 9/10) - Claude added Opus 5.6 and Sonnet 5.6 models with a 1 million‑token context window and updated pricing (Opus $4 per M tokens, Sonnet $2 per M). The larger context lets developers handle much longer texts in a single request, and the clear pricing aids budgeting.
