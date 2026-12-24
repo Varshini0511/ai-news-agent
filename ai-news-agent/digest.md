@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 19:02
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The new Production Engineering Benchmark (PEB) evaluates AI agents on live production‑grade tasks instead of static test sets. Builders can use PEB to measure how well their agents handle real‑world reliability and performance constraints.
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 7/10) - Anthropic updated the Claude Code command-line tool to support Opus 5.6 and Sonnet 5.6, bringing 1-million-token context windows to terminal workflows. This allows developers to pass significantly larger codebases and documentation sets directly into automated coding tasks.
+- **[The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs](https://arxiv.org/abs/2612.37840)** (arXiv cs.AI, 6/10) - A paper called “The Narrative Supply Chain” outlines a framework for tracing safety evidence across model training, distillation, and deployment stages. The checklist helps engineers keep safety guarantees consistent as models evolve in production.
+- **[MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)** (arXiv cs.AI, 6/10) - The MathStack‑DE corpus provides a large set of natural‑language math problems with automatically generated variants and executable grading scripts. Developers can use it to train or benchmark models that need to solve or check math questions programmatically.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind published an assessment of a dedicated runtime security oversight agent designed to intercept unsafe tool calls made by autonomous systems. It offers a practical architecture pattern for developers building real-time guardrails around agent execution.
+
 ## 2026-12-24 18:31
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - Google DeepMind released an early version of a security‑oversight agent that watches AI actions in real time and blocks unsafe behavior. This provides developers with a built‑in safety layer for any agent they deploy.
