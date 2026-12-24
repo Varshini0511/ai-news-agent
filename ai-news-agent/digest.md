@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-24 23:31
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - A new benchmark called Production Engineering Benchmark tests AI agents on live production-like tasks instead of static tests. It lets engineers measure how well agents will work in real systems before deployment.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - Presents SHARP, a multi‑agent pipeline that adapts to bond liquidity and market volatility to price corporate bonds. Shows a practical example of chaining agents for complex financial calculations.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The paper shows that an 8‑billion‑parameter language model can act as the planner in an autonomous agent, not just a tool‑executor. This suggests you can run cheaper, smaller agents without relying on large, costly models for high‑level decision making.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind unveiled an early‑stage security‑oversight agent that watches other AI agents in real time and flags unsafe actions. It gives developers a built‑in safety layer that can automatically stop or alert on risky behavior.
+
 ## 2026-12-24 23:01
 
 - **[Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://arxiv.org/abs/2612.38033)** (arXiv cs.AI, 8/10) - A new technique filters web page elements based on how interactive they are, improving safety and relevance for language‑model web agents compared to raw HTML snapshots. Developers building web‑automation bots can achieve more reliable navigation and actions.
