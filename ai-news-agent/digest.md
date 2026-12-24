@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 21:31
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) introduces a set of tests that evaluate AI agents on live system tasks such as scaling, logging, and error handling. It gives engineers a realistic way to measure how well their agents will perform in production environments.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - SHARP is a multi‑agent pipeline that prices corporate bonds by assigning specialized agents to handle liquidity assessment and market volatility. The architecture serves as a concrete example of building domain‑specific AI agents that coordinate via structured messages.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The authors show that an 8‑billion‑parameter language model can plan tasks on its own, not just run tools, reducing reliance on larger models. This means you can build cheaper autonomous agents that still handle complex jobs.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind built an agent that watches other AI agents in real time and stops unsafe actions before they happen. You can use this as a safety layer for any autonomous system you deploy.
+- **[rust-v0.181.0-alpha.19](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19)** (OpenAI Codex releases, 6/10) - OpenAI’s Codex rust library got an alpha update with new syntax support and bug fixes. It lets you generate and edit Rust code more accurately from the API.
+
 ## 2026-12-24 21:01
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) measures how AI agents perform on real‑world engineering tasks rather than static toy tests. Builders can use it to compare their agents against a realistic workload before deploying them.
