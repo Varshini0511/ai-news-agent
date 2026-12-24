@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 20:31
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time and blocks unsafe actions. This tool gives developers a built‑in safety layer for autonomous systems, reducing the need to write custom monitoring code.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - A new benchmark called Production Engineering Benchmark (PEB) measures how AI agents perform on live production tasks instead of static tests. It gives engineers a way to evaluate agent reliability in real‑world systems.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The study shows that an 8 billion‑parameter language model can act as the planner in an autonomous system, not just a low‑level executor. This means developers can build cheaper, fully‑autonomous agents without relying on large, expensive models for every decision.
+- **[Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://arxiv.org/abs/2612.38033)** (arXiv cs.AI, 7/10) - A new technique lets web‑agent bots filter DOM elements based on how interactive they are, improving the relevance of the UI data they process. Builders of browser‑based assistants can achieve higher success rates with less noisy input.
+- **[T3 Code Nightly 0.1.18-nightly.20261224.6746 (75f4e27f75b6)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261224.6746)** (T3 Code releases, 7/10) - T3 Code Nightly 0.1.18 adds native GitHub Copilot integration with conversation controls, custom agents, and a usage dashboard that shows token consumption and costs. This lets .NET and Azure developers experiment with AI‑powered coding assistance while keeping an eye on spend.
+
 ## 2026-12-24 20:02
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a real‑time security oversight agent that watches other AI agents and blocks unsafe actions as they happen. Developers can add this safety monitor to their own agents without building a custom oversight system.
