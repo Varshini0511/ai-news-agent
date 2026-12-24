@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 01:01
+
+- **[CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)** (arXiv cs.AI, 8/10) - Researchers released CoPack‑Agents, a set of methods that reclaim unused memory and schedule key‑value storage to let dozens of AI agents share a single low‑memory machine. This helps developers build large multi‑agent systems on cheap hardware or edge devices.
+- **[GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/)** (Microsoft AI / Azure, 8/10) - Microsoft Azure’s Foundry service now offers OpenAI’s GPT‑Ada model as part of the 6.3 Astra preview for select customers. Developers can call a fast, low‑cost model through Azure’s API to add text generation or classification to their apps.
+- **[Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/)** (Simon Willison, 7/10) - Datasette Edit launched as a web‑based tool that lets you create, modify, and clean SQLite database files directly in the browser using WebAssembly. It lets developers quickly edit small data sets without installing any software, which speeds up prototyping and debugging of data‑driven apps.
+- **[HERMES: A Pre-trained Foundation Model for Intraday Forecasting](https://arxiv.org/abs/2612.35709)** (arXiv cs.AI, 7/10) - The HERMES model was introduced as a pre‑trained foundation model that predicts one‑minute‑interval market volatility and trading volume. Builders of financial tools can fine‑tune or use it out‑of‑the‑box to add real‑time risk signals without training a model from scratch.
+- **[FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728)** (arXiv cs.AI, 6/10) - FinMAS is a study that shows how financial AI agents that read untrusted data can be tricked into harmful actions through indirect prompt injection. Knowing these weaknesses lets engineers design safer pipelines and add validation when building multi‑agent finance applications.
+
 ## 2026-12-24 00:31
 
 - **[DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving](https://arxiv.org/abs/2612.35756)** (arXiv cs.AI, 8/10) - The authors propose DemandKV, a sparse attention technique that stores only the most needed key‑value pairs and moves older ones to slower memory. This reduces GPU memory pressure and speeds up long‑conversation AI services.
