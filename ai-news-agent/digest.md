@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 23:01
+
+- **[Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://arxiv.org/abs/2612.38033)** (arXiv cs.AI, 8/10) - A new technique filters web page elements based on how interactive they are, improving safety and relevance for language‑model web agents compared to raw HTML snapshots. Developers building web‑automation bots can achieve more reliable navigation and actions.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - Google DeepMind released an internal security‑oversight agent that watches other AI agents in real time and can block unsafe actions. Developers can adopt similar oversight to protect their own agents from harmful behavior.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - Researchers released the Production Engineering Benchmark, a suite of tests that measure how well AI agents perform in real‑world production environments instead of static labs. Builders can use it to compare their agents and find gaps before deploying them in live systems.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - SHARP is a multi‑agent pipeline that prices corporate bonds by letting each agent specialize in liquidity or market volatility and then combining their answers. The framework shows how to break a complex financial task into smaller AI components, which can be adapted to other domains.
+- **[rust-v0.181.0-alpha.20](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20)** (OpenAI Codex releases, 7/10) - OpenAI Codex’s rust‑v0.181.0‑alpha.20 release adds better type inference and async support for the Rust language. Rust developers can now get more accurate code generation from Codex.
+
 ## 2026-12-24 22:31
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - Google DeepMind announced an internal security‑oversight agent that watches other AI agents in real time for risky behavior. Teams can use this as a template to add continuous safety checks to their own agents.
