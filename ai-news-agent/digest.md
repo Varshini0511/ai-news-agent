@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-24 11:03
+
+- **[v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)** (Claude Code releases, 8/10) - Claude Code version 2.1.354 added support for Claude Opus 5.6 and Sonnet 5.6 models featuring 1M token context windows. Developers gain access to updated model defaults and larger context capacities directly inside their coding terminal.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - A research paper introduced the Production Engineering Benchmark (PEB) to evaluate AI software agents on live, non-static environments. This provides a realistic framework for developers to measure how reliably autonomous agents perform complex maintenance tasks on production systems.
+- **[Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)** (Hacker News, 6/10) - An empirical study compared practical operational performance between models, measuring real-world behavior beyond standard static benchmarks. This helps developers select the right Large Language Model (LLM) based on latency, cost, and functional trade-offs.
+- **[Ugly (But Fast) Dot Product](https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html)** (Hacker News, 6/10) - An engineering post breaks down low-level performance optimizations for computing vector dot products. Highly efficient vector math is essential for building fast local embedding searches and custom tensor operations.
+- **[From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models](https://arxiv.org/abs/2612.37882)** (arXiv cs.AI, 6/10) - A study shows that high-performing LLMs often fail on multi-constraint real-world logic problems despite succeeding on formal competition math. This highlights specific reasoning gaps developers must account for when building agents that execute multi-step logic.
+
 ## 2026-12-24 10:33
 
 - **[New offer: Google Gemini for students](https://gemini.google/students/)** (Google Gemini for students, 8/10) - Google is offering a free 1-year Google AI Pro plan featuring 4x higher usage limits in Gemini, 5 TB of storage, Gemini Spark, and Gemini Omni. Eligible U.S. college students ages 18 and older can claim the offer until December 31, 2026.
