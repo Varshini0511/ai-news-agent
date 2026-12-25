@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-25 11:43
+
+- **[How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)** (Simon Willison, 6/10) - Developer Simon Willison shared his step-by-step workflow for building and publishing Datasette plugins using Anthropic's Claude Code command-line tool. It offers software engineers a practical template for combining AI coding agents with automated testing and publishing pipelines.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - Researchers released BV-SALA, an open-core software development kit (SDK) and gateway designed to measure and verify token cost optimizations in Large Language Model applications. It gives developers an accounting framework to audit and benchmark cost-saving strategies in production LLM pipelines.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - A paper introduced GRAM, a graph-aware retrieval method designed to improve Retrieval-Augmented Generation (RAG) over knowledge graphs. It helps developers building Graph RAG applications achieve more accurate context retrieval by accounting for graph topology and relationship types.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind detailed an early evaluation of a security oversight agent built to monitor and intervene on autonomous AI agent execution in real time. This offers useful architectural ideas for developers designing runtime safety guardrails for autonomous workflows.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated the Claude Code command-line tool to improve automated command safety checks when running Git Bash on Windows. This prevents the tool from blindly executing targeted file deletion commands when running in auto mode.
+
 ## 2026-12-25 11:32
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind published an evaluation of a secondary security agent designed to monitor and intercept actions from primary AI agents in real time. This architecture gives developers a practical reference pattern for building safety guardrails around autonomous, tool-using agents.
