@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 08:02
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that tracks how much money a large language model application saves by applying known optimization tricks and logs the counterfactual cost. Developers can plug it into their services to prove cost‑efficiency to stakeholders and avoid unexpected bills.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind shared an evaluation of a real-time security oversight agent built to monitor and block dangerous actions taken by autonomous AI agents. This gives developers building automated agentic systems practical patterns for implementing real-time security guardrails over tool execution.
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 6/10) - The paper presents a reproducible workflow for training tiny (under 100 million parameters) decoder‑only language models for medical question answering, using synthetic data and open‑source tools. Builders can follow the steps to create low‑cost, domain‑specific models without needing huge compute budgets.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - GRAM adds graph‑aware signals to multimodal retrieval, letting a system choose the right type of evidence (text, image, etc.) based on the relationship in a knowledge graph. This improves retrieval‑augmented generation pipelines that need precise, context‑aware information.
+
 ## 2026-12-25 07:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑source SDK that logs how an LLM application is used, calculates the cost of each request, and shows potential savings from optimizations. Teams can measure and improve the economics of their AI services more reliably.
