@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 12:01
+
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 8/10) - QuickGameBench is a new benchmark of 20 short browser games that require an AI to see, think and act within real‑time limits. It lets you measure how fast and reliable your interactive agents are in live settings.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that records how much money a large language model application saves by applying optimizations. Developers can plug it in to measure cost impact of prompts, caching, or model changes.
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937)** (arXiv cs.AI, 7/10) - A new framework automatically generates red‑team attacks from a safety policy and evaluates large language models against them. It gives developers a repeatable way to test model robustness and policy compliance.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an internal agent that monitors other AI agents in real time for security‑related behavior. Using a similar oversight component can make your deployed agents safer and easier to audit.
+
 ## 2026-12-25 11:43
 
 - **[How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)** (Simon Willison, 6/10) - Developer Simon Willison shared his step-by-step workflow for building and publishing Datasette plugins using Anthropic's Claude Code command-line tool. It offers software engineers a practical template for combining AI coding agents with automated testing and publishing pipelines.
