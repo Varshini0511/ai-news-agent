@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 06:02
+
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - The Iris Safety Evaluations dataset of 1,500 human‑written conversations was released to test if models refuse harmful requests while answering safe ones. Builders can use it to check the safety of their own chat or assistant systems.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench is a new benchmark that runs AI agents in 20 short browser games without pausing the environment. It lets developers measure real‑time decision speed and robustness for agents that must act continuously.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - Researchers released BV-SALA, an open-core software development kit (SDK) and API gateway designed to measure and verify cost savings in LLM applications. It helps developers accurately track runtime API expenses and benchmark optimization techniques like prompt caching.
+
 ## 2026-12-25 05:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core software kit that tracks how much money a LLM‑based app saves by comparing against a baseline and logs usage. Developers can plug it into their services to prove cost savings and avoid unexpected bills.
