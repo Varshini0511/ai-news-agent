@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 21:02
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - The BV‑SALA open‑core SDK adds tools to measure and verify how much money a large language model (LLM) application saves compared to a baseline. This helps engineers see real cost impact and make smarter optimization choices.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - The GRAM paper introduces a new way to retrieve multimodal information that takes a knowledge‑graph’s relationships and local structure into account. Builders can get more accurate context when combining text, images, or other data with graph knowledge.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 6/10) - GeoTENET is a framework that lets geospatial agents plan, run, and then check their own steps to spot when a tool call succeeded but the answer is still wrong. It gives developers a recipe for debugging location‑aware AI agents.
+
 ## 2026-12-25 20:31
 
 - **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench measures how AI agents perform in real‑time browser games that run on a clock, instead of pausing for computation. This benchmark helps developers evaluate latency‑sensitive agents and compare speed‑accuracy trade‑offs.
