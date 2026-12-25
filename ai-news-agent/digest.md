@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 07:31
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑source SDK that logs how an LLM application is used, calculates the cost of each request, and shows potential savings from optimizations. Teams can measure and improve the economics of their AI services more reliably.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 7/10) - GRAM is a retrieval system that understands relationships in a knowledge graph and fetches the right multimodal evidence for a query. Building AI that answers questions with linked data becomes more accurate and context‑aware.
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937)** (arXiv cs.AI, 7/10) - The authors release a red‑team testing platform where you write safety policies and the system automatically generates attacks to probe a language model. Product teams can use it to evaluate how well their models follow the rules they set.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code v2.1.358 adds an auto‑mode that automatically detects dangerous delete commands (like ‘rm -rf *’) in Git Bash and blocks them. This reduces accidental data loss when using the coding assistant to write shell scripts.
+
 ## 2026-12-25 07:02
 
 - **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - Open‑sourced a set of 1,500 human‑written conversations that test whether a model refuses harmful requests while still answering safe ones. Builders can use the data to measure and improve the safety of their chatbots.
