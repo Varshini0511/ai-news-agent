@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-25 05:01
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released a prototype security‑oversight agent that watches other AI agents in real time and alerts when risky actions are detected. Builders can embed this guard to prevent autonomous agents from taking unsafe steps.
+
 ## 2026-12-25 04:31
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - A new benchmark called Production Engineering Benchmark tests AI agents on real‑world production tasks instead of static puzzles. Builders can use it to measure how reliably their agents will run in live systems.
