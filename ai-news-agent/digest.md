@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-25 17:32
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 adds an improved auto‑mode that can safely execute a dangerous "rm" command in Git Bash without prompting the user. This makes the AI coding assistant more reliable for developers who use command‑line tools.
+- **[The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)** (Hacker News, 6/10) - A new guide applies minimalist software architecture principles to building applications with Large Language Models (LLMs). It provides pragmatic design patterns for developers to prevent over-engineered prompt workflows and maintain code quality.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - Researchers released BV-SALA, an open-core software development kit (SDK) and gateway to track and verify cost savings in Large Language Model (LLM) applications. It helps developers audit and measure real-world cost reductions achieved via prompt caching and model routing.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - A paper introduced GRAM, a retrieval method that factors in graph structure and relationship types for knowledge-graph Retrieval-Augmented Generation (RAG). It helps developers improve RAG accuracy when searching over complex datasets combining text and images.
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 6/10) - Iris Safety Evaluations is a newly released dataset of 1,500 human‑written conversations for testing how well models refuse harmful requests while answering safe ones. Builders can use it to benchmark and improve their own refusal or content‑filtering systems.
+
 ## 2026-12-25 17:01
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑source SDK that records the cost of each LLM call and compares it to a baseline to prove savings from optimizations. Developers can integrate it to get transparent cost‑benefit data for prompt tuning, model switching, or caching.
