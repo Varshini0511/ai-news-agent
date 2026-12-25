@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 22:31
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA Savings Layer is an open‑core software development kit that logs how much money a large‑language‑model application saves compared to a baseline. It gives engineers a concrete way to measure and report cost reductions when optimizing prompts or model choices.
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 6/10) - The authors present a step‑by‑step workflow for training tiny (under 100 million parameters) language models to answer medical questions, using synthetic data and open tools. Builders who need a low‑cost, domain‑specific model can follow the recipe to create their own.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code v2.1.358 adds an auto‑mode improvement that automatically checks dangerous git‑bash commands like ‘rm -rf *’ before execution instead of asking the user. This reduces accidental deletions and speeds up code‑assistant workflows for developers.
+- **[T3 Code Nightly 0.1.18-nightly.20261225.6800 (33e961a7f2d9)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261225.6800)** (T3 Code releases, 6/10) - T3 Code Nightly 0.1.18 adds the ability to keep agents running in the system tray and to close the desktop window without stopping them, plus a beta fast worktree checkout that prepares new code branches while you type. These features make it easier to develop and manage long‑running AI agents on Windows and Linux.
+
 ## 2026-12-25 22:01
 
 - **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 7/10) - A new community‑driven platform called Inference Cooperative launched, allowing developers to share GPU resources for running large language model inference at little or no cost. This lets engineers test and deploy big models without buying expensive hardware, speeding up prototyping and reducing cloud bills.
