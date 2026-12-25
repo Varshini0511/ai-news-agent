@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 06:31
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind introduced a built‑in security oversight agent that watches other AI agents in real time and blocks unsafe actions. This tool can be added to your own agents to provide an extra safety layer without extra coding.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core software kit that adds cost‑tracking and optimization hooks to any LLM‑based app, letting developers see the exact spend and savings from techniques like caching. This helps keep AI services affordable and transparent.
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - OpenAI released Iris Safety Evaluations, a set of 1,500 human‑written English conversations that test whether a model correctly refuses harmful requests while still answering safe ones. Developers can use this data to check and improve the safety behavior of their own models.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench is a new benchmark that runs 20 short browser games in real time, measuring how quickly AI agents can see, think, and act. It lets developers compare the latency and performance of agents intended for interactive applications.
+
 ## 2026-12-25 06:02
 
 - **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - The Iris Safety Evaluations dataset of 1,500 human‑written conversations was released to test if models refuse harmful requests while answering safe ones. Builders can use it to check the safety of their own chat or assistant systems.
