@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 11:32
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - Google DeepMind published an evaluation of a secondary security agent designed to monitor and intercept actions from primary AI agents in real time. This architecture gives developers a practical reference pattern for building safety guardrails around autonomous, tool-using agents.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - The authors introduced BV-SALA, an open-core software development kit (SDK) and API gateway designed to measure and verify cost savings in Large Language Model (LLM) applications. It provides software engineers with an auditable way to track token usage reductions and counterfactual cost baselines in production.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - This paper presents GRAM, a multimodal retrieval technique that incorporates graph topology and edge relationship signals into Retrieval-Augmented Generation (RAG) systems. It helps developers improve context retrieval accuracy when building RAG pipelines over complex knowledge graphs with text and images.
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 6/10) - Researchers open-sourced Iris Safety Evaluations, a benchmark containing 1,500 human-written conversations evaluating model safety and false refusal rates across 15 harm categories. Developers can use this dataset to benchmark whether custom LLM setups correctly refuse unsafe requests while still fulfilling benign prompts.
+
 ## 2026-12-25 11:02
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core software development kit that records how much money a large language model application saves compared to a baseline, integrating known optimization tricks and usage accounting. Teams building cost‑sensitive AI services can plug it in to verify and report savings.
