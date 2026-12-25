@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-25 20:02
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 adds an auto‑mode that automatically checks dangerous delete commands like ‘rm -rf *’ when the target path isn’t explicitly written. This reduces accidental file deletion for developers using the coding assistant.
+- **[Show HN: Rogue edits open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm)** (Hacker News, 6/10) - Rogue is a new tool for modifying the safety refusal behaviors of open-weight Large Language Models (LLMs) directly inside model parameters without relying on steering vectors. This gives developers fine-grained control when customizing open-source models for domain-specific tasks where default safety filters trigger falsely.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - BV-SALA is an open-source Software Development Kit (SDK) and API gateway designed to track, audit, and optimize Large Language Model (LLM) application costs. It provides developers with a structured framework to verify real-world savings when implementing optimization methods like prompt caching or model routing.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - A new paper introduces GRAM, a method that retrieves multimodal information from knowledge graphs by considering the relation type and local graph structure. This helps developers build generation systems that can pull more relevant images, text, or audio based on how facts are linked.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 6/10) - Researchers released GeoTENET, a framework where a geospatial AI agent first creates a plan, executes it, then checks its own work against the intended question. It makes it easier to detect when a map‑based tool call succeeds but still answers the wrong query.
+
 ## 2026-12-25 19:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - The toolkit also includes ready‑made optimizations like caching and model quantisation, making it a practical way to lower cloud expenses.
