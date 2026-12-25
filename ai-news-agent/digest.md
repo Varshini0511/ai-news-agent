@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 03:01
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) measures how AI agents perform in live production environments rather than static tests. Builders can use it to see if their agents will work reliably in real systems.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The study shows that an 8‑billion‑parameter language model can act as the planner in an autonomous agent, not just a tool executor. This demonstrates a cheaper way to build fully functional agents without relying on large, expensive models.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 6/10) - SHARP is a multi‑agent pipeline that adapts its reasoning to bond liquidity and market volatility when pricing corporate bonds. It demonstrates how to structure agents for complex financial tasks.
+
 ## 2026-12-25 02:31
 
 - **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The study shows an 8‑billion‑parameter language model can act as the planner in an autonomous system, not just as a helper for larger models. This means developers can run cheaper agents that still manage their own tasks.
