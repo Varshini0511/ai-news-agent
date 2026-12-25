@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 17:01
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑source SDK that records the cost of each LLM call and compares it to a baseline to prove savings from optimizations. Developers can integrate it to get transparent cost‑benefit data for prompt tuning, model switching, or caching.
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 6/10) - Authors present a step‑by‑step workflow for building tiny (under 100 M parameters) language models aimed at medical question answering, using synthetic data generation. Engineers can follow it to train low‑cost, domain‑specific models without needing huge datasets.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - GRAM introduces a graph‑aware retrieval system that selects multimodal pieces of evidence based on relation type and local topology. This lets builders create more accurate knowledge‑augmented generators that respect how entities are linked.
+
 ## 2026-12-25 16:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that adds a cost‑accounting layer to LLM applications, measuring savings from optimizations like caching or quantisation. Developers can plug it into existing pipelines to prove and track how much money their AI services are saving.
