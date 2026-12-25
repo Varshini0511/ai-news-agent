@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-25 15:01
+
+- **[Series of failures caused measles epidemic, killed more than 1400 in Bangladesh](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)** (Hacker News, 8/10) - BV‑SALA is an open‑core SDK that tracks how much money you save when you apply LLM optimisation tricks, by comparing actual usage to a defined baseline. Developers can integrate it to prove cost reductions to stakeholders and avoid surprise bills.
+- **[France suspends online fine payments after ANSSI confirms compromise](https://hol.org/blog/france-antai-amendes-fine-payment-suspended)** (Hacker News, 7/10) - The paper presents a repeatable method for training tiny (under 100 million parameters) medical question‑answering models from synthetic data. It gives engineers a recipe to create cost‑effective, domain‑specific LLMs without large compute budgets.
+- **[A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)** (Hacker News, 7/10) - GRAM introduces a retrieval system that uses the structure of a knowledge graph to fetch the right multimodal (text‑image) evidence for a query. It helps agents pull more accurate context when generating answers that rely on graph data.
+- **[What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780)** (arXiv cs.AI, 7/10) - GeoTENET adds a three‑step loop—plan, execute, then revise based on evidence—to geospatial agents, catching errors where the tool runs correctly but the answer is wrong. This pattern can be copied for any agent that must verify its output against real‑world data.
+- **[Safe Automated Research](https://arxiv.org/abs/2612.39815)** (arXiv cs.AI, 7/10) - The framework lets you define safety policies, automatically generate attacks that try to break them, and score the results, all in one pipeline. Teams can use it to continuously test their LLMs for compliance without writing custom red‑team scripts.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 6/10) - QuickGameBench introduces a benchmark of 20 short browser games that measure how fast AI agents can see, think, and act in real time. It gives developers a practical way to test latency and decision‑making of interactive agents before deploying them to live applications.
+
 ## 2026-12-25 14:32
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - Researchers released BV-SALA, an open-core Software Development Kit (SDK) and API gateway designed to track and verify Large Language Model (LLM) operational costs. It provides developers with standard accounting tools to measure real savings from techniques like caching and model routing.
