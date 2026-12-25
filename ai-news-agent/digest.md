@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 01:31
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) evaluates AI agents by running them on live production services instead of static tests. This lets developers see how reliable their agents are in real‑world conditions and compare performance across setups.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - SHARP is a multi‑agent pipeline that prices corporate bonds by adapting to liquidity and market volatility. It demonstrates how to build hierarchical, decision‑making agents for complex financial calculations.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released a built‑in security‑oversight agent that watches other AI agents in real time and flags unsafe actions. This gives developers an extra safety layer that can be added without writing custom monitoring code.
+- **[MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)** (arXiv cs.AI, 6/10) - MathStack‑DE is a dataset of math problems that are generated with random numbers and automatically graded. It gives engineers a way to test and improve a model’s math reasoning on many varied examples.
+
 ## 2026-12-25 01:01
 
 - **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 8/10) - The paper shows that an 8‑billion‑parameter language model can act as the planner in an autonomous agent, not just a cheap executor. This means you can build cheaper, faster agents without relying on costly large‑model APIs.
