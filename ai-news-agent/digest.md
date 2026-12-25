@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 19:01
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA Savings Layer is an open‑core SDK that measures and verifies cost savings in LLM applications. Developers can plug it into their pipelines to track and reduce inference expenses.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 7/10) - The paper introduces GeoTENET, a system that lets an AI agent plan its steps, run them, and then check the results when working with maps and location data. This helps developers build agents that can tell whether a mistake came from a bad plan or from a mistake while executing it.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench is a benchmark that runs AI agents on 20 short web‑based games where the clock keeps ticking while the model thinks. It lets developers see how well their agents balance speed and decision quality in real‑time tasks.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 adds an automatic check that warns when a Git Bash command might delete files unintentionally, such as "rm -rf *" after changing directories. This reduces accidental data loss for programmers using the assistant.
+
 ## 2026-12-25 18:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - The authors released BV‑SALA, an open‑core software kit that tracks how much money large language model applications save by applying optimization tricks. It lets developers measure the cost of a model call, compare it to a baseline, and prove the savings to stakeholders.
