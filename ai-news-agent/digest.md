@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 19:31
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - The toolkit also includes ready‑made optimizations like caching and model quantisation, making it a practical way to lower cloud expenses.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 7/10) - GRAM introduces a retrieval system that uses graph relationships to pick the right multimodal evidence (text, images, etc.) for a given query. Builders of retrieval‑augmented generation pipelines can adopt its code to improve relevance when their knowledge base is structured as a graph.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 7/10) - The paper introduces GeoTENET, a system that lets geospatial agents plan, execute, and then revise their actions when they answer the wrong question. This helps developers build agents that can detect and correct mistakes in location‑based workflows.
+
 ## 2026-12-25 19:01
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA Savings Layer is an open‑core SDK that measures and verifies cost savings in LLM applications. Developers can plug it into their pipelines to track and reduce inference expenses.
