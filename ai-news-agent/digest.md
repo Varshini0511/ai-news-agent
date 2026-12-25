@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 14:02
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents and can intervene if they behave dangerously. Builders can plug it in to add a safety guard without writing their own monitoring code.
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 6/10) - The Iris Safety Evaluations dataset of 1,500 human‑written conversations was released for free. It lets engineers test whether their models correctly refuse harmful requests while still answering safe ones.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 6/10) - QuickGameBench, a new benchmark of 20 short browser games, measures how fast AI agents can see, think and act in real time. It gives developers a way to compare agents on speed‑critical tasks like robotics or live software.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code 2.1.358 adds an automatic check that stops dangerous shell commands like ‘rm -rf *’ when the target path isn’t explicit. This helps developers avoid accidental deletions when using Claude to write code.
+
 ## 2026-12-25 13:32
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind announced an internal security oversight agent that monitors AI actions in real time and flags unsafe behavior. Integrating such an oversight component can give developers automatic safety checks for autonomous agents deployed in production.
