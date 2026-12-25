@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 16:31
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that adds a cost‑accounting layer to LLM applications, measuring savings from optimizations like caching or quantisation. Developers can plug it into existing pipelines to prove and track how much money their AI services are saving.
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937)** (arXiv cs.AI, 7/10) - A new framework lets you automatically test large language models against safety policies by turning policies into attacks and measuring the results. It helps developers find and fix safety gaps without writing custom red‑team scripts.
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - Iris Safety Evaluations (ISE) is an open‑source set of 1,500 human‑written conversations that test whether a model correctly refuses harmful requests while answering safe ones. It provides a ready‑made benchmark for evaluating and improving refusal behavior in your AI product.
+- **[Inference Cooperative is AI under users' control](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative released a peer‑to‑peer platform that lets users run large language models on their own machines and share compute with others. This gives developers a way to test powerful models without paying for cloud API calls or sending data to third‑party servers.
+
 ## 2026-12-25 16:01
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that adds cost‑tracking and verification to any large language model deployment. Developers can plug it into their pipelines to measure savings and justify optimization choices.
