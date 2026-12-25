@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 01:01
+
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 8/10) - The paper shows that an 8‑billion‑parameter language model can act as the planner in an autonomous agent, not just a cheap executor. This means you can build cheaper, faster agents without relying on costly large‑model APIs.
+- **[Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits](https://arxiv.org/abs/2612.37982)** (arXiv cs.AI, 7/10) - Researchers introduced a graph‑edit method that makes an agent’s working memory transparent and controllable. This lets developers trim memory usage while still understanding how it impacts task success, saving compute without breaking agents.
+- **[Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://arxiv.org/abs/2612.38033)** (arXiv cs.AI, 7/10) - A new DOM‑filtering technique lets web‑based LLM agents focus only on interactive elements, improving speed and accuracy when navigating sites. Developers building browser‑automation bots will see fewer mistakes and lower latency.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind unveiled a real‑time security oversight module that watches an agent’s actions and can block risky steps automatically. It provides an out‑of‑the‑box safety layer for teams deploying autonomous agents.
+
 ## 2026-12-25 00:32
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) measures how well AI agents handle real‑world engineering tasks instead of static test suites. Builders can use it to compare their own agents against a realistic production baseline.
