@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 07:02
+
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - Open‑sourced a set of 1,500 human‑written conversations that test whether a model refuses harmful requests while still answering safe ones. Builders can use the data to measure and improve the safety of their chatbots.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 6/10) - QuickGameBench provides 20 short browser games where AI agents must act within real‑time limits, unlike most benchmarks that pause for thinking. It lets developers evaluate how quickly their agents can perceive, decide, and act.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind introduced a real‑time security‑oversight agent that monitors other AI agents and can intervene if unsafe behavior occurs. It offers a prototype for adding automatic safety guards to autonomous systems.
+
 ## 2026-12-25 06:31
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind introduced a built‑in security oversight agent that watches other AI agents in real time and blocks unsafe actions. This tool can be added to your own agents to provide an extra safety layer without extra coding.
