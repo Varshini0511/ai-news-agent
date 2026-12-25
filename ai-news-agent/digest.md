@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 23:02
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 8/10) - BV‑SALA is an open‑source software kit that measures how much money a large language model application saves by applying known optimizations, and it records the before‑and‑after costs. Developers can plug it into their apps to prove cost reductions and avoid unexpected bills.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 7/10) - GRAM introduces a retrieval system that looks at both the relationship type and the graph structure when pulling multimodal information for generation tasks. This helps developers build more accurate knowledge‑graph‑enhanced AI applications.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 7/10) - GeoTENET is a framework where an AI agent plans a geospatial task, executes it, then checks the evidence and revises its answer if needed. It gives developers a template for building reliable agents that work with maps and location data.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code version 2.1.358 was released, fixing an issue on Windows where automated execution mode failed on Git Bash deletion commands. This update ensures smoother hands-free workflow execution for developers using the command-line interface (CLI) coding tool.
+
 ## 2026-12-25 22:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA Savings Layer is an open‑core software development kit that logs how much money a large‑language‑model application saves compared to a baseline. It gives engineers a concrete way to measure and report cost reductions when optimizing prompts or model choices.
