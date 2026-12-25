@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 02:01
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - Researchers released the Production Engineering Benchmark, a suite of tests that measures how well AI agents perform on real‑world production tasks. Builders can use it to compare agent reliability before deploying them in critical services.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The study shows that an 8 billion‑parameter language model can act as the planner in an autonomous system, not just a simple tool executor. This means cheaper models can run more complex workflows, lowering cloud costs for developers.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an agent that watches other AI agents in real time and blocks actions that look unsafe or policy‑violating. It gives engineers an automatic safety layer when deploying autonomous assistants at scale.
+- **[(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768)** (arXiv cs.AI, 6/10) - A new paper investigates why large language models sometimes say things that contradict what they 'know' internally. Understanding these failure modes helps AI engineers write safer prompts and detect unreliable outputs.
+
 ## 2026-12-25 01:31
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) evaluates AI agents by running them on live production services instead of static tests. This lets developers see how reliable their agents are in real‑world conditions and compare performance across setups.
