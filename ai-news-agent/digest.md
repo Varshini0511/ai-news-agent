@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-25 21:32
+
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 7/10) - The authors provide a reproducible workflow for creating small (under 100 M parameters) decoder‑only language models aimed at medical question‑answering, including synthetic data generation and training steps. Builders can follow the recipe to make domain‑specific assistants without needing massive compute resources.
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative is a community‑run platform that lets anyone rent spare GPU capacity to run AI model inference at low cost. It gives developers a way to experiment with or serve models without buying or maintaining their own hardware.
+- **[What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780)** (arXiv cs.AI, 6/10) - The paper demonstrates that agents built on language models can inspect the raw weight matrices of a protein‑sequence model and infer what biological concepts the model has learned. This approach offers a lightweight way for engineers to understand a model’s knowledge without exhaustive testing.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - Researchers released BV-SALA, an open-core software development kit (SDK) and gateway for measuring and verifying cost savings in large language model applications. It provides AI engineers with a standardized framework to audit caching, routing, and prompt optimization techniques against real API usage.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic released version 2.1.358 of its Claude Code command-line tool, improving automatic command execution safety checks inside Windows Git Bash environments. This update ensures a smoother and more reliable automated terminal coding experience for Windows developers.
+
 ## 2026-12-25 21:02
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - The BV‑SALA open‑core SDK adds tools to measure and verify how much money a large language model (LLM) application saves compared to a baseline. This helps engineers see real cost impact and make smarter optimization choices.
