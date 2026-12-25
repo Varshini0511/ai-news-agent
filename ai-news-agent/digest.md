@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 09:02
+
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 8/10) - QuickGameBench is a new benchmark that measures how AI systems perform in 20 short, real‑time browser games. Builders can use it to evaluate agents that need to think and act under strict time limits.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a built‑in security oversight agent that monitors other AI agents in real time. It can be added to agent pipelines to catch unsafe actions before they happen.
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - The Iris Safety Evaluations (ISE) dataset of 1,500 human‑written conversations is now open‑source. It lets developers test whether their models correctly refuse harmful requests while still answering safe ones.
+- **[Airgen](https://www.producthunt.com/products/airgen)** (Product Hunt, 6/10) - Airgen is a cloud‑hosted platform that lets teams create self‑improving AI agents that coordinate together. It provides ready‑made orchestration tools, so developers can focus on task logic rather than infrastructure.
+
 ## 2026-12-25 08:32
 
 - **[Neutrino-2](https://www.producthunt.com/products/neutrino-2)** (Product Hunt, 7/10) - Neutrino-2 is a 26-billion parameter open-source reasoning model compressed to run in under 4.8 gigabytes of memory. It allows developers to deploy strong step-by-step reasoning capabilities on low-cost edge devices or consumer laptops without cloud infrastructure.
