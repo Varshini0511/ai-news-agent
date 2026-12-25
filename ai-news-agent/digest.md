@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 18:01
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA Savings Layer is an open‑core SDK that tracks how much money a large language model application saves compared to a baseline, and reports the savings per request. Builders can use it to prove cost‑efficiency to stakeholders and to automatically turn on optimizations when they help reduce expenses.
+- **[Inference Cooperative is AI under users' control](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative launched a community‑run API that lets anyone run open‑source language models for free or at very low cost. It lets developers experiment with models without paying for cloud credits, making quick prototyping easier.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - The GRAM paper introduces a new method for retrieving multimodal data (text, images, etc.) that uses the relationships and local graph structure of a knowledge graph. This helps developers build more accurate retrieval‑augmented generation (RAG) systems that can combine different media types based on how they are linked.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 6/10) - GeoTENET presents a framework where a geospatial agent first creates a plan, then runs tools, and finally revises its answer if the result doesn’t match the question. Builders of location‑aware AI assistants can use this to catch and correct mistakes that arise from tool execution.
+
 ## 2026-12-25 17:32
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 adds an improved auto‑mode that can safely execute a dangerous "rm" command in Git Bash without prompting the user. This makes the AI coding assistant more reliable for developers who use command‑line tools.
