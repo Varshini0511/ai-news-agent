@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 20:31
+
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench measures how AI agents perform in real‑time browser games that run on a clock, instead of pausing for computation. This benchmark helps developers evaluate latency‑sensitive agents and compare speed‑accuracy trade‑offs.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - BV‑SALA is an open‑core SDK that records LLM usage, applies common cost‑saving optimizations, and reports the financial impact. It helps developers measure and reduce expenses when deploying large language models.
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937)** (arXiv cs.AI, 6/10) - A new framework lets you automatically test large language models against safety policies by generating attacks and measuring the results. It helps developers see how well their models follow rules and where they might need extra guarding.
+
 ## 2026-12-25 20:02
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 adds an auto‑mode that automatically checks dangerous delete commands like ‘rm -rf *’ when the target path isn’t explicitly written. This reduces accidental file deletion for developers using the coding assistant.
