@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 11:02
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core software development kit that records how much money a large language model application saves compared to a baseline, integrating known optimization tricks and usage accounting. Teams building cost‑sensitive AI services can plug it in to verify and report savings.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 7/10) - GRAM introduces a retrieval system that combines graph structure with multimodal (text and image) evidence when answering questions that rely on knowledge graphs. Developers building retrieval‑augmented generation pipelines can adopt its techniques for more accurate, context‑aware answers.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 7/10) - GeoTENET adds a three‑stage loop—plan, execute, revise—to geospatial agents so they can detect when a tool call succeeded but the overall answer is still wrong. The framework helps builders create more reliable location‑aware AI assistants.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - DeepMind released an early security‑oversight agent that watches other AI agents and can block unsafe actions as they happen. Teams can add this guardrail to their autonomous agents to catch risky behavior before it causes harm.
+
 ## 2026-12-25 10:31
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released a real‑time security oversight agent that monitors other AI agents and can intervene when unsafe actions are detected. Builders can plug this safety layer into their autonomous systems to add an extra guard against harmful behavior.
