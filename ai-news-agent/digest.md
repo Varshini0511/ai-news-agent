@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-25 13:32
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind announced an internal security oversight agent that monitors AI actions in real time and flags unsafe behavior. Integrating such an oversight component can give developers automatic safety checks for autonomous agents deployed in production.
+- **[How Perplexity made sessions faster](https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster)** (Hacker News, 6/10) - Perplexity detailed the technical architecture changes used to reduce response latency and handle user session state faster. It provides practical lessons for engineers scaling low-latency, real-time conversational AI applications.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - Researchers released BV-SALA, an open-core software development kit (SDK) and API gateway designed to accurately track and verify cost savings in large language model pipelines. It helps developers measure real token cost optimizations against baseline workloads in production applications.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - A new paper introduces GRAM, a technique that leverages graph topology to improve multimodal retrieval-augmented generation (RAG). It provides developers with a strategy to improve retrieval accuracy when combining language models with structured knowledge graphs and images.
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937)** (arXiv cs.AI, 6/10) - The authors released a new red‑teaming framework that lets you define safety policies and automatically generate attacks to test large language models. It gives developers a systematic way to check how their models respond to risky inputs, helping them improve security before deployment.
+
 ## 2026-12-25 13:01
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time for risky behavior. Developers can embed this guard to automatically catch unsafe actions without building their own monitoring system.
