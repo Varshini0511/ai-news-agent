@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 10:31
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released a real‑time security oversight agent that monitors other AI agents and can intervene when unsafe actions are detected. Builders can plug this safety layer into their autonomous systems to add an extra guard against harmful behavior.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that tracks how much money a language‑model app saves by applying optimizations and provides verifiable cost reports. Developers can plug it into their services to prove and monitor cost‑reduction claims.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 7/10) - GRAM adds graph‑aware signals to multimodal retrieval, matching images and text to knowledge‑graph facts based on their relationships and local structure. This improves the relevance of retrieved information for applications that combine text, images, and structured data.
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937)** (arXiv cs.AI, 7/10) - The paper presents a policy‑driven system that automatically generates red‑team attacks against large language models and measures the results against safety policies. It gives developers a repeatable way to test their models for harmful behavior.
+
 ## 2026-12-25 10:02
 
 - **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 6/10) - The Iris Safety Evaluations (ISE) dataset of 1,500 human‑written English conversations has been released publicly. It lets developers test whether their models correctly refuse harmful requests while still answering safe ones.
