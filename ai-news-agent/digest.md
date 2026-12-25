@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 15:32
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that tracks the exact workload, baseline cost, and counterfactual to verify claimed savings in large language model applications. Developers can integrate it to measure and prove cost reductions when they optimize prompts or model usage.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - GRAM introduces a graph‑aware retriever that conditions multimodal (text‑image) search on the relation type and local graph topology. This can improve retrieval‑augmented generation when your app relies on knowledge‑graph data.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 6/10) - GeoTENET is a framework that lets geospatial agents plan, execute, and then revise actions based on evidence, reducing mistakes where a tool is called correctly but the answer is still wrong. It provides a practical pattern for building more reliable location‑aware AI agents.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated Claude Code to version 2.1.358, improving auto-mode execution checks for destructive shell commands inside Git Bash on Windows. This helps Windows developers safely run autonomous terminal workflows without unnecessary command interruptions.
+
 ## 2026-12-25 15:01
 
 - **[Series of failures caused measles epidemic, killed more than 1400 in Bangladesh](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)** (Hacker News, 8/10) - BV‑SALA is an open‑core SDK that tracks how much money you save when you apply LLM optimisation tricks, by comparing actual usage to a defined baseline. Developers can integrate it to prove cost reductions to stakeholders and avoid surprise bills.
