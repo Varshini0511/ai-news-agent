@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 04:01
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a real‑time security oversight agent that watches other AI agents for risky actions. It gives developers an extra safety layer that can automatically block or flag dangerous behavior during execution.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - The paper shows that an 8‑billion‑parameter language model can plan tasks on its own instead of relying on larger models for decision making. This lets developers run cheaper, smaller agents for routine operations while still keeping performance acceptable.
+- **[Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents](https://arxiv.org/abs/2612.38033)** (arXiv cs.AI, 7/10) - Researchers introduce a method that filters the web page’s DOM based on how interactive the elements are, improving how LLM‑based web agents understand pages. It helps developers create more reliable web‑automation bots that don’t get confused by hidden or static elements.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 6/10) - The Production Engineering Benchmark (PEB) proposes tests that evaluate AI agents on real‑world production tasks rather than static toy examples. Builders can use PEB to measure whether their agents will stay reliable when deployed at scale.
+
 ## 2026-12-25 03:31
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 8/10) - A new benchmark called Production Engineering Benchmark (PEB) evaluates AI agents by running them on live production systems instead of static tests. This lets developers see how agents perform in real‑world conditions and improve reliability.
