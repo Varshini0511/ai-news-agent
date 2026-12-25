@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 05:31
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core software kit that tracks how much money a LLM‑based app saves by comparing against a baseline and logs usage. Developers can plug it into their services to prove cost savings and avoid unexpected bills.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 7/10) - GRAM introduces a retrieval system that looks at both the relationship type and nearby graph structure when fetching multimodal (text + image) evidence for generation. This helps developers build more accurate knowledge‑graph‑augmented generators.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench introduces a set of 20 short browser games that require AI agents to see, think, and act within strict real‑time limits. It lets developers measure latency and decision‑making quality of agents in conditions that mimic live applications.
+
 ## 2026-12-25 05:01
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released a prototype security‑oversight agent that watches other AI agents in real time and alerts when risky actions are detected. Builders can embed this guard to prevent autonomous agents from taking unsafe steps.
