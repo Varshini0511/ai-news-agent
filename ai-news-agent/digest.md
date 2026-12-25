@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 10:02
+
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 6/10) - The Iris Safety Evaluations (ISE) dataset of 1,500 human‑written English conversations has been released publicly. It lets developers test whether their models correctly refuse harmful requests while still answering safe ones.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 6/10) - QuickGameBench, a benchmark of 20 short browser games that run in real time, has been released. It measures how quickly AI systems can perceive, think, and act without pausing the environment, helping developers spot latency problems before deployment.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code version 2.1.358 adds an auto‑mode that automatically confirms risky ‘rm’ commands in Git Bash instead of asking the user. This reduces friction and lets programmers rely on Claude Code for rapid code clean‑up.
+
 ## 2026-12-25 09:32
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind published an analysis on using a dedicated security oversight agent to monitor and block unsafe actions by primary AI agents in real time. It offers practical architectural patterns for engineers looking to add secondary guardrail layers to autonomous agent workflows.
