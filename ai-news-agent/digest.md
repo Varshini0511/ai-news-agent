@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-25 09:32
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind published an analysis on using a dedicated security oversight agent to monitor and block unsafe actions by primary AI agents in real time. It offers practical architectural patterns for engineers looking to add secondary guardrail layers to autonomous agent workflows.
+
 ## 2026-12-25 09:02
 
 - **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 8/10) - QuickGameBench is a new benchmark that measures how AI systems perform in 20 short, real‑time browser games. Builders can use it to evaluate agents that need to think and act under strict time limits.
