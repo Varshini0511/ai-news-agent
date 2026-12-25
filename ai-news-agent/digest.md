@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 08:32
+
+- **[Neutrino-2](https://www.producthunt.com/products/neutrino-2)** (Product Hunt, 7/10) - Neutrino-2 is a 26-billion parameter open-source reasoning model compressed to run in under 4.8 gigabytes of memory. It allows developers to deploy strong step-by-step reasoning capabilities on low-cost edge devices or consumer laptops without cloud infrastructure.
+- **[Vercel Drives](https://www.producthunt.com/products/vercel)** (Product Hunt, 7/10) - Vercel launched Vercel Drives, offering persistent file system storage tailored for AI agents without requiring complex virtual machine sandboxes. This simplifies building agents that need to save, read, and retain file state across multiple user sessions.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind detailed an early framework for a security oversight agent that monitors and intervenes when active AI agents perform risky actions. This gives developers building autonomous workflows practical ideas for structuring automated safety guardrails around agent execution.
+
 ## 2026-12-25 08:02
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that tracks how much money a large language model application saves by applying known optimization tricks and logs the counterfactual cost. Developers can plug it into their services to prove cost‑efficiency to stakeholders and avoid unexpected bills.
