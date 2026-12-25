@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-25 18:13
+
+- **[Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/)** (Hacker News, 7/10) - The BV‑SALA open‑core SDK adds a layer that tracks how much money a large‑language‑model application saves by applying optimisations and produces a verifiable cost report. Builders can prove cost reductions to stakeholders and tune their prompts or model choices more confidently.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench is a new benchmark that runs AI agents in 20 short browser games where the clock keeps ticking while the model thinks. It gives developers a realistic way to evaluate the speed and coordination of agents that must act in real time.
+- **[Inference Cooperative is AI under users' control](https://docs.inference.coop/)** (Hacker News, 6/10) - Researchers released a step‑by‑step workflow for training tiny (under 100 million‑parameter) language models that answer medical questions, including how to generate synthetic training data. This lets developers build cheap, specialized medical QA models without needing huge compute budgets.
+- **[What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4](https://codewithrails.com/blog/ruby-4-1-whats-new/)** (Hacker News, 6/10) - GRAM introduces a graph‑aware multimodal retriever that uses both the relationship type and local graph structure to fetch relevant images, text, or tables for knowledge‑graph‑augmented generation. Developers can improve the relevance of retrieval‑augmented generation pipelines that need structured or visual data.
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 6/10) - The team open‑sourced Iris Safety Evaluations, a benchmark of 1,500 human‑written conversations that test whether a model correctly refuses harmful requests while answering safe ones. Builders can run this test on their own models to measure and improve refusal behavior.
+
 ## 2026-12-25 18:01
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA Savings Layer is an open‑core SDK that tracks how much money a large language model application saves compared to a baseline, and reports the savings per request. Builders can use it to prove cost‑efficiency to stakeholders and to automatically turn on optimizations when they help reduce expenses.
