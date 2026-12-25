@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-25 22:01
+
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 7/10) - A new community‑driven platform called Inference Cooperative launched, allowing developers to share GPU resources for running large language model inference at little or no cost. This lets engineers test and deploy big models without buying expensive hardware, speeding up prototyping and reducing cloud bills.
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 7/10) - Researchers published a step‑by‑step workflow for building sub‑100‑million‑parameter decoder‑only language models aimed at medical question answering, including synthetic data generation and lightweight training scripts. The method lets teams create domain‑specific models that run on a single GPU, reducing reliance on large commercial APIs.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - The BV‑SALA SDK adds a gateway that tracks how much compute an LLM app uses and compares it to a baseline to show cost savings. This helps developers understand and reduce their LLM spending without changing their code.
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937)** (arXiv cs.AI, 7/10) - The Policy‑Driven Automated Red‑Teaming Framework turns safety policies into concrete attacks and measures how well a language model resists them. Developers can automatically test their models for risky behavior before release.
+- **[/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/)** (Hacker News, 6/10) - An open‑source skill named /visualize was released that generates charts, diagrams, and other visual outputs from plain‑text prompts. Developers can plug this into agent frameworks to add visual explanations to their apps without writing custom rendering code.
+
 ## 2026-12-25 21:32
 
 - **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 7/10) - The authors provide a reproducible workflow for creating small (under 100 M parameters) decoder‑only language models aimed at medical question‑answering, including synthetic data generation and training steps. Builders can follow the recipe to make domain‑specific assistants without needing massive compute resources.
