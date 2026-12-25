@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 18:31
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - The authors released BV‑SALA, an open‑core software kit that tracks how much money large language model applications save by applying optimization tricks. It lets developers measure the cost of a model call, compare it to a baseline, and prove the savings to stakeholders.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - GRAM is a new method for searching multimodal data (like images and text) that also uses the structure of a knowledge graph to improve results. Builders can use it to create retrieval‑augmented generation systems that understand relationships between items better.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 6/10) - GeoTENET adds a plan‑execute‑revise loop that lets a geospatial agent compare its intended steps with map evidence before answering. This helps developers of location‑aware assistants catch workflow mistakes early.
+
 ## 2026-12-25 18:13
 
 - **[Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/)** (Hacker News, 7/10) - The BV‑SALA open‑core SDK adds a layer that tracks how much money a large‑language‑model application saves by applying optimisations and produces a verifiable cost report. Builders can prove cost reductions to stakeholders and tune their prompts or model choices more confidently.
