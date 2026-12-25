@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 03:31
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 8/10) - A new benchmark called Production Engineering Benchmark (PEB) evaluates AI agents by running them on live production systems instead of static tests. This lets developers see how agents perform in real‑world conditions and improve reliability.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - SHARP is a multi‑agent pipeline that adjusts its reasoning based on bond liquidity and market volatility to price corporate bonds. It demonstrates how hierarchical agents can be built for complex financial tasks.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - Researchers show that an 8‑billion‑parameter language model can act as the planner in an autonomous system, reducing reliance on larger, costly models. This suggests cheaper agents can still perform sophisticated planning tasks.
+- **[rust-v0.181.0-alpha.22](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22)** (OpenAI Codex releases, 6/10) - OpenAI’s Codex rust‑v0.181.0‑alpha.22 adds updated Rust syntax support and better handling of recent language features. Rust developers can get more accurate code suggestions and fewer syntax errors.
+
 ## 2026-12-25 03:01
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) measures how AI agents perform in live production environments rather than static tests. Builders can use it to see if their agents will work reliably in real systems.
