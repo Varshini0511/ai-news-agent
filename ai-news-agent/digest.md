@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 23:08
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is released as an open‑core SDK that measures the cost savings of large‑language‑model applications by comparing optimized runs to a defined baseline. Developers can plug it into their pipelines to get transparent billing data and justify optimizations.
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 6/10) - The paper presents a reproducible workflow for training sub‑100‑million‑parameter language models aimed at medical question answering, including synthetic data generation and evaluation steps. Builders who need a lightweight, domain‑specific model can follow the recipe to create their own medical assistant without needing massive compute.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - GRAM introduces a multimodal retriever that uses graph relations and topology to fetch evidence for knowledge‑graph‑augmented text generation. Teams building chatbots or agents that need factual grounding can adopt the model to improve retrieval quality.
+
 ## 2026-12-25 23:02
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 8/10) - BV‑SALA is an open‑source software kit that measures how much money a large language model application saves by applying known optimizations, and it records the before‑and‑after costs. Developers can plug it into their apps to prove cost reductions and avoid unexpected bills.
