@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 04:31
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - A new benchmark called Production Engineering Benchmark tests AI agents on real‑world production tasks instead of static puzzles. Builders can use it to measure how reliably their agents will run in live systems.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - SHARP is a multi‑agent pipeline that prices corporate bonds by adapting its reasoning to market liquidity and volatility. It demonstrates how hierarchical agents can be built for specialized financial tasks.
+- **[Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits](https://arxiv.org/abs/2612.37982)** (arXiv cs.AI, 7/10) - A new method visualizes and edits the memory graph an AI agent uses to compress its interaction history. It gives developers a transparent way to debug and control long‑context agents.
+
 ## 2026-12-25 04:15
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released a real‑time security oversight component that watches AI agents and flags risky actions as they happen. Developers can plug this into their agents to get immediate alerts and reduce the chance of harmful behavior.
