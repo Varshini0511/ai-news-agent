@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-25 16:01
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that adds cost‑tracking and verification to any large language model deployment. Developers can plug it into their pipelines to measure savings and justify optimization choices.
+- **[T3 Code Nightly 0.1.18-nightly.20261225.6787 (44d713302d51)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18-nightly.20261225.6787)** (T3 Code releases, 7/10) - T3 Code nightly 0.1.18 adds support for custom Copilot models, allowing users to run their own language models for code suggestions without logging into GitHub. This gives developers more flexibility to integrate private or open‑source models into their coding workflow.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - GRAM introduces a graph‑aware retrieval system that conditions multimodal search on relation types and local graph structure. It can improve knowledge‑graph‑augmented generation for retrieval‑augmented generation (RAG) pipelines.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 6/10) - The authors released GeoTENET, a system that lets agents plan, execute, and then check their actions when working with maps and other geospatial data. It helps developers build agents that can detect when they follow the wrong plan versus when they simply made a mistake executing a correct plan.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code 2.1.358 adds an auto‑mode that automatically approves a dangerous "rm -rf *" command when it appears in a Git Bash script, instead of prompting the user. This saves developers time when using the assistant for routine cleanup scripts.
+
 ## 2026-12-25 15:32
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that tracks the exact workload, baseline cost, and counterfactual to verify claimed savings in large language model applications. Developers can integrate it to measure and prove cost reductions when they optimize prompts or model usage.
