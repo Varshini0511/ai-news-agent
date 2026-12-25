@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 00:32
+
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) measures how well AI agents handle real‑world engineering tasks instead of static test suites. Builders can use it to compare their own agents against a realistic production baseline.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - SHARP is a multi‑agent pipeline that prices corporate bonds by adjusting its reasoning to market liquidity and volatility. The system demonstrates how hierarchical agents can be orchestrated for complex financial calculations.
+- **[Small Language Models as Autonomous Operational Agents](https://arxiv.org/abs/2612.38017)** (arXiv cs.AI, 7/10) - A new study demonstrates how 8-billion parameter open-source models can effectively handle central planning tasks in agent workflows. This is useful for engineers aiming to build cheaper, faster, self-hosted agent systems without relying entirely on expensive frontier APIs.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 6/10) - Google DeepMind published an evaluation of a real-time security oversight agent that monitors autonomous AI workflows for unsafe actions. This gives builders actionable architectural ideas for adding runtime security guardrails to production AI agents.
+
 ## 2026-12-25 00:02
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time and flags unsafe actions. Integrating it can give developers an automated safety net for autonomous systems.
