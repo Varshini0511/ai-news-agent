@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 00:02
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time and flags unsafe actions. Integrating it can give developers an automated safety net for autonomous systems.
+- **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) measures how AI agents perform on real‑world engineering tasks instead of static tests. Builders can use it to evaluate whether their agents are ready for live deployment.
+- **[SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing](https://arxiv.org/abs/2612.37911)** (arXiv cs.AI, 7/10) - SHARP is a multi‑agent pipeline that prices corporate bonds by adapting to market liquidity and volatility. The approach shows how structured agent teams can tackle complex financial calculations.
+- **[Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits](https://arxiv.org/abs/2612.37982)** (arXiv cs.AI, 7/10) - Glass‑Box Your Compaction studies how to edit an agent’s working memory graph to keep important context while reducing size. This helps developers keep agents fast and accurate when operating under token limits.
+
 ## 2026-12-24 23:40
 
 - **[Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)** (arXiv cs.AI, 7/10) - The Production Engineering Benchmark (PEB) introduces a set of live‑system tests for evaluating AI agents that operate in real production environments. Builders can use it to measure how robust their agents are before deployment.
