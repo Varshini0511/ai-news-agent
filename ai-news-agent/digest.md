@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-25 12:31
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 8/10) - The BV‑SALA Savings Layer was released as an open‑core SDK that tracks the exact cost of each LLM call and compares it to a cheaper baseline. It lets engineers see where they are overspending and automatically apply optimizations to lower cloud bills.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 7/10) - The GRAM system adds graph‑aware logic to multimodal retrieval, so it chooses evidence based on the relationship type and local graph structure. Builders can use it to improve accuracy when generating answers that depend on knowledge‑graph data.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 7/10) - GeoTENET introduces a plan‑execute‑revise loop for agents that need to combine map‑based plans with real‑world evidence. It helps developers create geospatial assistants that notice when they follow the wrong plan and correct themselves automatically.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind announced an internal security‑oversight agent that continuously monitors other AI agents for unsafe actions in real time. This can be integrated into agent pipelines to add an automated safety guard.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code version 2.1.358 adds an improved auto‑mode that automatically checks dangerous `rm` commands in Git Bash without prompting. This reduces accidental file deletions for developers using Claude to assist coding.
+
 ## 2026-12-25 12:01
 
 - **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 8/10) - QuickGameBench is a new benchmark of 20 short browser games that require an AI to see, think and act within real‑time limits. It lets you measure how fast and reliable your interactive agents are in live settings.
