@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-25 14:32
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - Researchers released BV-SALA, an open-core Software Development Kit (SDK) and API gateway designed to track and verify Large Language Model (LLM) operational costs. It provides developers with standard accounting tools to measure real savings from techniques like caching and model routing.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - The GRAM framework enhances Retrieval-Augmented Generation (RAG) by incorporating graph structure and relationship types into multimodal vector search. It helps engineers build accurate retrieval systems when querying complex structured knowledge graphs with text and images.
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937)** (arXiv cs.AI, 6/10) - A research team created a policy-driven red-teaming framework that automates generating attack prompts and evaluating safety responses against defined rules. It gives developers a systematic way to test safety guardrails on LLM applications before releasing them to users.
+
 ## 2026-12-25 14:02
 
 - **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 7/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents and can intervene if they behave dangerously. Builders can plug it in to add a safety guard without writing their own monitoring code.
