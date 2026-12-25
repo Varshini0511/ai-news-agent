@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-25 13:01
+
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)** (Google DeepMind, 8/10) - DeepMind released an early version of a security‑oversight agent that watches other AI agents in real time for risky behavior. Developers can embed this guard to automatically catch unsafe actions without building their own monitoring system.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that records LLM usage, applies known cost‑saving tricks, and reports the monetary impact versus a baseline. Teams can plug it into their apps to verify savings and avoid hidden cloud‑AI expenses.
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937)** (arXiv cs.AI, 7/10) - The authors release a policy‑driven automated red‑team framework that generates attacks against LLMs and scores them against safety policies. Developers can use it to regularly test their models for harmful behavior without manual prompt engineering.
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - The Iris Safety Evaluations dataset, containing 1,500 human‑written conversations, was open‑sourced to test whether models refuse harmful requests while still answering safe ones. Developers can use it to check that their chatbots block unsafe prompts without breaking normal functionality.
+
 ## 2026-12-25 12:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 8/10) - The BV‑SALA Savings Layer was released as an open‑core SDK that tracks the exact cost of each LLM call and compares it to a cheaper baseline. It lets engineers see where they are overspending and automatically apply optimizations to lower cloud bills.
