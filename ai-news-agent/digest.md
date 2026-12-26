@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-26 15:32
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated Claude Code to version 2.1.358, improving how automatic execution mode handles file deletion commands in Windows Git Bash environments. This update prevents the command-line coding agent from hanging or failing when performing complex terminal cleanup tasks.
+
 ## 2026-12-26 15:02
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated its Claude Code command-line interface tool to version 2.1.358 with safety improvements for Windows Git Bash users. This fix prevents dangerous wildcard file deletions, making autonomous terminal operations safer for developers.
