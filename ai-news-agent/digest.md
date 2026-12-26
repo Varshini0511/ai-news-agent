@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-26 11:01
+
+- **[Google Flow Agent](https://www.producthunt.com/products/google-flow)** (Product Hunt, 7/10) - Google introduced Flow Agent, a chat‑based tool that creates a 60‑second video with voice‑over and music from a single prompt. Builders can quickly generate video content for demos or marketing without separate editing software.
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative launched a community‑run platform that lets developers share GPU resources for running AI models. It lets small teams run inference cheaply without managing their own hardware.
+
 ## 2026-12-26 10:32
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic released Claude Code version 2.1.358, fixing how auto mode handles target paths for file removal commands in Windows Git Bash. This makes CLI-based AI coding assistants safer and more reliable when executing terminal operations on Windows.
