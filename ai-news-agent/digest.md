@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-26 17:03
+
+- **[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)** (Hacker News, 7/10) - Researchers introduced Superintelligence 1, a tiny 72.9-million parameter reasoning model designed to deliver high logical performance at a fraction of standard model sizes. It is useful for developers building fast, lightweight agentic workflows that must execute locally on resource-constrained devices.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated its Claude Code CLI (command-line interface) tool to version 2.1.358, refining command safety checks for destructive file operations in Windows Git Bash environments. This improvement helps developers safely run autonomous AI coding agents with auto-execution mode enabled.
+
 ## 2026-12-26 16:35
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 6/10) - An analysis shows that open-source models capable of running locally on laptops typically reach parity with top proprietary cloud models about 11 months after those cloud models launch. This gives developers a predictable timeline for when cloud-based Large Language Model (LLM) capabilities will become available for offline, cost-effective local deployment.
