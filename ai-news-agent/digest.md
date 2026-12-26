@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-26 19:31
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated its Claude Code Command Line Interface (CLI) to version 2.1.358, improving safe execution of bash file-deletion commands on Windows. This patch makes automated coding workflows more reliable for developers using Claude on Windows systems.
+
 ## 2026-12-26 19:02
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 6/10) - An analysis of AI progress shows that capabilities from top proprietary models historically become available in small, local open-source models about 11 months later. This timeline helps developers forecast when frontier AI features can be cost-effectively self-hosted on developer laptops.
