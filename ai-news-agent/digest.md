@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-26 18:31
+
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - Frontier AI released a set of open‑source language models that can run on a standard laptop. This lets developers experiment with large‑model capabilities locally without needing cloud resources.
+- **[Building a Private AI Homelab](https://www.warman.life/blog/2026-12-25-private-ai-homelab/)** (Hacker News, 7/10) - The guide walks through installing the operating system, wiring up storage, and deploying inference servers. It helps engineers keep data on‑premises and control costs.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 added a smarter auto‑mode that can automatically confirm a risky ‘rm’ command in Git Bash without prompting the user. This improvement speeds up code‑editing sessions for developers who rely on the assistant for command‑line tasks.
+- **[CosyAI: Cooperative Self-Hosting](https://cosyai.org/cooperative-self-hosting/)** (Hacker News, 6/10) - The framework includes simple configuration files and a lightweight runtime, lowering the effort to chain together open‑source models.
+
 ## 2026-12-26 18:02
 
 - **[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)** (Hacker News, 6/10) - A new 72.9 million parameter language model called Superintelligence 1 was released, achieving high reasoning performance despite its ultra-small size. Its tiny footprint is useful for developers looking to run fast reasoning loops locally on edge devices without high hardware costs.
