@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-26 16:31
+
+- **[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)** (Hacker News, 8/10) - A new 72.9‑billion‑parameter language model called Superintelligence 1 was released, claiming state‑of‑the‑art reasoning performance. Developers can use it as a larger open model for experiments that need strong logical abilities.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 8/10) - Anthropic released Claude Code version 2.1.358, fixing its auto mode so it now safely handles ambiguous delete commands in Git Bash on Windows. The change reduces the risk of accidental file deletion, making the assistant more reliable for developers who work from the command line.
+
 ## 2026-12-26 16:01
 
 - **[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)** (Hacker News, 7/10) - A new 72.9‑million‑parameter language model called Superintelligence 1 was released, and it tops current benchmarks on reasoning‑heavy tasks. Its small size lets developers run it on a laptop or cheap server, making advanced reasoning accessible without large cloud costs.
