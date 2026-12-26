@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-26 03:01
+
+- **[Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)** (Hacker News, 9/10) - Anthropic released Claude Opus 5.6, an updated version of its flagship large language model. The model offers higher quality completions at similar cost, letting developers build better chat or code assistants without changing their API calls.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that adds automatic cost‑tracking and optimization to any LLM‑based application. It helps developers measure the exact savings from techniques like caching or quantization, so they can prove ROI to stakeholders.
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - Iris Safety Evaluations (ISE) is an open‑source dataset of 1,500 human‑written conversations designed to test a model’s refusal of harmful requests while answering safe ones. Developers can benchmark their safety filters against a diverse set of real‑world scenarios.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench presents a benchmark of 20 short browser games that require an AI to perceive, think, and act within real‑time constraints. It lets creators evaluate how well their agents perform in low‑latency, interactive environments.
+- **[Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)** (Hacker News, 6/10) - The Dolphin Progress Release 2612 ships a new open‑source model checkpoint with improved instruction following and reduced hallucinations. Developers can download the checkpoint and fine‑tune it for custom tasks, saving the cost of using a commercial API.
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative launched a shared pool of GPU resources that lets developers run large models at a reduced price. By pooling demand, it lowers the cost of on‑demand inference, making it cheaper to prototype AI services.
+
 ## 2026-12-26 02:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 8/10) - BV‑SALA Savings Layer is an open‑core SDK that records a model’s workload, calculates a cost baseline, and measures savings after applying optimizations. It gives developers concrete numbers to prove and improve the economics of their LLM applications.
