@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-26 08:32
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated the Claude Code command-line tool to version 2.1.358, fixing how safety checks handle destructive commands in Git Bash on Windows. This helps Windows developers run automated agent workflows smoothly without unexpected prompt rejections.
+- **[Google Stitch Skills](https://www.producthunt.com/products/stitch-by-google)** (Product Hunt, 6/10) - Google Stitch Skills introduces integration capabilities that connect AI coding agents directly to Google's design-to-code tooling. This allows developer agents to programmatically manipulate UI layouts and generate user interface code inside agentic workflows.
+
 ## 2026-12-26 08:01
 
 - **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative is a platform that lets developers share and run AI model inference workloads together, reducing the cost of running large models. It helps builders by providing a communal pool of compute, so you can test models without paying for your own hardware.
