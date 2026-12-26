@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-26 03:32
+
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - The Iris Safety Evaluations dataset, containing 1,500 human‑written conversations, is released for testing how well models refuse harmful requests while answering benign ones. Builders can use it to evaluate and improve the safety behavior of their AI assistants.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench is a new benchmark of 20 short browser games that measures an AI system’s ability to perceive, think, and act within real‑time limits. It lets developers test and compare the latency and decision‑making of agents meant for interactive or robotic tasks.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 6/10) - Researchers introduced BV-SALA, an open-core Software Development Kit (SDK) and API gateway designed to measure and audit Large Language Model (LLM) operational costs. It offers developers a structured way to verify financial savings and optimize token spending in production AI applications.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code version 2.1.358 adds an improved auto‑mode that can safely execute a remove command in Git Bash even when the target path isn’t explicitly shown. This reduces friction for developers using Claude to automate code changes.
+
 ## 2026-12-26 03:13
 
 - **[Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)** (Hacker News, 9/10) - Anthropic announced Claude Opus 5.6, its newest flagship LLM with 100 billion parameters and improved safety filters. The model delivers stronger reasoning and lower hallucination rates, which helps developers build more reliable chat assistants or reasoning agents.
