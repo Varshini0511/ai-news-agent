@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-26 02:02
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA Savings Layer is an open‑core SDK that adds cost‑tracking and counterfactual analysis to LLM applications. Developers can integrate it to see how much money their optimisation tricks are really saving.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench, a benchmark of 20 short browser games that run in real time, was introduced to test AI systems that must see, think, and act without pausing. It gives developers a practical way to evaluate the speed and robustness of interactive agents.
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - The Inference Cooperative launched a shared service that lets developers run large models on pooled GPU (graphics processing unit) resources. Small teams can use the platform to get cheap inference without buying their own hardware.
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 6/10) - Researchers released a step‑by‑step workflow for building sub‑100‑million‑parameter language models aimed at medical question answering. The process includes data generation and training scripts that developers can adapt for other niche domains.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code 2.1.358 added an auto‑mode that automatically checks dangerous "rm" commands in Git Bash instead of prompting the user. This reduces accidental file deletions and makes the coding assistant safer for developers.
+
 ## 2026-12-26 01:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 8/10) - BV‑SALA is an open‑core SDK that records the exact workload, baseline cost, and a counterfactual to measure cost savings from LLM optimizations. Developers can integrate it into their applications to prove and track monetary benefits of prompt engineering or model quantization.
