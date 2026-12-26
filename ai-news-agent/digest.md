@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-26 20:37
+
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - Frontier AI released open‑source language models that can run on a laptop‑sized device. Developers can now experiment with large models locally, avoiding cloud costs and latency.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - MCP servers v2.10.0 updates several Model Context Protocol packages, adding new filesystem and memory server versions. The upgrades give builders more reliable components for stateful AI agents and retrieval‑augmented generation pipelines.
+- **[Project Skymetal: Incrementally Porting Bazel from Java to Rust](https://github.com/bazelbuild/bazel/issues/32824)** (Hacker News, 6/10) - Project Skymetal is moving the Bazel build system from Java to Rust in small steps. Faster, lower‑memory builds help AI teams compile large codebases and model pipelines more efficiently.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code v2.1.358 improves its auto‑mode to handle commands like "cd out && rm -rf *" without prompting or blocking. This smooths the workflow for developers using Claude as a coding assistant.
+
 ## 2026-12-26 20:32
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) project released updates to several core reference servers, including the filesystem and everything tools. This updates standard integration packages used by developers building AI agents that access local files and external systems.
