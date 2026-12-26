@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-26 05:31
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 now automatically checks dangerous delete commands like ‘rm -rf *’ when they are hidden inside a Bash script, instead of asking for confirmation or refusing. This helps developers avoid accidental file deletions when they use the AI coding assistant in their terminal.
+
 ## 2026-12-26 05:01
 
 - **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 7/10) - Inference Cooperative opened a shared‑GPU service where developers can run open‑source large language models without paying for their own hardware. It provides cheap, on‑demand compute for testing and building AI apps, which speeds up prototyping for engineers.
