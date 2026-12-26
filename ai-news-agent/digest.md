@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-26 04:32
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that records how much money a large language model application saves compared to a baseline, by logging usage and applying known optimizations. Developers can plug it into their services to prove cost‑efficiency to stakeholders or to control spending.
+- **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - The Iris Safety Evaluations dataset releases 1,500 human‑written conversations covering 15 types of harmful content to test model refusal behavior. It provides a ready‑to‑use benchmark for checking that your AI says “no” to dangerous requests while still answering safe ones.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code v2.1.358 adds an auto‑mode improvement that checks ambiguous `rm` commands in Git Bash before execution, reducing accidental file deletions. This safety tweak makes Claude’s code‑generation more reliable for developers who rely on AI assistance.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - GRAM is a new retrieval system that looks at both the relationship between items and the structure of a knowledge graph when fetching multimodal (text + image) data. This makes it easier to build search or generation pipelines that need accurate, context‑aware facts from graph data.
+
 ## 2026-12-26 04:01
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 8/10) - BV‑SALA is an open‑core SDK that adds a cost‑tracking layer to any large‑language‑model (LLM) call, measuring actual spend versus a baseline and reporting savings. It helps teams quantify and reduce API bills, which is critical when scaling AI features in production.
