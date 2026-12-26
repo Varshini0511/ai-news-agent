@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-26 00:31
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that adds cost‑accounting and optimization hooks to any large language model application. It lets you measure exactly how much a request costs and compare it to a cheaper alternative, helping you control API spend.
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative is a community service where developers can list idle GPU machines and run inference jobs on them for free or low cost. It lets you test or deploy models without buying your own hardware, saving time and money.
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 6/10) - The paper presents a repeatable workflow for building very small (under 100 M parameters) decoder‑only language models aimed at medical question answering. Builders can follow the steps to create domain‑specific models without needing huge compute budgets.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - GRAM is a retrieval system that combines graph‑structure signals with multimodal data to find the most relevant pieces of a knowledge graph for generation tasks. Using it can improve the accuracy of retrieval‑augmented generation pipelines that need to reason over linked data.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code version 2.1.358 adds an auto‑mode that safely executes a removal command (rm) in Git Bash even when the target path isn’t shown. This reduces friction for developers who rely on the assistant for command‑line tasks.
+
 ## 2026-12-26 00:02
 
 - **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 7/10) - A new service called Inference Cooperative lets developers pool their GPU hardware so anyone can run model inference without owning the equipment. This makes it cheaper and faster to test large models during development.
