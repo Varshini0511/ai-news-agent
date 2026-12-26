@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-26 14:32
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated Claude Code to version 2.1.358, improving safety checks when executing potentially destructive terminal commands in Windows Git Bash. This makes automated terminal tasks safer for developers using Claude Code on Windows.
+
 ## 2026-12-26 14:02
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic released version 2.1.358 of Claude Code, improving safety checks when evaluating destructive file removal commands in Windows Git Bash. This allows developers using Windows to run the agent in auto mode with safer terminal command execution.
