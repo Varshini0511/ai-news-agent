@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-26 22:01
+
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - Frontier AI published open‑source large language models that fit on a laptop, arriving about 11 months after the initial announcement. This lets developers run powerful models locally without paying for cloud compute.
+- **[Just 56 neurons drive buffer overflow detection in Qwen3-32B](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)** (Hacker News, 6/10) - A study showed that a tiny network of just 56 artificial neurons can reliably spot buffer‑overflow bugs inside the Qwen3‑32B model. The result offers a lightweight way to add security checks to big language models.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 6/10) - MCP (Model Context Protocol) servers released version 2.10.0 with new npm packages like server‑filesystem 2.6.0 and server‑memory 2.2.4. These packages make it easier to give AI agents persistent storage and sequential‑thinking capabilities.
+
 ## 2026-12-26 21:31
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - Model Context Protocol (MCP) server version 2.10.0 adds new packages for handling model context, filesystem access, and memory storage, and updates existing components. These packages help developers build AI agents that can keep track of conversation state and interact with files, simplifying agent development.
