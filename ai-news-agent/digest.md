@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-26 08:01
+
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative is a platform that lets developers share and run AI model inference workloads together, reducing the cost of running large models. It helps builders by providing a communal pool of compute, so you can test models without paying for your own hardware.
+
 ## 2026-12-26 07:31
 
 - **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - The Inference Cooperative launched a public service that lets anyone run open‑source language models on shared GPU hardware without paying for cloud credits. Builders can experiment with large models quickly and cheaply, which speeds up prototyping of agents, RAG pipelines, or custom AI features.
