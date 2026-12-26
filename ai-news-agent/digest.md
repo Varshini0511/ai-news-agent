@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-26 12:03
+
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - The Inference Cooperative opened a community marketplace where developers can list and rent GPU capacity for running AI inference jobs. It lets you tap into spare compute power at lower cost, so you can test or deploy models without buying your own hardware.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic released Claude Code version 2.1.358, adding a guard that stops the assistant from automatically executing risky delete commands in a terminal. This reduces the chance of accidental data loss when you use the AI to write or modify shell scripts.
+
 ## 2026-12-26 11:31
 
 - **[New offer: GitHub Education pack](https://education.github.com/pack)** (GitHub Education pack, 8/10) - Verified students receive one month of Codédex Club premium membership for free. This offer is available to verified students starting November 1.
