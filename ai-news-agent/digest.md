@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-26 21:02
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server library was upgraded to version 2.10.0, adding new packages for filesystem and memory‑based model contexts and updating existing modules. These updates simplify building AI agents that need to store and retrieve data across interactions, which helps .NET and Azure developers create more robust agent‑based applications.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic released Claude Code version 2.1.358, fixing the assistant’s handling of “rm” commands that don’t specify a target in Git Bash. This prevents accidental file deletions and makes the tool safer for developers who rely on Claude Code for writing or reviewing shell scripts.
+
 ## 2026-12-26 20:37
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - Frontier AI released open‑source language models that can run on a laptop‑sized device. Developers can now experiment with large models locally, avoiding cloud costs and latency.
