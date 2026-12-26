@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-26 04:01
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 8/10) - BV‑SALA is an open‑core SDK that adds a cost‑tracking layer to any large‑language‑model (LLM) call, measuring actual spend versus a baseline and reporting savings. It helps teams quantify and reduce API bills, which is critical when scaling AI features in production.
+- **[What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780)** (arXiv cs.AI, 7/10) - Researchers showed that language‑model agents can look at the raw weight matrices of protein‑sequence models and predict biological properties without extra training. This suggests you can reuse existing model weights to extract domain knowledge, saving time building specialized tools.
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 7/10) - The paper presents a reproducible pipeline for training very small (under 100 million parameters) decoder‑only language models for medical question answering, using synthetic data and lightweight training. Developers can follow the steps to create cheap, on‑premise medical assistants without large GPU clusters.
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative launched a public platform that lets developers run inference on popular language models for free, with rate limits to prevent abuse. It lets engineers experiment with model calls without paying for cloud compute, speeding up prototyping.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code version 2.1.358 adds an auto‑mode improvement that automatically checks dangerous remove commands in Git Bash before executing them. This makes the code assistant safer to use when generating shell scripts.
+
 ## 2026-12-26 03:32
 
 - **[Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms](https://arxiv.org/abs/2612.40053)** (arXiv cs.AI, 7/10) - The Iris Safety Evaluations dataset, containing 1,500 human‑written conversations, is released for testing how well models refuse harmful requests while answering benign ones. Builders can use it to evaluate and improve the safety behavior of their AI assistants.
