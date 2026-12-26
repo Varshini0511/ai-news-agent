@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-26 11:31
+
+- **[New offer: GitHub Education pack](https://education.github.com/pack)** (GitHub Education pack, 8/10) - Verified students receive one month of Codédex Club premium membership for free. This offer is available to verified students starting November 1.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Anthropic released Claude Code version 2.1.358, adding an auto‑mode that automatically approves dangerous shell commands (e.g., “rm -rf *”) in Git Bash instead of prompting the user. This makes the coding assistant flow smoother and speeds up debugging for developers who rely on Claude for code generation.
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative opened a public beta of a shared‑GPU inference service that lets developers run AI models without owning hardware. This lowers cost and eliminates the setup overhead for teams that just want to test or prototype models.
+
 ## 2026-12-26 11:01
 
 - **[Google Flow Agent](https://www.producthunt.com/products/google-flow)** (Product Hunt, 7/10) - Google introduced Flow Agent, a chat‑based tool that creates a 60‑second video with voice‑over and music from a single prompt. Builders can quickly generate video content for demos or marketing without separate editing software.
