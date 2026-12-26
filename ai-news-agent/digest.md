@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-26 21:31
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - Model Context Protocol (MCP) server version 2.10.0 adds new packages for handling model context, filesystem access, and memory storage, and updates existing components. These packages help developers build AI agents that can keep track of conversation state and interact with files, simplifying agent development.
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 6/10) - Frontier AI released an open-source large language model that can run on a typical laptop, about a year after its initial announcement. This lets developers experiment locally without needing cloud compute, saving cost and preserving data privacy.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code v2.1.358 improves the “auto mode” on Windows so it can automatically confirm dangerous commands like “rm -rf *” when the target isn’t fully specified. This reduces friction when using the code assistant in a terminal, making it safer to run generated commands.
+
 ## 2026-12-26 21:02
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server library was upgraded to version 2.10.0, adding new packages for filesystem and memory‑based model contexts and updating existing modules. These updates simplify building AI agents that need to store and retrieve data across interactions, which helps .NET and Azure developers create more robust agent‑based applications.
