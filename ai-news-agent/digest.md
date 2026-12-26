@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-26 00:02
+
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 7/10) - A new service called Inference Cooperative lets developers pool their GPU hardware so anyone can run model inference without owning the equipment. This makes it cheaper and faster to test large models during development.
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA Savings Layer is an open‑core SDK that records how much money a large language model (LLM) application saves by applying optimizations such as caching or pruning. It gives developers clear numbers to justify and tune cost‑saving measures.
+- **[QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime](https://arxiv.org/abs/2612.40075)** (arXiv cs.AI, 7/10) - QuickGameBench is a new benchmark that runs 20 short browser games where the AI must think and act within real‑time limits. It lets developers compare how fast and reliable their agents are in live settings.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - MCP server version 2.10.0 publishes updated packages for model context handling, filesystem access, and memory storage. These components make it easier to build agents that keep track of long‑running conversations and data.
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 6/10) - A paper presents a step‑by‑step workflow for building tiny (under 100 million parameters) language models that answer medical questions, using synthetic data and lightweight training. Builders can follow the recipe to create domain‑specific assistants without needing massive compute resources.
+
 ## 2026-12-25 23:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - The BV‑SALA Savings Layer is released as an open‑core SDK that measures the cost impact of LLM optimizations by logging workloads, baseline costs, and counterfactuals. It gives engineers concrete numbers to prove that prompt engineering, model selection, or caching actually reduces spend.
