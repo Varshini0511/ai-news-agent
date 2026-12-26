@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-26 23:32
+
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 6/10) - An analysis on Hacker News traces how open-source AI models matching top-tier proprietary capabilities typically arrive on consumer hardware about 11 months later. This gives developers a practical timeline for planning when modern frontier features can be deployed locally.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated its Claude Code terminal tool to version 2.1.358, improving safety checks for dynamic file deletion commands in Windows Git Bash. This patch makes autonomous AI coding workflows more reliable for Windows developers.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 6/10) - The Model Context Protocol (MCP) project released version 2.10.0 of its standard server suite, updating the filesystem and core utility packages. Developers building AI agents can use these updated reference servers to safely connect language models to local data sources.
+
 ## 2026-12-26 23:02
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - A new collection of open‑source AI models that fit on a laptop has been released, arriving about a year after the original frontier‑size models. Developers can now run powerful models locally without cloud fees, which speeds prototyping and keeps data private.
