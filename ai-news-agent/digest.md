@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-26 09:01
+
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 7/10) - The Inference Cooperative project released a new service that lets developers pool GPU resources to run large language models cheaply. This lets you experiment with powerful models without buying expensive hardware.
+
 ## 2026-12-26 08:32
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated the Claude Code command-line tool to version 2.1.358, fixing how safety checks handle destructive commands in Git Bash on Windows. This helps Windows developers run automated agent workflows smoothly without unexpected prompt rejections.
