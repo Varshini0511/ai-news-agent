@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-26 19:02
+
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 6/10) - An analysis of AI progress shows that capabilities from top proprietary models historically become available in small, local open-source models about 11 months later. This timeline helps developers forecast when frontier AI features can be cost-effectively self-hosted on developer laptops.
+- **[Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks)** (Hacker News, 6/10) - An independent benchmark test evaluated Amazon's Ergo coding model on the DeepSWE software engineering suite, where it ranked 26th out of 27 models despite beating Claude 3.5 Opus on specific sub-tests. The detailed results provide realistic performance data for developers choosing automated coding agents.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic updated its Claude Code terminal agent to version 2.1.358, fixing permission prompts for destructive file commands in Windows Git Bash. This patch provides a smoother and safer experience for developers running automated coding sessions on Windows.
+
 ## 2026-12-26 18:31
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - Frontier AI released a set of open‑source language models that can run on a standard laptop. This lets developers experiment with large‑model capabilities locally without needing cloud resources.
