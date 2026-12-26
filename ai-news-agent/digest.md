@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-26 06:31
+
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - A new service called Inference Cooperative launched, offering shared compute for running large language models via a public API. It lets developers experiment with big models at a lower cost without managing their own hardware.
+
 ## 2026-12-26 06:02
 
 - **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative is an open‑source platform that lets multiple users share GPU resources for running AI models. It can lower the cost of running inference for small teams or hobby projects.
