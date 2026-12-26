@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-26 10:32
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic released Claude Code version 2.1.358, fixing how auto mode handles target paths for file removal commands in Windows Git Bash. This makes CLI-based AI coding assistants safer and more reliable when executing terminal operations on Windows.
+
 ## 2026-12-26 10:02
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic released version 2.1.358 of Claude Code, improving safety checks when executing file deletion commands in Windows Git Bash during autonomous mode. This patch makes command-line AI coding agents safer and more reliable when performing file system operations on Windows.
