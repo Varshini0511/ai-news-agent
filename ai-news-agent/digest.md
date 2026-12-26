@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-26 09:31
+
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative launched a community‑run platform that lets developers share GPU resources to run large language models at lower cost. It lets builders run inference without paying full cloud fees, making experimentation cheaper.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic released Claude Code version 2.1.358 with an improved auto‑mode that correctly handles ambiguous ‘rm’ commands in Git Bash scripts. The fix reduces accidental file deletions when using Claude for code‑writing, improving safety for developers.
+
 ## 2026-12-26 09:01
 
 - **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 7/10) - The Inference Cooperative project released a new service that lets developers pool GPU resources to run large language models cheaply. This lets you experiment with powerful models without buying expensive hardware.
