@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-26 07:31
+
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - The Inference Cooperative launched a public service that lets anyone run open‑source language models on shared GPU hardware without paying for cloud credits. Builders can experiment with large models quickly and cheaply, which speeds up prototyping of agents, RAG pipelines, or custom AI features.
+
 ## 2026-12-26 06:31
 
 - **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - A new service called Inference Cooperative launched, offering shared compute for running large language models via a public API. It lets developers experiment with big models at a lower cost without managing their own hardware.
