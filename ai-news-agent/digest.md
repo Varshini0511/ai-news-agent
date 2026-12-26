@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-26 17:31
+
+- **[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)** (Hacker News, 8/10) - Superintelligence 1, a 72.9 million‑parameter language model, claims state‑of‑the‑art reasoning ability. Its modest size lets developers experiment with strong reasoning without massive compute.
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 6/10) - A new set of open‑source AI models that match frontier performance now fit on a laptop‑sized device. Developers can run strong models locally, avoiding cloud latency and costs.
+
 ## 2026-12-26 17:03
 
 - **[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)** (Hacker News, 7/10) - Researchers introduced Superintelligence 1, a tiny 72.9-million parameter reasoning model designed to deliver high logical performance at a fraction of standard model sizes. It is useful for developers building fast, lightweight agentic workflows that must execute locally on resource-constrained devices.
