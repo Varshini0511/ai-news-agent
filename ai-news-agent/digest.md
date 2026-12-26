@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-26 02:31
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 8/10) - BV‑SALA Savings Layer is an open‑core SDK that records a model’s workload, calculates a cost baseline, and measures savings after applying optimizations. It gives developers concrete numbers to prove and improve the economics of their LLM applications.
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 7/10) - The Inference Cooperative launched a shared platform where developers can rent spare GPU capacity to run model inference. This lets engineers test and deploy models without buying expensive hardware, cutting costs and speeding up iteration.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 7/10) - GRAM introduces a retrieval system that uses graph relationships and modality cues to fetch the right multimodal data for knowledge‑graph‑augmented generation. Builders can plug it into agents that need more accurate, context‑aware answers from structured data.
+- **[GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning](https://arxiv.org/abs/2612.39907)** (arXiv cs.AI, 7/10) - GeoTENET is a plan‑execute‑revise framework that separates planning mistakes from execution errors in geospatial reasoning agents. It helps developers create reliable map‑based tools by pinpointing where a workflow went wrong.
+
 ## 2026-12-26 02:02
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA Savings Layer is an open‑core SDK that adds cost‑tracking and counterfactual analysis to LLM applications. Developers can integrate it to see how much money their optimisation tricks are really saving.
