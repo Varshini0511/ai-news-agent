@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-26 05:01
+
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 7/10) - Inference Cooperative opened a shared‑GPU service where developers can run open‑source large language models without paying for their own hardware. It provides cheap, on‑demand compute for testing and building AI apps, which speeds up prototyping for engineers.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic shipped Claude Code v2.1.358, adding a safety check that automatically blocks risky shell commands like "rm -rf *" instead of just warning the user. This makes the code‑writing assistant safer to use in automated scripts and reduces the chance of accidental file deletion.
+
 ## 2026-12-26 04:32
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that records how much money a large language model application saves compared to a baseline, by logging usage and applying known optimizations. Developers can plug it into their services to prove cost‑efficiency to stakeholders or to control spending.
