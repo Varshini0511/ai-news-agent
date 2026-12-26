@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-26 06:02
+
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - Inference Cooperative is an open‑source platform that lets multiple users share GPU resources for running AI models. It can lower the cost of running inference for small teams or hobby projects.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code v2.1.358 updates the auto‑mode feature to safely handle commands like ‘rm’ that lack an explicit target in Git Bash. This prevents accidental file deletion when using Anthropic’s coding assistant.
+
 ## 2026-12-26 05:31
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 now automatically checks dangerous delete commands like ‘rm -rf *’ when they are hidden inside a Bash script, instead of asking for confirmation or refusing. This helps developers avoid accidental file deletions when they use the AI coding assistant in their terminal.
