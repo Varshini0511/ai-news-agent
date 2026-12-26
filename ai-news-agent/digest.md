@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-26 01:01
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that tracks exactly how much money a large language model (LLM) application saves by applying known optimizations. It lets developers see the cost impact of prompt engineering, model choice, and caching, which helps keep AI services affordable.
+- **[A Policy-Driven Automated Red-Teaming Framework for Large Language Models](https://arxiv.org/abs/2612.39937)** (arXiv cs.AI, 7/10) - The Policy‑Driven Automated Red‑Teaming Framework lets teams define safety policies and automatically generate attacks that test whether a language model obeys those rules. It provides a repeatable way to evaluate model security before deployment.
+- **[T3 Code v0.1.18](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18)** (T3 Code releases, 7/10) - T3 Code 0.1.18 introduces a usage dashboard, built‑in GitHub Copilot integration, and a shareable card that summarizes a year’s coding activity across machines. These features help developers track model usage, collaborate, and streamline code generation in their projects.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 6/10) - GRAM introduces a retrieval system that looks at both the meaning of a query and the structure of a knowledge graph to fetch multimodal (text‑and‑image) evidence. Builders can use it to improve how AI agents answer questions that rely on linked data, such as product catalogs or scientific databases.
+
 ## 2026-12-26 00:31
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that adds cost‑accounting and optimization hooks to any large language model application. It lets you measure exactly how much a request costs and compare it to a cheaper alternative, helping you control API spend.
