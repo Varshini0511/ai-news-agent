@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-26 01:31
+
+- **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 8/10) - BV‑SALA is an open‑core SDK that records the exact workload, baseline cost, and a counterfactual to measure cost savings from LLM optimizations. Developers can integrate it into their applications to prove and track monetary benefits of prompt engineering or model quantization.
+- **[Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)** (Hacker News, 7/10) - A blog post argues that a coding agent can be built using only the Bash shell and standard command‑line tools. This shows developers they can prototype agents without needing complex frameworks, reducing setup time.
+- **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 7/10) - Inference Cooperative is a community‑run service that lets users run large language models on shared GPU resources for free or low cost. Builders can test models without buying their own hardware, speeding up experimentation.
+- **[Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)** (arXiv cs.AI, 7/10) - Researchers present a step‑by‑step workflow for creating small (under 100 million parameters) decoder‑only language models for medical question answering, using synthetic data generation and fine‑tuning. Engineers can follow the guide to build domain‑specific models without needing massive compute.
+- **[GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation](https://arxiv.org/abs/2612.39857)** (arXiv cs.AI, 7/10) - GRAM introduces a retriever that uses graph relationships to select multimodal evidence (text, images) for knowledge‑graph‑augmented generation. This helps builders create more accurate RAG pipelines when their data is organized as a graph.
+
 ## 2026-12-26 01:01
 
 - **[BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)](https://arxiv.org/abs/2612.39856)** (arXiv cs.AI, 7/10) - BV‑SALA is an open‑core SDK that tracks exactly how much money a large language model (LLM) application saves by applying known optimizations. It lets developers see the cost impact of prompt engineering, model choice, and caching, which helps keep AI services affordable.
