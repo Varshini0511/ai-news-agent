@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-26 12:31
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Anthropic released version 2.1.358 of Claude Code, improving how its auto-execution mode handles file deletion commands in Windows Git Bash environments. This fix prevents unexpected execution refusals, making terminal-based AI coding workflows smoother for Windows developers.
+
 ## 2026-12-26 12:03
 
 - **[Inference Cooperative](https://docs.inference.coop/)** (Hacker News, 6/10) - The Inference Cooperative opened a community marketplace where developers can list and rent GPU capacity for running AI inference jobs. It lets you tap into spare compute power at lower cost, so you can test or deploy models without buying your own hardware.
