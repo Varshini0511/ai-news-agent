@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-27 22:01
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - MCP server version 2.10.0 releases updated packages for the Model Context Protocol, adding newer filesystem and memory modules. Builders can use these modules to store and retrieve data inside AI agents more easily.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - A new algorithm called JSON Huang lets you parse JSON data on GPUs instead of CPUs. This speeds up loading large training or inference datasets, saving time for AI engineers.
+- **[T3 Code Nightly 0.1.19-nightly.20261227.6898 (3d592c3f6405)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261227.6898)** (T3 Code releases, 6/10) - The T3 Code nightly build 0.1.19 fixes a Windows bug where reverting files could delete unrelated files via directory junctions. This makes the T3 development environment more reliable for engineers writing AI‑augmented code.
+
 ## 2026-12-27 21:31
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server suite was updated to version 2.10.0, adding new packages for file‑system access, in‑memory storage, and sequential thinking. These components make it easier to build stateful AI agents that can read files, remember context, and plan step‑by‑step.
