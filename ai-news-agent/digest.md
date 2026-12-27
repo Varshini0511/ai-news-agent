@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-27 06:01
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server suite released version 2.10.0, updating packages like server‑filesystem and server‑memory with bug fixes and new APIs for shared state management. These improvements simplify building multi‑step AI agents that need to coordinate data across components.
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 6/10) - Open‑source large language models have been released that can run on a typical laptop, arriving about a year after earlier announcements. This lets developers prototype and test AI locally without cloud costs or data‑privacy concerns.
+
 ## 2026-12-27 05:32
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server packages were upgraded to version 2.10.0, including newer releases of file‑system, memory, and sequential‑thinking modules. These updates simplify building and coordinating AI agents that need shared state or persistent storage.
