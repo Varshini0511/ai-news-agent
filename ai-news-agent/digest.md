@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-27 02:31
+
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - Open‑source groups released new large language models that can run on a typical laptop, bringing frontier‑level capabilities to local hardware. This lets engineers experiment, fine‑tune, and deploy powerful models without paying for cloud compute.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server packages were updated, adding new versions of filesystem, memory, and other modules. These components let developers build AI agents that share context across tools, making it easier to create custom pipelines.
+- **[T3 Code Nightly 0.1.19-nightly.20261227.6859 (e642c1fa8fc2)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261227.6859)** (T3 Code releases, 6/10) - T3 Code released a nightly build that adds private‑network linking, shared‑thread management, and background updates. This helps developers collaborate on AI‑generated code across machines without needing external tunneling services.
+
 ## 2026-12-27 02:01
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code 2.1.358 adds a smarter auto‑mode on Windows that will automatically confirm dangerous commands like `rm -rf *` when the target file name isn’t explicitly shown. This prevents accidental file deletions while you’re writing or editing scripts, saving time and avoiding costly mistakes.
