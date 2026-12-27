@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-27 01:02
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - MCP (Model Context Protocol) server version 2.10.0 releases updated npm packages for filesystem, memory, and other components. The updates give developers newer, more stable building blocks for creating AI agents and context handling.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 6/10) - Claude Code version 2.1.358 adds an improvement where the auto mode now correctly handles a 'rm' command typed after a directory change in Git Bash. This reduces accidental prompts and makes the coding assistant smoother for developers.
+
 ## 2026-12-27 00:31
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code for Windows now automatically handles a dangerous “rm” command when the target isn’t written out (e.g., after “cd .. && rm -rf *”), instead of stopping and asking the user. This makes the AI coding assistant safer and faster for developers who run command‑line snippets.
