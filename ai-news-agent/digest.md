@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-27 04:31
+
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - A new generation of open‑source language models that can run on a laptop‑sized device was announced, roughly a year after the last major release. This lets developers experiment with powerful models locally without needing cloud resources, reducing latency and cost.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - MCP (Model Context Protocol) servers version 2.10.0 was released, adding updated packages for filesystem, memory, and sequential thinking support. The new versions simplify building multi‑step AI agents that need persistent state and file‑system interactions.
+- **[How BART Works](https://gaissmai.github.io/bart/)** (Hacker News, 6/10) - A concise article explains how the BART model (Bidirectional and Auto‑Regressive Transformers) works and how to fine‑tune it for summarization and translation. Understanding BART helps developers choose the right model for tasks that need both understanding and generation.
+
 ## 2026-12-27 04:01
 
 - **[rust-v0.181.0-alpha.26](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26)** (OpenAI Codex releases, 8/10) - OpenAI published version 0.181.0‑alpha.26 of the Rust client library for Codex, adding new endpoints and bug fixes. Rust developers can now call Codex directly from their applications, simplifying code‑generation integration in systems programming.
