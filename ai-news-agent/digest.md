@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-27 08:01
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new modules for file‑system access and sequential thinking. These modules make it easier to build autonomous agents that keep state and interact with local files.
+- **[T3 Code v0.1.18](https://www.producthunt.com/products/t3-code)** (Product Hunt, 7/10) - T3 Code 0.1.18 is an open‑source desktop app that lets you launch multiple coding agents from one interface. It simplifies managing AI‑driven code‑generation tools during development.
+- **[ElevenLabs Voice Design v4](https://www.producthunt.com/products/elevenlabs-academy)** (Product Hunt, 7/10) - ElevenLabs Voice Design v4 lets you create realistic synthetic voices by describing them in plain text. Developers can add custom voiceovers to apps without recording audio themselves.
+- **[Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)** (Hacker News, 6/10) - Intel released driver updates for its D270 GPU that improve compatibility with the latest AI models. Developers targeting Windows or Linux can now run inference faster on inexpensive hardware.
+
 ## 2026-12-27 07:31
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - Open‑source frontier AI models that can run on a laptop have been released, bringing large‑language‑model capabilities to local hardware. This lets developers prototype and test AI applications without paying for cloud compute or dealing with network latency.
