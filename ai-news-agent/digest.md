@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-27 10:02
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server repository updated to version 2.10.0, releasing new builds for the official filesystem and testing packages. This provides developers building LLM (large language model) agents with more stable reference implementations for connecting models to local data sources.
+
 ## 2026-12-27 09:31
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - Frontier AI announced open‑source language models that can run on a laptop, roughly a year after earlier attempts. Running a model locally lets developers experiment without cloud costs or latency.
