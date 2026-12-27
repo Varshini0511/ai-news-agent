@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-27 11:03
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - MCP server version 2.10.0 adds updated packages for model‑context handling, filesystem access, memory management, and sequential thinking. These components simplify building AI agents that need to store state or interact with files.
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - Frontier AI released a set of open‑source language models that can run on a typical laptop. This lets developers experiment with large models locally without needing cloud resources.
+- **[Dither is a programming language for creative coding](https://dither-lang.netlify.app/)** (Hacker News, 6/10) - Dither is a new programming language designed for creating visual and interactive art with code. Its built‑in graphics primitives make it easier to prototype AI‑driven creative applications.
+
 ## 2026-12-27 10:32
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) project released version 2.10.0 of its core server packages, including updates to the filesystem and reference implementation servers. Developers building AI agents can use these updated open-source packages to safely connect LLMs (Large Language Models) to local file systems and developer tools.
