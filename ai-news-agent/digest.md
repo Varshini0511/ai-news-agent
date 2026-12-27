@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-27 03:31
+
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - A new open‑source large language model that runs on laptop‑class hardware has been released. This lets developers experiment with powerful models locally without paying for cloud compute.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 6/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new releases of the filesystem and memory modules and a refreshed package registry. These updates make it easier to build stateful AI agents that can store and retrieve data across calls.
+
 ## 2026-12-27 03:01
 
 - **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 added a smarter auto‑mode that can recognise and confirm dangerous "rm -rf *" commands typed after a directory change, instead of just asking or blocking. This reduces accidental file deletions when using Claude Code for scripting assistance.
