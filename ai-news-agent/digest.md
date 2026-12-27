@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-27 02:01
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code 2.1.358 adds a smarter auto‑mode on Windows that will automatically confirm dangerous commands like `rm -rf *` when the target file name isn’t explicitly shown. This prevents accidental file deletions while you’re writing or editing scripts, saving time and avoiding costly mistakes.
+- **[rust-v0.181.0-alpha.25](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25)** (OpenAI Codex releases, 7/10) - OpenAI’s Codex rust‑v0.181.0‑alpha.25 release updates the Rust code‑generation model with better handling of recent language features and bug fixes. Rust developers can get more accurate code suggestions and completions, speeding up development in a language that’s growing in systems and AI tooling.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server package v2.10.0 ships new versions of the filesystem, memory, and sequential‑thinking modules, plus a fresh server‑everything bundle. These components let developers build AI agents that can read/write files, retain state, and reason step‑by‑step, making it easier to construct robust applications and RAG pipelines.
+
 ## 2026-12-27 01:31
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - Open‑source AI models that fit on a laptop have been released about 11 months after the original Frontier AI announcement. Developers can now run and test large language models locally without paying for cloud resources.
