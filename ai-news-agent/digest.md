@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-27 00:31
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code for Windows now automatically handles a dangerous “rm” command when the target isn’t written out (e.g., after “cd .. && rm -rf *”), instead of stopping and asking the user. This makes the AI coding assistant safer and faster for developers who run command‑line snippets.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server was upgraded to version 2.10.0 and now includes new packages for file‑system access, memory storage, and a package‑version registry. These additions let developers build AI agents that can read/write files and retain state more easily.
+
 ## 2026-12-27 00:18
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - Frontier AI released open‑source language models that can run on laptop‑sized hardware, arriving about 11 months after the original announcement. This lets developers experiment with large models locally, avoiding cloud costs and latency.
