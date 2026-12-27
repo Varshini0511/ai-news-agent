@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-27 11:31
+
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - Frontier AI released a laptop‑sized version of its open‑source language model that can run locally on a consumer laptop. This lets developers experiment with a full‑size model without cloud costs, making prototyping and offline work easier.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new modules for file‑system access and memory handling. These updates make it simpler to build AI agents that read/write files or keep short‑term state, which is useful for .NET and Azure developers.
+
 ## 2026-12-27 11:03
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - MCP server version 2.10.0 adds updated packages for model‑context handling, filesystem access, memory management, and sequential thinking. These components simplify building AI agents that need to store state or interact with files.
