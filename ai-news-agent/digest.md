@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-27 03:01
+
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 added a smarter auto‑mode that can recognise and confirm dangerous "rm -rf *" commands typed after a directory change, instead of just asking or blocking. This reduces accidental file deletions when using Claude Code for scripting assistance.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - MCP servers version 2.10.0 released updated packages for the Model Context Protocol, including new versions of server‑filesystem and server‑memory modules. These updates give .NET and Azure developers more reliable tools for managing files and memory when building AI agents.
+- **[How BART Works](https://gaissmai.github.io/bart/)** (Hacker News, 6/10) - A tutorial explained how the BART model (Bidirectional and Auto-Regressive Transformers) processes text for summarization and translation. Understanding BART helps developers choose a ready‑made model for tasks that need both encoding and decoding of language.
+
 ## 2026-12-27 02:31
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - Open‑source groups released new large language models that can run on a typical laptop, bringing frontier‑level capabilities to local hardware. This lets engineers experiment, fine‑tune, and deploy powerful models without paying for cloud compute.
