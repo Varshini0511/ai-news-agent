@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-27 05:32
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server packages were upgraded to version 2.10.0, including newer releases of file‑system, memory, and sequential‑thinking modules. These updates simplify building and coordinating AI agents that need shared state or persistent storage.
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - Frontier AI released a set of open‑source language models that can run on a laptop-sized computer. Developers can experiment with large‑scale models locally without needing expensive cloud resources.
+- **[rust-v0.181.0-alpha.27](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27)** (OpenAI Codex releases, 7/10) - OpenAI updated its Codex library for Rust to version 0.181.0‑alpha.27, adding bug fixes and new code‑completion helpers. Rust developers can now integrate AI‑generated code suggestions more easily into their projects.
+
 ## 2026-12-27 05:01
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - MCP server version 2.10.0 adds updated packages for the Model Context Protocol, including filesystem and memory back‑ends. This makes it easier to build stateful AI agents that need persistent storage and reasoning components.
