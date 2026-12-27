@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-27 14:03
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 6/10) - The reference server packages for the Model Context Protocol (MCP)—an open standard for connecting AI models to external tools and data—received version 2.10.0 updates. Developers using MCP can update their filesystem and utility servers to get the latest protocol fixes for LLM tool integrations.
+
 ## 2026-12-27 13:49
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The reference servers for the Model Context Protocol (MCP)—an open standard for connecting AI models to external data and tools—received update version 2.10.0. This update provides stability and package improvements for standard filesystem and utility connectors used when building LLM (Large Language Model) agents.
