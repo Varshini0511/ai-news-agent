@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-27 07:01
+
+- **[rust-v0.181.0-alpha.28](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28)** (OpenAI Codex releases, 8/10) - OpenAI published Codex version rust‑v0.181.0‑alpha.28, which improves Rust code generation and fixes several bugs. This gives Rust developers more reliable AI‑driven autocomplete and reduces time spent writing boilerplate.
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - Frontier AI announced open‑source language models that can run on a laptop, about 11 months after the initial research. Developers can now experiment with large models locally, avoiding cloud costs and latency.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server suite was upgraded to v2.10.0, adding new packages for filesystem, memory, and sequential‑thinking services. These updates simplify building multi‑step AI agents that run on your own servers.
+
 ## 2026-12-27 06:31
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - Frontier AI released a set of open‑source language models that run on a laptop‑sized device, arriving about 11 months after their earlier announcement. This lets developers experiment with powerful models locally without needing cloud resources, saving cost and improving privacy.
