@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-27 23:03
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) project released version 2.10.0 of its official TypeScript servers, updating packages like the filesystem integration. This gives agent developers improved reference implementations for connecting LLMs (Large Language Models) safely to local file systems and execution environments.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind detailed specialized safety evaluations built to prevent Gemini models from assisting in automated codebreaking and cryptanalysis attacks. This provides insight into how frontier AI providers assess security risks and implement model safeguards.
+
 ## 2026-12-27 22:45
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) repository released version 2.10.0, featuring updates to reference servers like filesystem and memory context handlers. This provides agent developers with refined, standardized tooling for connecting AI models to local files and persistent user data.
