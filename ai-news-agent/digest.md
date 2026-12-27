@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-27 00:02
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - Model Context Protocol (MCP) servers version 2.10.0 updates several npm packages, adding new filesystem and memory modules and bumping other components. These ready‑made server modules let engineers quickly build context‑aware AI agents without writing low‑level integration code.
+- **[v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)** (Claude Code releases, 7/10) - Claude Code version 2.1.358 adds improved auto‑mode handling for ambiguous "rm" commands in Git Bash, automatically deciding whether to execute or refuse them. This reduces manual confirmation steps and speeds up coding workflows that rely on Claude’s code‑assistant.
+- **[rust-v0.181.0-alpha.24](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24)** (OpenAI Codex releases, 7/10) - OpenAI Codex released rust‑v0.181.0‑alpha.24, which includes bug fixes and better type‑inference for Rust code suggestions. Rust developers can now get more accurate AI‑generated code, improving productivity and reducing post‑generation edits.
+
 ## 2026-12-26 23:32
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 6/10) - An analysis on Hacker News traces how open-source AI models matching top-tier proprietary capabilities typically arrive on consumer hardware about 11 months later. This gives developers a practical timeline for planning when modern frontier features can be deployed locally.
