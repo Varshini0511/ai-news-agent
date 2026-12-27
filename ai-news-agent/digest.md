@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-27 05:01
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - MCP server version 2.10.0 adds updated packages for the Model Context Protocol, including filesystem and memory back‑ends. This makes it easier to build stateful AI agents that need persistent storage and reasoning components.
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - Frontier AI released open‑source language models that can run on a laptop, about a year after the original announcement. This lets developers experiment with large models locally without needing cloud resources.
+- **[WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)** (Hacker News, 7/10) - WorldFlow is a large‑scale text‑to‑video generation system that operates in a compact representation space, enabling faster video synthesis. Developers can experiment with AI video generation without needing massive GPU clusters.
+- **[Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer)** (Hacker News, 6/10) - The Offline 2026 IRS Schedule C bank CSV categorizer uses an AI model to automatically label bank transaction rows for self‑employment tax filing. It demonstrates a practical way to apply language models to financial data processing.
+
 ## 2026-12-27 04:31
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 7/10) - A new generation of open‑source language models that can run on a laptop‑sized device was announced, roughly a year after the last major release. This lets developers experiment with powerful models locally without needing cloud resources, reducing latency and cost.
