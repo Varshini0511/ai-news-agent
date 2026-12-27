@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-27 22:45
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) repository released version 2.10.0, featuring updates to reference servers like filesystem and memory context handlers. This provides agent developers with refined, standardized tooling for connecting AI models to local files and persistent user data.
+
 ## 2026-12-27 22:31
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server suite was updated to version 2.10.0, adding new packages for filesystem access, in‑memory storage, and sequential thinking. These updates make it easier to build stateful AI agents that can read files, remember data, and plan step‑by‑step.
