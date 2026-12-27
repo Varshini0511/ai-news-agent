@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-27 06:31
+
+- **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - Frontier AI released a set of open‑source language models that run on a laptop‑sized device, arriving about 11 months after their earlier announcement. This lets developers experiment with powerful models locally without needing cloud resources, saving cost and improving privacy.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - MCP (Model Context Protocol) servers version 2.10.0 adds updated npm packages for model‑context handling, file‑system access, and sequential thinking. The new packages make it easier to build stateful AI agents that can read files and maintain a memory chain.
+- **[Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)** (Hacker News, 6/10) - Parrot is an open‑source tool that examines a codebase and automatically generates passing unit tests without needing to write test logic. It can speed up test coverage for AI projects by filling gaps in regression testing.
+
 ## 2026-12-27 06:15
 
 - **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)** (Hacker News, 8/10) - A new open‑source AI model named Frontier AI was released that can run on a typical laptop without special hardware. This lets developers prototype and test ideas locally, avoiding cloud costs and latency.
