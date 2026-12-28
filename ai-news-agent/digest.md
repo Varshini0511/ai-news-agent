@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-28 00:31
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - MCP (Model Context Protocol) released server version 2.10.0, adding updated packages for file system, memory, and sequential‑thinking handling. The upgrade gives developers a more stable foundation for building AI agents that need to manage state and data across calls.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - Researchers released an algorithm called JSON Huang that lets GPUs read and write JSON data much faster. This can speed up AI services that need to handle large amounts of JSON, such as API responses or data pipelines.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind added built‑in cryptanalysis checks to its Gemini model to detect and block attempts at extracting secret keys. This extra safety layer helps developers who use Gemini for code generation or security‑sensitive tasks.
+
 ## 2026-12-28 00:01
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new modules for file system access and sequential thinking. These updates give AI agent developers fresh building blocks for creating more capable, stateful agents.
