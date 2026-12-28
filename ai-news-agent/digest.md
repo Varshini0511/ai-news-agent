@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-28 16:31
+
+- **[FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)** (Hacker News, 7/10) - FastAPI now includes built‑in support for the Model Context Protocol (MCP) through the FastMCP extension. This lets developers add state‑aware AI agents to their FastAPI services without writing custom plumbing.
+- **[rust-v0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 7/10) - OpenAI released rust‑v0.181.0‑alpha.34 of the Codex client library for the Rust language. The update adds the latest completion endpoints and bug fixes, making it easier for Rust developers to generate code with Codex.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind has added dedicated cryptanalysis safeguards to its Gemini model. The protection helps prevent the model from being used to break encryption, which is important for secure AI applications.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 6/10) - Version 2.10.0 of the MCP server packages was published, including updates to server‑everything, server‑filesystem, server‑memory, and server‑sequential‑thinking. These upgrades improve stability and features for developers building AI agents that need persistent context storage.
+
 ## 2026-12-28 16:02
 
 - **[FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)** (Hacker News, 7/10) - FastAPI added built‑in support for the Model Context Protocol (MCP) through the FastMCP extension. This lets developers expose stateful, multi‑step AI agents as standard web endpoints without writing custom integration code.
