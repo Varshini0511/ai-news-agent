@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-28 10:45
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) project released updates for its reference server ecosystem, including filesystem and utility packages. This provides updated tools for developers building standard context connections between LLMs and local environments.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - Engineers published JSON Huang, a high-throughput algorithm designed to parse large JSON files directly on GPUs. This is useful for building high-performance data preprocessing pipelines required for Retrieval-Augmented Generation (RAG) and LLM training datasets.
+
 ## 2026-12-28 10:31
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server v2.10.0 adds updated packages for filesystem access, memory storage, and sequential thinking, and publishes a new version of the core server. These components let developers create agents that can read files, keep short‑term memory, and execute step‑by‑step plans on any cloud or on‑prem environment.
