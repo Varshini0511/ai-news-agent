@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-28 08:02
+
+- **[Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)** (Hacker News, 7/10) - Researchers combined the Lean formal proof assistant with Alibaba's Qwen open-weight model to dramatically improve its mathematical reasoning abilities. This demonstrates how integrating formal logic checkers into AI workflows can significantly boost accuracy on complex problem-solving tasks.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) project updated its core reference packages, releasing new versions of the filesystem and everything server components. This provides bug fixes and performance updates for developers connecting AI agents to local data sources using the MCP open standard.
+- **[visiongrep](https://www.producthunt.com/products/visiongrep)** (Product Hunt, 7/10) - Visiongrep was released as a command-line tool that allows developers and AI agents to search image directories using natural language prompts. It provides a simple primitive for building vision-aware AI agents and multimodal retrieval pipelines.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - Researchers published JSON Huang, a parallel algorithm designed to parse JSON data structures directly on GPUs. This is useful for high-throughput AI pipelines that need to process massive datasets or structured Large Language Model (LLM) outputs without CPU bottlenecking.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind announced specialized API safeguards in Gemini to prevent automated cryptanalysis attacks. This update is important for builders creating security analysis tools or handling cryptographic logic using Gemini APIs.
+
 ## 2026-12-28 07:32
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The open-source Model Context Protocol (MCP) project released version 2.10.0 of its official reference servers, updating standard packages like the filesystem server. This provides updated bug fixes and functionality for engineers building LLM agents that connect to local developer filesystems.
