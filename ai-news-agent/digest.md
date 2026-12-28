@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-28 12:31
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 9/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new modules for filesystem access, memory management and sequential thinking. The upgrades simplify building stateful AI agents that can read/write files and keep context across steps, useful for .NET/Azure developers using MCP.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 7/10) - Researchers introduced JSON Huang, an algorithm that parses JSON data directly on a GPU instead of the CPU. This speeds up large‑scale data loading for AI training pipelines, letting engineers feed more data faster.
+- **[Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)** (Hacker News, 6/10) - A blog post shows how to use the Astra and Fable language models to build a chess‑playing agent that selects moves and evaluates board state. It gives step‑by‑step code, so developers can reuse the pattern to create game‑playing or decision‑making agents with other models.
+
 ## 2026-12-28 12:02
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) project updated its official package ecosystem, releasing new versions of its reference filesystem and memory servers. This gives developers updated standard components when connecting AI LLM agents to local data stores and environment tools.
