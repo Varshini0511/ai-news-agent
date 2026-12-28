@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-28 21:18
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server suite was upgraded to version 2.10.0, publishing newer packages for filesystem access, memory handling and sequential‑thinking capabilities. These updates give AI builders fresh bug fixes and features for creating agents that can read files, retain state and reason step‑by‑step.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - Google DeepMind added dedicated cryptanalysis safeguards to its Gemini language model. The new safety checks prevent the model from being used to crack encryption, so developers can use Gemini without risking accidental security breaches.
+
 ## 2026-12-28 21:01
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - MCP released version 2.10.0, updating several server packages that handle model context, filesystem access, memory, and sequential thinking. These upgrades give developers more stable and feature‑rich building blocks for creating AI agents and pipelines.
