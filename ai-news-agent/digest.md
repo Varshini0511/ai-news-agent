@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-28 07:32
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The open-source Model Context Protocol (MCP) project released version 2.10.0 of its official reference servers, updating standard packages like the filesystem server. This provides updated bug fixes and functionality for engineers building LLM agents that connect to local developer filesystems.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - JSON Huang is a new parallel algorithm designed to parse large JSON files directly on GPUs instead of CPUs. This helps AI developers remove throughput bottlenecks when ingestion pipelines process massive JSON datasets for LLM training or vector database creation.
+- **[Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)** (Hacker News, 6/10) - Researchers improved Qwen open-source models' mathematical reasoning by fine-tuning them on data formalized in Lean 4, a proof assistant language. This demonstrates a practical technique for using formal logic tools to generate high-quality synthetic training data for complex AI reasoning.
+
 ## 2026-12-28 07:01
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new modules for file‑system access, memory handling, and sequential thinking. These upgrades make it easier to build stateful AI agents and integrate them into production services.
