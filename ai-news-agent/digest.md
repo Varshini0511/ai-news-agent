@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-28 17:03
+
+- **[FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)** (Hacker News, 8/10) - FastAPI now includes built-in support for the Model Context Protocol (MCP) through the FastMCP library. This makes it straightforward for Python web developers to turn existing API routes into standardized tools for AI agents.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 6/10) - The official repository for Model Context Protocol (MCP) reference servers released version 2.10.0, updating packages for file system access and general server tools. These standard packages help builders quickly connect AI models to local files and system memory.
+
 ## 2026-12-28 16:31
 
 - **[FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)** (Hacker News, 7/10) - FastAPI now includes built‑in support for the Model Context Protocol (MCP) through the FastMCP extension. This lets developers add state‑aware AI agents to their FastAPI services without writing custom plumbing.
