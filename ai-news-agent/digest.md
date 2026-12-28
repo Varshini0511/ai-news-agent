@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-28 13:01
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new memory, filesystem and sequential‑thinking components. These updates simplify building stateful AI agents that can be used from .NET or other platforms.
+- **[Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)** (Hacker News, 6/10) - A demo let the Astra language model and the Fable model play a complete game of chess against each other. The example shows how text models can be turned into interactive decision‑making agents for tasks like game playing.
+
 ## 2026-12-28 12:31
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 9/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new modules for filesystem access, memory management and sequential thinking. The upgrades simplify building stateful AI agents that can read/write files and keep context across steps, useful for .NET/Azure developers using MCP.
