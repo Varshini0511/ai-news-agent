@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-28 01:31
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new modules for file‑system access and sequential thinking. These modules make it easier to build AI agents that can read and write files or keep track of step‑by‑step plans without writing custom glue code.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - A researcher released an algorithm called JSON Huang that parses JSON data directly on graphics processing units (GPUs). This speeds up data loading for large AI training jobs, letting developers move more of their preprocessing onto the same hardware they use for model computation.
+
 ## 2026-12-28 01:01
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server suite was updated to version 2.10.0, adding new packages for file‑system access, in‑memory storage, and sequential thinking. These modules make it easier for developers to build AI agents that can read/write files, retain state, and reason step‑by‑step.
