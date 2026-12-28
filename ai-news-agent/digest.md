@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-28 09:02
+
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 7/10) - JSON Huang is a new parallel algorithm designed to parse JSON data extremely quickly on GPUs (Graphics Processing Units). It helps AI engineers speed up data preprocessing pipelines and process massive structured LLM outputs directly on graphics hardware.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server library updated to version 2.10.0, releasing updates for core filesystem and memory packages. This gives AI engineers building agent tools updated standard components for connecting LLMs to local data sources and external environments.
+
 ## 2026-12-28 08:31
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The open-source Model Context Protocol (MCP) repository released version 2.10.0, updating essential reference implementations like the filesystem server. This is useful for developers building AI agents, giving them updated standard integrations to safely connect LLMs to local tools and system resources.
