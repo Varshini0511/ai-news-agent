@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-28 09:31
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server package was updated to version 2.10.0, adding new modules for file‑system access, memory handling, and sequential thinking. These modules let .NET and Azure developers store context, retrieve files, and build step‑by‑step agent logic more easily.
+- **[Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)** (Hacker News, 7/10) - A project demonstrated how to use the Astra language model together with the Fable agent framework to play a game of chess. It shows a simple way to connect a model to an environment, which helps developers build AI agents that need to make sequential decisions.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind added dedicated cryptanalysis safeguards to its Gemini model to stop the model from being used to break encryption. Knowing these safeguards helps developers who integrate Gemini understand its security limits and compliance requirements.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - Researchers released "JSON Huang", an algorithm that can read and parse JSON data directly on a graphics processing unit (GPU). Faster JSON parsing speeds up data‑pre‑processing pipelines for large language models, saving time for developers.
+
 ## 2026-12-28 09:02
 
 - **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 7/10) - JSON Huang is a new parallel algorithm designed to parse JSON data extremely quickly on GPUs (Graphics Processing Units). It helps AI engineers speed up data preprocessing pipelines and process massive structured LLM outputs directly on graphics hardware.
