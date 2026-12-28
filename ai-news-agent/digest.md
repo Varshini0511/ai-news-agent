@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-28 15:01
+
+- **[FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)** (Hacker News, 8/10) - FastAPI, a popular Python web framework, added built‑in support for the Model Context Protocol (MCP) via the FastMCP extension. This lets developers expose language‑model‑driven agents as standard HTTP endpoints with minimal code.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol server packages were updated to version 2.10.0, including newer releases of server‑filesystem, server‑memory, and other components. Upgrading gives developers bug fixes and new features for building stateful AI agents.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind announced new cryptanalysis safeguards built into the Gemini model to prevent it from being used for breaking encryption. Builders get added compliance and safety guarantees when using Gemini in sensitive applications.
+
 ## 2026-12-28 14:31
 
 - **[FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)** (Hacker News, 8/10) - FastAPI now features integration with the Model Context Protocol (MCP) via FastMCP. This allows Python developers to easily convert web APIs into standardized tools that AI agents can call.
