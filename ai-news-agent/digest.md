@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-28 06:01
+
+- **[rust-v0.181.0-alpha.33](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.181.0-alpha.33 for Rust, adding new completions and bug fixes. Rust developers can now get AI‑generated code suggestions directly in their editors, speeding up development.
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server suite reached version 2.10.0, updating packages for file‑system access, memory, and sequential thinking. These improvements make it easier to build AI agents with persistent state and structured reasoning.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - Researchers released JSON Huang, an algorithm that parses JSON data using GPU acceleration. Faster JSON parsing can speed up data preprocessing for large‑scale language model pipelines.
+
 ## 2026-12-28 05:31
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - MCP (Model Context Protocol) server version 2.10.0 was released, adding updated packages for filesystem, memory, and sequential‑thinking services. The updated server lets developers build and coordinate AI agents more reliably and with better resource handling.
