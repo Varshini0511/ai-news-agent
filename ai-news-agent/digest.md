@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-28 04:31
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new modules for filesystem access, memory handling, and sequential thinking. These features let developers build more capable AI agents that can store state, read files, and reason step‑by‑step.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind announced new cryptanalysis safeguards built into its Gemini model to detect and block generation of code that could be used for breaking encryption. This helps developers using Gemini avoid unintentionally producing insecure or malicious content.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - Researchers released an algorithm called JSON Huang that parses JSON data directly on GPUs, making the operation several times faster. Faster JSON parsing reduces preprocessing bottlenecks in AI pipelines that ingest large JSON datasets.
+- **[T3 Code Nightly 0.1.19-nightly.20261228.6911 (1be7e267b443)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261228.6911)** (T3 Code releases, 6/10) - T3 Code released a nightly build (0.1.19) that removes DNS lookup delays during machine linking and improves thread handling. Faster linking and more stable threading benefit developers writing AI‑assisted code, especially in .NET environments where T3 integrates with IDEs.
+
 ## 2026-12-28 04:01
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server suite was updated to version 2.10.0, adding new npm packages for filesystem access, memory storage, and sequential‑thinking capabilities. These components let AI developers quickly assemble agents that remember state, read/write files, and plan step‑by‑step actions.
