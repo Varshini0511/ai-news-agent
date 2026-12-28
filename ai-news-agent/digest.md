@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-28 08:31
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The open-source Model Context Protocol (MCP) repository released version 2.10.0, updating essential reference implementations like the filesystem server. This is useful for developers building AI agents, giving them updated standard integrations to safely connect LLMs to local tools and system resources.
+- **[Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)** (Hacker News, 6/10) - Researchers demonstrated that training open-source Qwen models against Lean, a formal mathematical proof assistant, significantly boosts their math reasoning capabilities. This is useful for builders looking for actionable techniques to improve LLM (Large Language Model) precision on complex logical and mathematical tasks.
+
 ## 2026-12-28 08:02
 
 - **[Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)** (Hacker News, 7/10) - Researchers combined the Lean formal proof assistant with Alibaba's Qwen open-weight model to dramatically improve its mathematical reasoning abilities. This demonstrates how integrating formal logic checkers into AI workflows can significantly boost accuracy on complex problem-solving tasks.
