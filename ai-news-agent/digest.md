@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-28 03:02
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) open-source repository updated its core reference server packages to version 2.10.0, including improvements to filesystem management packages. This is useful for engineers using MCP to standardise context integration and connect AI agents to local files and system tools.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - JSON Huang is a new parallel algorithm designed to parse structured JSON text directly on Graphics Processing Units (GPUs). This helps developers accelerate high-throughput data processing pipelines, such as preparing raw datasets for model training or processing large documents for Retrieval-Augmented Generation (RAG).
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind introduced targeted safety guardrails and evaluation benchmarks to prevent Gemini models from being exploited for cryptanalysis. This provides developers building security tools with clear guidance on system boundaries and automated filtering behaviors within Gemini APIs.
+
 ## 2026-12-28 02:37
 
 - **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 7/10) - The official Model Context Protocol (MCP) project released version 2.10.0, updating standard reference server packages like the filesystem and everything servers. This provides developers building AI agents with updated reference tools and bug fixes for integrating external context.
