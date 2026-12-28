@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-28 06:31
+
+- **[v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)** (MCP servers releases, 8/10) - The Model Context Protocol (MCP) server packages were updated to version 2.10.0, adding new memory and filesystem modules. The updates make it easier to build AI agents that keep state and access files.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind announced built‑in cryptanalysis checks for its Gemini model to prevent the model from being used to break encryption. The safeguard helps keep AI tools from being misused for security attacks.
+- **[JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)** (Hacker News, 6/10) - A new algorithm called JSON Huang lets you parse large JSON files directly on a GPU, cutting the time needed to load data. Faster data loading speeds up the preprocessing step for training large models.
+
 ## 2026-12-28 06:01
 
 - **[rust-v0.181.0-alpha.33](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.181.0-alpha.33 for Rust, adding new completions and bug fixes. Rust developers can now get AI‑generated code suggestions directly in their editors, speeding up development.
