@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-29 11:56
+
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers introduced ReBound, a training‑free technique that removes unnecessary layers during the initial processing (prefill) of Mamba language models. This reduces latency and compute cost for anyone running Mamba models in production.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - The guide shows how to run voice activity detection, speech recognition, speaker verification, and small language models on a regular central processing unit (CPU) without a graphics processing unit (GPU). This lets developers add on‑device speech features to phones, embedded hardware, or low‑cost servers.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 7/10) - A new open‑source GPU‑accelerated environment and benchmark suite for large‑scale combinatorial optimization with reinforcement learning (RL) is released. Developers can use it to quickly test and scale their own RL agents on very big problem instances.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind announced new cryptanalysis safeguards built into Gemini, their large language model, to detect and block attempts to use the model for breaking encryption. This makes Gemini safer to integrate into products that handle sensitive data or need compliance guarantees.
+
 ## 2026-12-29 11:33
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - A new guide shows how to run speech and language models on regular CPUs without needing a GPU. This is useful for .NET and Azure developers who want on‑device inference on cost‑effective hardware.
