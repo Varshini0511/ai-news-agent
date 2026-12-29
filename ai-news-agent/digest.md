@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-29 20:02
+
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 8/10) - The paper introduces ReBound, a training‑free method that prunes Mamba model layers during the prefill stage to cut decoding time. Builders of Mamba‑based generators can apply it to speed up inference without retraining the model.
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 7/10) - Google announced three new models: Gemini Titanium (a large multimodal model), Nano Banana 3 (an edge‑optimized model), and Lyria 4 (a creative‑focused model). Developers can now access these models via Google AI Studio, giving more options for vision‑language tasks, on‑device inference, and creative generation.
+- **[Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)** (arXiv cs.AI, 6/10) - The authors propose a bagging and meta‑learning framework that combines multiple LLM prompts to automate literature screening for medical research. The approach can be adapted by developers to build more reliable LLM pipelines for document triage tasks.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 6/10) - A practical guide details techniques for running complete speech-to-text, voice activity detection, and small language model pipelines directly on standard CPUs without GPU hardware. This is useful for software engineers wanting to build private, low-cost on-device AI applications and voice tools without dedicated GPU infrastructure.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind implemented new security safeguards within Gemini to restrict automated cryptanalysis and code exploitation capabilities. This is important context for software and security engineers evaluating Gemini API safety guardrails for production applications.
+
 ## 2026-12-29 19:37
 
 - **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers released ReBound, a training‑free technique that removes unnecessary layers while a Mamba model processes the prompt, making the initial part of inference much faster. Developers can use it to cut compute costs and latency when serving large language models, especially for long inputs.
