@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-29 14:32
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - The CPUTalks guide demonstrates how to run voice activity detection, speech recognition, speaker verification, and small language models entirely on a CPU, without needing a GPU or NPU. Engineers can add on‑device speech and language features to apps that run on ordinary laptops or embedded hardware, reducing hardware cost and power consumption.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - ReBound is a training‑free technique that prunes the later layers of Mamba language models during the prompt‑prefill step, lowering the amount of work each token requires. This speeds up inference on existing Mamba models without hurting output quality, helping developers build faster LLM services.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 6/10) - A new benchmark suite provides GPU‑accelerated, massively parallel environments for training reinforcement‑learning agents on large combinatorial‑optimization problems. It lets practitioners quickly prototype and compare RL‑based solvers, accelerating development of optimization‑heavy AI applications.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind outlined specialized safeguards integrated into Gemini to prevent the model from performing actionable cryptographic attacks while still permitting safety research. This provides clear boundaries for developers building security tools or handling sensitive cryptographic code via the Gemini API.
+
 ## 2026-12-29 14:03
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - CPUTalks released a practical guide for running speech‑to‑text, speaker verification, and small language models entirely on a central processing unit (CPU) without a graphics processing unit (GPU). This enables developers, especially those targeting .NET or Azure edge services, to deploy voice features on inexpensive hardware.
