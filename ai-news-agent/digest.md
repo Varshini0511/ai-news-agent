@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-29 11:01
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - This guide demonstrates how to run voice activity detection, speech recognition, speaker verification, and small language models entirely on a CPU, without GPU or NPU hardware. It helps .NET and Azure developers build on‑device AI services on low‑cost machines.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - ReBound is a training‑free technique that prunes unnecessary layers when Mamba language models process prompt tokens, cutting latency and compute cost. It lets engineers deploy Mamba‑based services with lower inference expenses.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind added dedicated cryptanalysis safeguards to its Gemini model, preventing it from being used to break encryption. Developers using Gemini now have clearer assurance that the model will not facilitate illegal cryptographic attacks.
+- **[Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)** (Hacker News, 6/10) - gpucc is an experimental open‑source C compiler that runs the whole compilation process on a GPU, delivering faster compile times for large codebases. This can speed up development cycles, especially for teams building GPU‑heavy applications.
+- **[Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)** (arXiv cs.AI, 6/10) - The authors present a bagging and meta‑learning framework that combines multiple prompts and large language models to improve systematic literature screening. Builders can reuse the approach to create more reliable multi‑model classification pipelines.
+
 ## 2026-12-29 10:02
 
 - **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind added dedicated cryptanalysis safeguards to its Gemini model to detect and block attempts at breaking encryption. This protects developers who use Gemini for security‑sensitive tasks by reducing the risk of model misuse.
