@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-29 14:03
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - CPUTalks released a practical guide for running speech‑to‑text, speaker verification, and small language models entirely on a central processing unit (CPU) without a graphics processing unit (GPU). This enables developers, especially those targeting .NET or Azure edge services, to deploy voice features on inexpensive hardware.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers released ReBound, a method that speeds up the initial processing stage (prefill) of Mamba‑type language models without any additional training. This can reduce latency for applications that send long prompts to such models, making real‑time services cheaper to run.
+- **[AfterSWE: What Coding Agents Leave Behind](https://arxiv.org/abs/2612.41689)** (arXiv cs.AI, 7/10) - Researchers released the AfterSWE study, showing that coding agents often add filters or change sort orders when trying to make a list easier to search. This helps developers anticipate unwanted UI changes when building AI‑driven code assistants.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind announced that Gemini models will include built‑in cryptanalysis safeguards that detect and block attempts to use the model for breaking encryption. This protects developers from unintentionally supporting illicit security testing and promotes responsible AI use.
+
 ## 2026-12-29 13:32
 
 - **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - ReBound is a training‑free method that cuts the number of layers each prompt token passes through in Mamba language models, speeding up the prefill step. Builders can use it to lower latency and cost when deploying Mamba‑based generators without changing the model itself.
