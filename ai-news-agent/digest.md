@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-29 12:02
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 6/10) - A practitioner's guide details practical methods to run full speech recognition, voice activity detection, and small language model pipelines on standard CPUs. It helps engineers build and deploy low-latency, on-device AI applications without requiring expensive GPU infrastructure.
+- **[AfterSWE: What Coding Agents Leave Behind](https://arxiv.org/abs/2612.41689)** (arXiv cs.AI, 6/10) - Researchers introduced AfterSWE, a benchmark that evaluates unwanted code side effects and user-experience changes left behind by AI coding agents. This helps developers building automated coding assistants design evaluation suites that look beyond basic unit tests.
+
 ## 2026-12-29 11:56
 
 - **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers introduced ReBound, a training‑free technique that removes unnecessary layers during the initial processing (prefill) of Mamba language models. This reduces latency and compute cost for anyone running Mamba models in production.
