@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-29 02:02
+
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind added dedicated cryptanalysis safeguards to the Gemini model to detect and block attempts at using it for code‑breaking. This helps developers build AI features that stay on the right side of security regulations and reduces the risk of unintentionally creating encryption‑breaking tools.
+
 ## 2026-12-29 01:32
 
 - **[Inference Cooperative](https://inference.coop/)** (Hacker News, 6/10) - Inference Cooperative is an open-source project designed for distributed, peer-to-peer AI model inference. It helps developers explore decentralized infrastructure alternatives for hosting and running open-weights Large Language Models (LLMs).
