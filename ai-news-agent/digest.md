@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-29 15:02
+
+- **[MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing](https://arxiv.org/abs/2612.41708)** (arXiv cs.AI, 8/10) - The team released MoganOCR‑TR, an open‑source vision‑language model trained to read Turkish documents, and TurkishOCR‑Bench, a new page‑level test set for evaluating OCR on Turkish text. Developers needing OCR for Turkish can use the model directly or benchmark their own systems against the public suite.
+- **[Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)** (Hacker News, 7/10) - Kanti TTS is an open‑source neural text‑to‑speech model that is only 254 KB and runs on a CPU without needing a GPU. It lets developers add speech synthesis to low‑power or server‑side applications with virtually no hardware cost.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - ReBound is a training‑free technique that prunes layers during the early part of a Mamba language model’s prompt processing, based on what the model reads out. This reduces latency for the first tokens, helping services that need faster response times without retraining the model.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - CPUTalks is a practical guide showing how to run voice activity detection, speech recognition, speaker verification, and small language models on CPUs that have no GPU or dedicated neural processor. It provides code and tips that let developers deploy speech features on edge devices or inexpensive servers.
+
 ## 2026-12-29 14:32
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - The CPUTalks guide demonstrates how to run voice activity detection, speech recognition, speaker verification, and small language models entirely on a CPU, without needing a GPU or NPU. Engineers can add on‑device speech and language features to apps that run on ordinary laptops or embedded hardware, reducing hardware cost and power consumption.
