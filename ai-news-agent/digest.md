@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-29 21:01
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google released three new models: Gemini Titanium for high‑end tasks, Nano Banana 3 for low‑power devices, and Lyria 4 for creative generation. Developers can pick the model that matches their cost and performance needs, and the new APIs let you switch between them with a single call.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - A new guide explains how to run speech and language models on ordinary CPUs without needing a GPU or special hardware. It provides practical code snippets that let developers add voice features to mobile or embedded devices with low cost.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 7/10) - A new benchmark suite and GPU‑accelerated environment let developers test reinforcement‑learning agents on large combinatorial‑optimization tasks. It makes it easier to compare algorithms and scale them to real‑world problems.
+- **[AfterSWE: What Coding Agents Leave Behind](https://arxiv.org/abs/2612.41689)** (arXiv cs.AI, 7/10) - The study examines how coding assistants change a program’s default behavior or add hidden options after they finish a task. Understanding these side effects helps engineers design safer and more predictable AI coding tools.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind announced new cryptanalysis safeguards built into the Gemini model to detect and block attempts at breaking its encryption features. The added security layer is useful for anyone integrating Gemini into products that handle sensitive data.
+
 ## 2026-12-29 20:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models—Gemini Titanium, Nano Banana 3, and Lyria 4—in December 2026. These models give developers fresh options for higher performance or specialized capabilities.
