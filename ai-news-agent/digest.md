@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-29 07:01
+
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind announced dedicated cryptanalysis safeguards built into its Gemini model to stop the model from aiding encryption attacks. Developers can use Gemini with more confidence that it won’t unintentionally support malicious cryptographic work.
+
 ## 2026-12-29 06:31
 
 - **[T3 Code Nightly 0.1.19-nightly.20261229.6965 (946f06c6b57d)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261229.6965)** (T3 Code releases, 7/10) - T3 Code released Nightly version 0.1.19, adding preview support for macro‑enabled Excel, Word and PowerPoint files and the ability to import Claude context and threads. Builders can now let AI read, edit, and compress Office documents and reuse Claude conversation history directly in their apps.
