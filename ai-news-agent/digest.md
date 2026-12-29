@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-29 12:33
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - CPUTalks provides a step‑by‑step guide for running speech‑to‑text, speaker verification, and small language models on a regular CPU without a GPU. This helps developers build on‑device AI features for phones or IoT devices.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - The ReBound paper proposes a training‑free method to skip unnecessary layers when feeding prompts to Mamba‑style language models. This can cut inference cost and speed up services that use Mamba models.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - Google DeepMind announced that the Gemini model now includes dedicated cryptanalysis safeguards to detect and block attempts to extract secret keys or perform cryptographic attacks. Developers using Gemini on Azure or other platforms get an extra layer of security for sensitive workloads.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 6/10) - The paper releases a GPU‑accelerated environment and benchmark for large‑scale combinatorial optimization using reinforcement learning. Developers can use the benchmark to test and compare their own RL solvers.
+- **[ClipStyles](https://www.producthunt.com/products/clipstyles)** (Product Hunt, 6/10) - ClipStyles is a tool that lets users feed prompts to Anthropic’s Claude to automatically edit video clips and produce ready‑to‑share reels. It demonstrates a practical way to combine a language model with video editing, useful for creators building AI‑driven media pipelines.
+
 ## 2026-12-29 12:02
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 6/10) - A practitioner's guide details practical methods to run full speech recognition, voice activity detection, and small language model pipelines on standard CPUs. It helps engineers build and deploy low-latency, on-device AI applications without requiring expensive GPU infrastructure.
