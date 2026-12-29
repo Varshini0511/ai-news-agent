@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-29 19:37
+
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers released ReBound, a training‑free technique that removes unnecessary layers while a Mamba model processes the prompt, making the initial part of inference much faster. Developers can use it to cut compute costs and latency when serving large language models, especially for long inputs.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - A new practitioner guide details practical techniques to run speech recognition, voice activity detection, and small language models directly on standard CPUs without requiring GPUs. This is useful for developers looking to deploy low-cost or privacy-focused on-device AI features on standard server or edge hardware.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - Google DeepMind detailed dedicated cryptanalysis safeguards built into the Gemini model suite to prevent automated code-breaking attempts. This helps enterprise developers building with Gemini understand platform safety guardrails and content boundaries for security-related prompts.
+- **[Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)** (arXiv cs.AI, 6/10) - A new paper shows how to combine multiple large language models and prompt variations in a bagging and meta‑learning framework to automatically screen research papers on fatty liver disease. The approach gives builders a ready‑made recipe for using LLM ensembles to speed up document‑filtering tasks such as systematic reviews.
+
 ## 2026-12-29 19:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced several new AI models in December 2026, including Gemini Titanium, Nano Banana 3, and Lyria 4. These models may offer higher performance or new capabilities for developers building language or vision applications.
