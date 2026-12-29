@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-29 07:31
+
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind announced new cryptanalysis safeguards built into the Gemini large‑language model to detect and block attempts at breaking encryption. Developers using Gemini for security‑sensitive code can rely on an extra layer of protection.
+- **[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)** (Hacker News, 6/10) - Researchers released DeFormer, a model that separates music tracks into more than four instrument stems using latent‑space techniques. Audio developers can integrate it to build higher‑quality music‑remixing or karaoke apps.
+
 ## 2026-12-29 07:01
 
 - **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind announced dedicated cryptanalysis safeguards built into its Gemini model to stop the model from aiding encryption attacks. Developers can use Gemini with more confidence that it won’t unintentionally support malicious cryptographic work.
