@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-29 08:01
+
+- **[Step Code](https://www.producthunt.com/products/step-3-5-flash)** (Product Hunt, 8/10) - Step Code is an open‑source coding agent from StepFun designed to manage long‑running programming tasks like multi‑step refactoring, test generation, or incremental debugging. Developers can hook it into their IDEs or CI pipelines to automate repetitive code work while preserving context across sessions.
+- **[Stint Browser](https://www.producthunt.com/products/stint)** (Product Hunt, 7/10) - Stint Browser is a headless web browser written in Rust that can be driven by scripts, letting you load pages, click elements, and extract data without a graphical UI. AI builders can use it to give autonomous agents fast, low‑overhead web access for crawling, data collection, or web‑based tool integration.
+- **[TinyASR by Telegram](https://www.producthunt.com/products/telegram-messenger)** (Product Hunt, 7/10) - TinyASR is a 35 MB offline speech‑to‑text model that recognises speech in 75 languages. Developers can embed voice input in apps without needing an internet connection or large cloud services, saving bandwidth and keeping data private.
+
 ## 2026-12-29 07:31
 
 - **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind announced new cryptanalysis safeguards built into the Gemini large‑language model to detect and block attempts at breaking encryption. Developers using Gemini for security‑sensitive code can rely on an extra layer of protection.
