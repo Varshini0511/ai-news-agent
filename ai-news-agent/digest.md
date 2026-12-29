@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-29 17:01
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - The CPUTalks guide explains how to run voice activity detection, speech recognition, speaker verification, and small language models on a standard CPU without a GPU or NPU. This enables developers to add on‑device voice and language features to apps that run on typical laptops or embedded boards.
+- **[MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing](https://arxiv.org/abs/2612.41708)** (arXiv cs.AI, 8/10) - MoganOCR‑TR is an open‑source vision‑language model that reads Turkish documents, and TurkishOCR‑Bench provides a new page‑level test set for evaluating such models. It gives developers a ready‑to‑use OCR tool and a benchmark to measure improvements on Turkish text.
+- **[Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)** (Hacker News, 7/10) - A new video tutorial shows step‑by‑step how to train a small language model from scratch using open‑source code. Watching the full pipeline helps engineers grasp the data preparation, model design, and training loop needed to build their own models.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - ReBound is a training‑free method that prunes unnecessary work during the early layers of a Mamba model’s generation, speeding up the prefill stage. Faster prefill lowers latency for long prompts, making real‑time AI applications more responsive.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind announced new cryptanalysis safeguards built into the Gemini model to detect and block attempts at extracting secret keys. Developers using Gemini can rely on this extra security layer when handling sensitive data.
+
 ## 2026-12-29 16:31
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 9/10) - The guide explains how to run speech detection, recognition, speaker verification, and small language models on standard CPUs without GPUs, using on‑device inference techniques. This is valuable for .NET and Azure developers targeting edge or cost‑sensitive deployments.
