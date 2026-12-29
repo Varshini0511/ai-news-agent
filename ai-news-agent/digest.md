@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-29 17:32
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - A guide shows how to run speech detection, transcription, speaker verification, and small language models on ordinary CPUs without a GPU. This helps developers add voice features to apps that run on low‑power devices.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers introduced ReBound, a method that trims unnecessary work during the early part of prompting large language models called Mamba. This can make generating text faster without changing the model.
+- **[Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)** (arXiv cs.AI, 6/10) - Researchers built a system that combines several large language models and prompts to automatically screen scientific papers about liver disease. The approach shows how model ensembles can improve accuracy for specialized tasks.
+
 ## 2026-12-29 17:01
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - The CPUTalks guide explains how to run voice activity detection, speech recognition, speaker verification, and small language models on a standard CPU without a GPU or NPU. This enables developers to add on‑device voice and language features to apps that run on typical laptops or embedded boards.
