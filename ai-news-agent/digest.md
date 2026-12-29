@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-29 03:52
+
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind announced new safeguards that stop its Gemini model from being used for cryptanalysis, a type of code‑breaking. This helps developers avoid accidentally building risky applications and keeps the model compliant with security policies.
+
 ## 2026-12-29 03:32
 
 - **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind implemented specialized safeguards in Gemini to prevent the model from performing automated cryptanalysis and code-breaking attacks. This helps developers understand the security boundaries of Gemini when using Large Language Models (LLMs) for cybersecurity tasks.
