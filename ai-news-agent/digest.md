@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-29 11:33
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - A new guide shows how to run speech and language models on regular CPUs without needing a GPU. This is useful for .NET and Azure developers who want on‑device inference on cost‑effective hardware.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers released ReBound, a method that skips unnecessary calculations when running Mamba language models during the prompt phase. Faster prompting can lower costs and latency for developers using Mamba‑style models.
+- **[Show HN: gpucc – An experimental fully GPU-based C compiler](https://github.com/kklemon/gpucc)** (Hacker News, 6/10) - A new open‑source project called gpucc compiles C code directly on the GPU instead of the CPU. This can speed up compilation for GPU‑heavy workloads, which may help AI engineers who write custom kernels.
+- **[Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model](https://arxiv.org/abs/2612.41617)** (arXiv cs.AI, 6/10) - Researchers present a curriculum‑learning technique that teaches models to solve hard graph optimization problems using an Ising model analogy. The method could improve how AI agents tackle combinatorial tasks in real applications.
+- **[Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)** (The Verge AI, 6/10) - Anthropic updated its Claude Desktop application to remove an undisclosed module that gathered local system information from users' computers. Software engineers using the desktop application should update immediately to maintain privacy standards.
+
 ## 2026-12-29 11:01
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - This guide demonstrates how to run voice activity detection, speech recognition, speaker verification, and small language models entirely on a CPU, without GPU or NPU hardware. It helps .NET and Azure developers build on‑device AI services on low‑cost machines.
