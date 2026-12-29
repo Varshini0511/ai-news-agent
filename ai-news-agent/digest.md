@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-29 13:02
+
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - The paper introduces ReBound, a method that trims unnecessary work during the first stage of generating text with Mamba language models. This can cut latency and cost for developers who run Mamba‑based services.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - The CPUTalks guide shows how to run speech detection, transcription, speaker verification, and small language models on ordinary CPUs without a GPU. This helps developers create on‑device AI features for phones, IoT devices, or low‑cost servers.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 6/10) - The paper releases a GPU‑accelerated environment for training reinforcement‑learning agents on very large combinatorial problems and provides benchmark results. Developers can use the environment to test their own RL solvers at scale.
+
 ## 2026-12-29 12:33
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - CPUTalks provides a step‑by‑step guide for running speech‑to‑text, speaker verification, and small language models on a regular CPU without a GPU. This helps developers build on‑device AI features for phones or IoT devices.
