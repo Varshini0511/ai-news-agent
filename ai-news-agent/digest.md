@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-29 16:31
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 9/10) - The guide explains how to run speech detection, recognition, speaker verification, and small language models on standard CPUs without GPUs, using on‑device inference techniques. This is valuable for .NET and Azure developers targeting edge or cost‑sensitive deployments.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 8/10) - The paper introduces ReBound, a training‑free technique that prunes layers during the prompt “prefill” stage of Mamba‑type language models, cutting compute without hurting accuracy. Builders can use it to lower inference costs for large models.
+- **[Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)** (arXiv cs.AI, 7/10) - The authors propose a bagging‑and‑meta‑learning framework that combines multiple prompts and large language models to automate literature screening for medical research. The approach shows how ensembles can improve reliability of LLM‑based pipelines.
+
 ## 2026-12-29 16:02
 
 - **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)** (Hacker News, 8/10) - Marlin-4B, a 2.6 GB language model, was released and reported to outperform larger models like Mistral‑24B and Gemma‑12B while running at 115 trillion operations per second. Because it is small and fast, developers can run it on modest hardware for tasks like text generation or code assistance without needing a large GPU.
