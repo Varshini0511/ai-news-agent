@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-29 15:31
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - The guide shows how to run voice activity detection, speech recognition, speaker verification, and small language models entirely on a CPU, without needing a GPU or neural‑processing unit. This lets .NET and Azure developers add real‑time speech features to edge or cloud‑only services at lower cost.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 8/10) - Google DeepMind announced built‑in cryptanalysis safeguards for its Gemini model to detect and block attempts to use the model for breaking encryption. Developers using Gemini on Azure or other clouds gain an extra layer of security against misuse.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - ReBound adds a training‑free pruning step that stops processing prompt tokens early in Mamba language models, cutting the work each layer does during the initial "prefill" stage. This lowers latency and compute cost for anyone deploying Mamba‑based generators.
+- **[MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing](https://arxiv.org/abs/2612.41708)** (arXiv cs.AI, 7/10) - A new vision‑language model called MoganOCR‑TR is trained to read Turkish documents, and the authors also release TurkishOCR‑Bench, a page‑level test set for evaluating OCR quality. Engineers can fine‑tune or benchmark their own OCR pipelines for Turkish text using these resources.
+
 ## 2026-12-29 15:02
 
 - **[MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing](https://arxiv.org/abs/2612.41708)** (arXiv cs.AI, 8/10) - The team released MoganOCR‑TR, an open‑source vision‑language model trained to read Turkish documents, and TurkishOCR‑Bench, a new page‑level test set for evaluating OCR on Turkish text. Developers needing OCR for Turkish can use the model directly or benchmark their own systems against the public suite.
