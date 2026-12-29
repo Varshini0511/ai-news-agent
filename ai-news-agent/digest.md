@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-29 23:02
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models: Gemini Titanium, a large high‑performance model; Nano Banana 3, a tiny model designed for on‑device use; and Lyria 4, a model focused on creative generation. Developers can pick the model that best fits their speed, cost, and capability requirements.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers introduced ReBound, a technique that skips unneeded layers when processing the prompt with Mamba‑type language models, speeding up the first part of text generation. This can lower latency and compute cost for apps that use Mamba models.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - A new guide shows how to run speech detection, recognition, speaker verification, and small language models on regular CPUs without a GPU. It lets developers add voice features to phones, IoT devices, or desktop apps without extra hardware.
+- **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 6/10) - Google published a visual summary of 60 product, hardware, and AI announcements made in 2026. It gives engineers a quick way to see what new Google services and models they can start using.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 6/10) - A new benchmark suite and GPU‑accelerated environment let developers train reinforcement‑learning agents on very large combinatorial problems. This provides a ready‑made testbed for anyone building custom solvers for logistics or planning.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind announced new cryptanalysis safeguards built into its Gemini model to detect and block attempts to extract secret keys. This adds a security layer that developers can rely on when exposing Gemini via an API.
+
 ## 2026-12-29 22:33
 
 - **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 8/10) - Researchers introduced ReBound, a technique that skips processing for prompt tokens that are already understood, speeding up the first stage of Mamba‑type language models without extra training. This can lower the cost and latency when using large models in production.
