@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-29 20:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models—Gemini Titanium, Nano Banana 3, and Lyria 4—in December 2026. These models give developers fresh options for higher performance or specialized capabilities.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers released ReBound, a method that skips unnecessary layers when running Mamba language models, speeding up prompt processing. This can cut latency for apps using Mamba models without any retraining.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - The paper shows how to run voice activity detection, speech recognition, speaker verification, and small language models on a regular CPU with no GPU or specialized hardware. This lets developers add speech features to mobile or embedded devices without extra cost or power consumption.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 7/10) - A new benchmark and GPU‑accelerated environment let reinforcement‑learning agents train on very large combinatorial‑optimization problems. Builders can use it to evaluate and improve RL‑based solvers for logistics, planning, or allocation problems.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind added dedicated cryptanalysis safeguards to its Gemini model to detect and block attempts to extract hidden keys or proprietary data. The protection gives developers using Gemini an extra layer of security against model‑exfiltration attacks.
+
 ## 2026-12-29 20:02
 
 - **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 8/10) - The paper introduces ReBound, a training‑free method that prunes Mamba model layers during the prefill stage to cut decoding time. Builders of Mamba‑based generators can apply it to speed up inference without retraining the model.
