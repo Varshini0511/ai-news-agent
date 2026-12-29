@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-29 21:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced several new AI models in December 2026, including Gemini Titanium, Nano Banana 3 and Lyria 4. These models promise higher performance or lower cost, so engineers can choose a better fit for their applications.
+- **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 7/10) - Google published a visual recap of 60 product, hardware and AI announcements made in 2026. It gives developers a quick way to see what new services and models are now available from Google.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - The paper introduces ReBound, a training‑free method that prunes parts of Mamba language models during the prompt‑prefill stage to speed up decoding. Developers can use it to reduce latency when serving large‑scale models without retraining them.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - The CPUTalks guide demonstrates how to run speech and language models on ordinary CPUs without a GPU, covering voice activity detection, speech recognition, and small language models. This practical tutorial is valuable for .NET and Azure developers who need low‑cost, on‑device inference.
+- **[Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.41656)** (arXiv cs.AI, 7/10) - A tutorial walks through energy‑based models, from classic Hopfield networks to modern joint‑embedding predictive architectures. It gives developers a clear, code‑free overview of how to apply energy concepts for tasks like anomaly detection or generative modeling.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind added built‑in cryptanalysis safeguards to its Gemini model to detect and block attempts to use the model for breaking encryption. The protection helps developers avoid unintentionally exposing security‑sensitive capabilities when using Gemini via an API.
+
 ## 2026-12-29 21:01
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google released three new models: Gemini Titanium for high‑end tasks, Nano Banana 3 for low‑power devices, and Lyria 4 for creative generation. Developers can pick the model that matches their cost and performance needs, and the new APIs let you switch between them with a single call.
