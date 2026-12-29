@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-29 13:32
+
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - ReBound is a training‑free method that cuts the number of layers each prompt token passes through in Mamba language models, speeding up the prefill step. Builders can use it to lower latency and cost when deploying Mamba‑based generators without changing the model itself.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - CPUTalks is a practical guide showing how to run speech and language pipelines (voice activity detection, ASR, speaker verification, small LLMs) entirely on a CPU without a GPU or NPU. This lets developers build on‑device AI features for phones, IoT devices, or low‑cost servers while keeping latency low.
+- **[Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)** (arXiv cs.AI, 6/10) - The paper introduces a bagging‑and‑meta‑learning framework that combines multiple prompts and large language models to improve systematic literature screening. Developers can adopt this ensemble approach to get more reliable text‑classification results from LLM APIs in research‑oriented apps.
+- **[T3 Code Nightly 0.1.19-nightly.20261229.6978 (aeb0d6df6cba)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261229.6978)** (T3 Code releases, 6/10) - The T3 Code tool released a nightly build that optimizes voice dictation by reusing existing local Whisper model files and speeds up side chats powered by Anthropic's Claude. It is a practical utility update for engineers utilizing open-source AI coding editors.
+
 ## 2026-12-29 13:02
 
 - **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - The paper introduces ReBound, a method that trims unnecessary work during the first stage of generating text with Mamba language models. This can cut latency and cost for developers who run Mamba‑based services.
