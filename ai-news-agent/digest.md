@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-29 08:31
+
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind outlined specialized safety guardrails implemented in Gemini models to prevent unauthorized automated cryptanalysis. This helps developers understand the security boundary controls built into commercial LLM (Large Language Model) APIs.
+
 ## 2026-12-29 08:01
 
 - **[Step Code](https://www.producthunt.com/products/step-3-5-flash)** (Product Hunt, 8/10) - Step Code is an open‑source coding agent from StepFun designed to manage long‑running programming tasks like multi‑step refactoring, test generation, or incremental debugging. Developers can hook it into their IDEs or CI pipelines to automate repetitive code work while preserving context across sessions.
