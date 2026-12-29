@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-29 10:02
+
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind added dedicated cryptanalysis safeguards to its Gemini model to detect and block attempts at breaking encryption. This protects developers who use Gemini for security‑sensitive tasks by reducing the risk of model misuse.
+- **[Latte](https://www.producthunt.com/products/latte)** (Product Hunt, 7/10) - Latte is a desktop tool that queues Claude Code prompts so the model can generate code while your computer is idle. It lets engineers get longer code completions without watching the screen, speeding up prototyping and nightly builds.
+
 ## 2026-12-29 09:32
 
 - **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind published a paper describing new safeguards that stop the Gemini model from being used to break cryptographic codes. This helps developers who integrate Gemini into products to avoid accidental security risks and comply with safety standards.
