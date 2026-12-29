@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-29 19:02
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google introduced three new model families—Gemini Titanium, Nano Banana 3, and Lyria 4—in its December 2026 release. These models promise higher speed, lower cost, or specialized reasoning, giving developers new options to improve their AI applications.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - The paper “ReBound” proposes a training‑free method to skip layers during the prefill stage of Mamba language models, reducing compute time. This technique can be applied to speed up custom Mamba deployments without retraining.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - A new practical guide outlines strategies for running speech recognition, voice detection, and small language models directly on device CPUs without requiring a graphics processing unit (GPU). This is useful for engineers building low-latency, privacy-focused edge or mobile AI applications without expensive hardware requirements.
+- **[AfterSWE: What Coding Agents Leave Behind](https://arxiv.org/abs/2612.41689)** (arXiv cs.AI, 7/10) - A new study analyzes the unintended side effects, unexpected behavior changes, and technical debt that autonomous coding agents leave behind after completing tasks. This helps software engineers design better automated tests and safety boundaries when integrating AI agents into programming workflows.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - Google DeepMind introduced dedicated safety safeguards in Gemini to detect and mitigate potentially harmful automated cryptanalysis capabilities. This is relevant for developers building security tools or Gemini-powered applications that must comply with model safety boundaries.
+
 ## 2026-12-29 18:32
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - The authors released a step‑by‑step guide showing how to run speech detection, transcription, speaker verification, and small language models on standard CPUs without a GPU. This lets developers add voice features to mobile or embedded devices while keeping hardware costs low.
