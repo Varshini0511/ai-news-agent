@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-29 18:32
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - The authors released a step‑by‑step guide showing how to run speech detection, transcription, speaker verification, and small language models on standard CPUs without a GPU. This lets developers add voice features to mobile or embedded devices while keeping hardware costs low.
+- **[MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing](https://arxiv.org/abs/2612.41708)** (arXiv cs.AI, 7/10) - MoganOCR‑TR is a new vision‑language model trained to read Turkish documents, and TurkishOCR‑Bench provides a page‑level test set for evaluation. Developers targeting Turkish markets can use the model and benchmark to add accurate OCR capabilities to their apps.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 6/10) - Researchers introduced ReBound, a training-free pruning method that speeds up prompt prefill in Mamba state-space language models. This helps engineers reduce latency when processing long context inputs on Mamba architectures.
+
 ## 2026-12-29 18:03
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - The authors released a practical guide showing how to run speech detection, recognition, speaker verification, and small language models entirely on a CPU without a GPU. This enables edge AI applications on devices where only a standard processor is available, useful for .NET and Azure IoT scenarios.
