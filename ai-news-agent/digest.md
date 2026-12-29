@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-29 18:03
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - The authors released a practical guide showing how to run speech detection, recognition, speaker verification, and small language models entirely on a CPU without a GPU. This enables edge AI applications on devices where only a standard processor is available, useful for .NET and Azure IoT scenarios.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 6/10) - Researchers released ReBound, a training‑free method that skips unnecessary layers when feeding prompts to Mamba language models, speeding up the initial ‘prefill’ step. Faster prefilling reduces latency for apps that use Mamba, making it cheaper to run large prompts.
+- **[AfterSWE: What Coding Agents Leave Behind](https://arxiv.org/abs/2612.41689)** (arXiv cs.AI, 6/10) - AfterSWE studies how coding assistants change software artifacts beyond the requested edit, such as adding hidden filters or reordering defaults. The findings help developers anticipate unintended side effects when integrating AI‑driven code tools into their CI pipelines.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind announced dedicated cryptanalysis safeguards built into the Gemini model to detect and block attempts at breaking encryption. Developers using Gemini for security‑sensitive applications will benefit from built‑in protection that reduces misuse risk.
+
 ## 2026-12-29 17:32
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - A guide shows how to run speech detection, transcription, speaker verification, and small language models on ordinary CPUs without a GPU. This helps developers add voice features to apps that run on low‑power devices.
