@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-29 09:32
+
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind published a paper describing new safeguards that stop the Gemini model from being used to break cryptographic codes. This helps developers who integrate Gemini into products to avoid accidental security risks and comply with safety standards.
+
 ## 2026-12-29 09:01
 
 - **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind added dedicated cryptanalysis safeguards to its Gemini model, allowing the system to detect and refuse prompts that aim to break or weaken encryption. This protects developers who use Gemini in their apps from unintentionally facilitating security attacks and helps them meet compliance and safety requirements.
