@@ -1,5 +1,9 @@
 # AI Digest
 
+## 2026-12-29 00:32
+
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind detailed specialized safety guardrails built into Gemini to evaluate and restrict automated cyber-attack and cryptanalysis capabilities. This provides developers visibility into how foundation model providers filter high-risk technical outputs at the API level.
+
 ## 2026-12-29 00:02
 
 - **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind detailed specialized safety guardrails built into Gemini models to prevent automated cryptanalysis attacks against encryption systems. This helps developers understand the security boundary restrictions imposed on Gemini APIs during sensitive security tasks.
