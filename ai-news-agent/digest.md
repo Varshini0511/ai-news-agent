@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 18:01
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced several new AI models in December 2026, including Gemini Titanium, Nano Banana 3 and Lyria 4. These models can be accessed via Google Cloud, giving developers fresh, high‑performance options for building AI features.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - A study measured how many sub‑agents a language model can route to, looking at accuracy, speed and cost. The findings help engineers design scalable multi‑agent systems that stay responsive and cheap.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 7/10) - The paper shows that common ways of testing language‑model judges are often misleading and proposes better evaluation practices. Reliable judges are needed for safety checks in enterprise agents.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 7/10) - The open‑source project ORPilot 0.2 adds solution‑validation and retrieval‑augmented generation to its agent framework for operations‑research modeling. Developers can reuse these components to build more trustworthy AI planners.
+
 ## 2026-12-30 17:31
 
 - **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 7/10) - ORPilot 0.2 is an open‑source system that adds solution validation and retrieval‑augmented generation to an operations‑research AI agent. It lets developers automatically check that generated plans are feasible before execution.
