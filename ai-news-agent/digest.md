@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2026-12-30 05:02
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced several new models in December 2026, including Gemini Titanium, Nano Banana 3, and Lyria 4. These models provide higher speed, larger context windows, or creative generation capabilities that can be accessed via Google’s AI APIs for building smarter applications.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind announced new cryptanalysis safeguards built into the Gemini model to prevent it from being used to break encryption. These safety features help developers avoid accidentally creating insecure applications when they call Gemini via the API.
+
 ## 2026-12-30 04:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced new AI models called Gemini Titanium, Nano Banana 3, and Lyria 4 in its December 2026 blog post. These models are the latest generation and can be accessed through Google’s API, giving developers more powerful options for building AI features.
