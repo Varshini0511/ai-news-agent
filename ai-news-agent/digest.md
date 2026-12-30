@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-30 22:01
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - The study measures how many sub‑agents an LLM can route to before speed or cost becomes a problem, and suggests techniques to keep routing fast and cheap. This tells engineers designing multi‑tool agents where performance limits lie and how to scale them efficiently.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 adds automatic checking of generated optimization solutions and a retrieval‑augmented generation step for intermediate results, and the code is open source. This gives developers a ready‑made, extensible agent for operations‑research problems with built‑in validation.
+- **[From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation](https://arxiv.org/abs/2612.45560)** (arXiv cs.AI, 7/10) - A multi‑agent pipeline is introduced that first estimates causal assumptions, then gates them by credibility before producing a final analysis. Data‑analysis assistants can adopt this pattern to make causal inference more trustworthy.
+
 ## 2026-12-30 21:31
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - The paper measures how many sub‑agents (tools or skills) a large language model can route to before latency or cost becomes a problem. It gives practical limits and design tips for anyone building scalable multi‑agent systems.
