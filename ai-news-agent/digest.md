@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-30 20:02
+
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source agentic AI system that adds solution validation and retrieval‑augmented generation (RAG) for intermediate steps in operations‑research modeling. Builders can use it as a ready‑made framework for creating reliable decision‑support agents.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers measured how many sub‑agents a large language model can route to before speed and cost become problems. The findings guide developers in designing scalable multi‑agent systems.
+- **[Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601)** (arXiv cs.AI, 7/10) - Cetus studies how to place multiple mixture‑of‑experts (MoE) models on heterogeneous hardware while keeping energy use low. The results help cloud engineers, including Azure and .NET users, to run many models efficiently on shared machines.
+
 ## 2026-12-30 19:31
 
 - **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 8/10) - The paper presents a system called RelShield that automatically builds safety checks for AI agents that work with database tables. Developers can protect their data without writing custom guard code for every possible request.
