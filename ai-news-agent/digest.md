@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-30 03:02
+
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers introduced ReBound, a training‑free technique that skips unnecessary processing of prompt tokens in Mamba‑style language models, cutting compute cost while keeping output quality. This makes it easier for developers to run Mamba models faster on existing hardware, improving latency for AI‑powered apps.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - The paper provides a step‑by‑step guide for running voice activity detection, speech recognition, speaker verification, and small language models entirely on a CPU, without a GPU or neural‑processing unit. Engineers can add real‑time speech capabilities to edge devices or low‑cost servers without extra hardware.
+- **[Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model](https://arxiv.org/abs/2612.41617)** (arXiv cs.AI, 6/10) - A new curriculum‑learning method gradually teaches a model to solve hard graph‑optimization problems by starting with easier cases and increasing difficulty. This helps developers train neural solvers that can tackle routing, scheduling, or other combinatorial tasks more efficiently than classic heuristics.
+
 ## 2026-12-30 02:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models: Gemini Titanium, a high‑capacity model for heavy workloads; Nano Banana 3, a tiny fast model for edge use; and Lyria 4, a model tuned for creative generation. These give developers immediate API access to a powerful, an ultra‑light, and a creativity‑focused model, expanding choices for cost, latency, and task type.
