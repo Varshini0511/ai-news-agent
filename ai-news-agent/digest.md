@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-30 23:32
+
+- **[Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay](https://arxiv.org/abs/2612.45611)** (arXiv cs.AI, 6/10) - The paper introduces a method to replay LLM inference step‑by‑step to verify that the model followed the exact settings a user asked for. It gives developers a way to audit AI services and catch hidden changes that could affect results or compliance.
+- **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 6/10) - RelShield provides a way to automatically generate safe‑guards for agents that read or write relational databases. Builders can use it to prevent their AI assistants from breaking business rules while still allowing flexible tool use.
+- **[Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents](https://arxiv.org/abs/2612.45789)** (arXiv cs.AI, 6/10) - Researchers present a search method that finds hand‑off points where an AI agent’s view of the world may be out of date, balancing safety and performance. This helps engineers design agents that keep working reliably even when information changes slowly.
+
 ## 2026-12-30 23:01
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models—Gemini Titanium, Nano Banana 3, and Lyria 4. These models give developers faster or cheaper options for building applications.
