@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 16:01
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new language models—Gemini Titanium, Nano Banana 3, and Lyria 4—in December 2026. These models promise higher quality output and lower cost per token, giving developers more powerful options for building AI products.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - Researchers measured how many sub‑agents (tools or skills) a language model can route to before latency and cost become problematic. The findings help builders design multi‑tool agents that stay fast and affordable by limiting routing depth or batching calls.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 extends an open‑source agentic AI system with automatic solution validation and retrieval‑augmented generation for intermediate steps. This enables developers to build agents that can check their own results and pull in external data, reducing errors in operations‑research workflows.
+- **[Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay](https://arxiv.org/abs/2612.45611)** (arXiv cs.AI, 8/10) - Aevum introduces a deterministic replay technique that can verify LLM inference runs exactly as specified. This provides a practical way to audit model serving, catch configuration drift, and ensure compliance with performance and safety standards.
+- **[A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)** (Hacker News, 6/10) - A new WebAssembly (Wasm) compiler has been released that is formally verified, meaning its compiled code is mathematically proven to match the original source. This lets engineers ship AI inference code to browsers or edge devices with confidence that hidden bugs won’t appear at runtime.
+
 ## 2026-12-30 15:32
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - The paper measures how many sub‑agents an LLM can route to before latency or cost becomes a problem, and suggests scaling tricks. Builders of multi‑agent systems can use these results to size their tool‑calling setups more efficiently.
