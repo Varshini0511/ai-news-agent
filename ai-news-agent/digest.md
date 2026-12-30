@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 02:02
+
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 8/10) - DeepMind added dedicated cryptanalysis protections to its Gemini model, preventing the model from helping generate code that breaks encryption. Developers using Gemini for security‑sensitive applications now have an extra safeguard against misuse.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - The guide shows how to run voice activity detection, speech recognition, speaker verification, and small language models on standard CPUs without GPUs. It gives practical tips you can follow to add on‑device speech features to apps.
+- **[MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing](https://arxiv.org/abs/2612.41708)** (arXiv cs.AI, 7/10) - MoganOCR‑TR is an open‑source vision‑language model trained to read Turkish documents, and TurkishOCR‑Bench provides a page‑level test set for evaluating such models. Teams building OCR pipelines can download the model and benchmark to improve accuracy on non‑Latin scripts.
+- **[T3 Code Nightly 0.1.19-nightly.20261230.7005 (1017fcf747f9)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261230.7005)** (T3 Code releases, 7/10) - The nightly build of T3 Code (v0.1.19) adds features like copying the current video frame, better touch‑screen script editing, and faster updates for sub‑agents. These enhancements make the tool more convenient for building and testing AI‑driven coding assistants on mobile devices.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 6/10) - Researchers introduced ReBound, a training‑free method that skips unnecessary layers when feeding prompt tokens to Mamba models, cutting latency. This can make Mamba‑based generators run faster in your applications.
+
 ## 2026-12-30 01:31
 
 - **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 9/10) - Google posted a blog that lists 60 product, hardware, and AI announcements for 2026, including new services and models. Engineers can scan the list to find fresh APIs or platforms to start experimenting with right away.
