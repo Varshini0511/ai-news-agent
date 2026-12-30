@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 17:01
+
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 adds automatic solution checking and retrieval‑augmented generation for intermediate steps in operations‑research modeling. This makes it easier to build trustworthy agent pipelines that can verify and improve their own calculations.
+- **[How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)** (Hacker News, 7/10) - A visual guide explains how large language models process prompts and generate text using intuitive diagrams. Builders can use it to understand model behavior and design better prompts for their applications.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - A study measures how many sub‑agents a language model can route to, reporting trade‑offs in accuracy, latency, and cost. The findings help engineers design scalable multi‑agent systems without hitting performance bottlenecks.
+- **[Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601)** (arXiv cs.AI, 7/10) - Cetus evaluates how to place multiple mixture‑of‑expert (MoE) models on heterogeneous hardware while minimizing energy use and meeting latency targets. The results guide deployment of large language models on shared, resource‑limited servers.
+- **[A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)** (Hacker News, 6/10) - A new WebAssembly compiler has been released that is formally verified to produce correct code and runs faster than existing compilers. This helps developers embed AI inference or other workloads in Wasm modules with confidence that the compiled code behaves as expected.
+
 ## 2026-12-30 16:31
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - The paper measures how many sub‑agents a large language model can manage before latency or cost becomes an issue and proposes scaling tricks. Engineers can use these findings to design multi‑agent applications that remain fast and affordable.
