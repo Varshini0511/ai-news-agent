@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 15:32
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - The paper measures how many sub‑agents an LLM can route to before latency or cost becomes a problem, and suggests scaling tricks. Builders of multi‑agent systems can use these results to size their tool‑calling setups more efficiently.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 7/10) - ORPilot 0.2 is an open‑source agent system that adds solution‑validation and retrieval‑augmented generation for intermediate results in operations‑research tasks. You can plug it into pipelines that need trustworthy, step‑by‑step calculations.
+- **[Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay](https://arxiv.org/abs/2612.45611)** (arXiv cs.AI, 7/10) - Researchers released Aevum, a system that records and replays large‑language‑model inference steps to verify the model followed the exact client settings. It lets developers detect hidden changes in cloud‑served models and ensures reliable, auditable behavior.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 6/10) - OpenAI published Codex version 0.181.0‑alpha.34, adding support for Python 3.12 syntax and improving function‑call generation. Developers get more accurate code suggestions for the latest language features.
+
 ## 2026-12-30 15:03
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - This research paper analyzes how Large Language Models (LLMs) perform when routing user requests across varying numbers of sub-agents and tools in production. It offers practical latency, cost, and accuracy tradeoffs to help developers structure scalable multi-agent architectures.
