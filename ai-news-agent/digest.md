@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 22:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models—Gemini Titanium, Nano Banana 3, and Lyria 4—in December 2026. These larger, faster models give developers more options for handling complex tasks or reducing inference costs.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 7/10) - ORPilot 0.2 is an open‑source agentic AI framework that adds solution validation and retrieval‑augmented generation to operations‑research modeling. It lets engineers build agents that can check their own results and pull in external data when needed.
+- **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 7/10) - Researchers propose RelShield, a technique that creates permissive yet safe guardrails for agents that manipulate relational databases. Builders can use it to let language‑model agents automate data tasks while preventing accidental policy violations.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 6/10) - The paper measures how many sub‑agents a large language model can route to before latency or cost becomes a problem. It helps engineers design scalable multi‑agent systems that stay responsive and affordable.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 6/10) - OpenAI released Codex version 0.181.0‑alpha.34, which includes updated token handling and minor performance tweaks. Developers using Codex for code generation can expect slightly faster suggestions and better handling of newer language features.
+
 ## 2026-12-30 22:17
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 6/10) - Researchers benchmarked how Large Language Model (LLM) routing accuracy, latency, and costs degrade as the number of sub-agents scales in production multi-agent systems. It provides practical routing strategies to help developers optimize tool selection when scaling complex agent architectures.
