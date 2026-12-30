@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 22:17
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 6/10) - Researchers benchmarked how Large Language Model (LLM) routing accuracy, latency, and costs degrade as the number of sub-agents scales in production multi-agent systems. It provides practical routing strategies to help developers optimize tool selection when scaling complex agent architectures.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 6/10) - Researchers released ORPilot 0.2, an open-source agent system combining code execution validation with Retrieval-Augmented Generation (RAG) for operations research modeling. It serves as a useful practical reference for building self-correcting code generation agents.
+- **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 6/10) - RelShield presents a way to automatically generate safety constraints (shields) that let language agents work with relational databases without violating business rules. Developers can add these permissive guards to agents instead of hand‑coding every rule.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 6/10) - OpenAI’s Codex 0.181.0‑alpha.34 adds support for newer language features and fixes several crashes that affected code completion. Developers get more reliable autocomplete and can use the updated model in their IDE extensions.
+
 ## 2026-12-30 22:01
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - The study measures how many sub‑agents an LLM can route to before speed or cost becomes a problem, and suggests techniques to keep routing fast and cheap. This tells engineers designing multi‑tool agents where performance limits lie and how to scale them efficiently.
