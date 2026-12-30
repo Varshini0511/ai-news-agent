@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 01:06
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - It includes code snippets, performance tips, and hardware‑selection advice that can be applied directly in production pipelines.
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 7/10) - Google highlighted its newest AI models, including Gemini Titanium, Nano Banana 3, and Lyria 4, in a December 2026 roundup. Knowing the capabilities of these models helps engineers decide which one fits their next project.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - The technique looks at the model’s output layer to decide which earlier layers can be skipped for each token, speeding up generation on existing hardware.
+- **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 6/10) - Google published a blog post listing 60 product, hardware, and AI announcements planned for 2026. It gives developers a quick view of upcoming tools and models they may want to watch for integration.
+- **[Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)** (arXiv cs.AI, 6/10) - The framework shows how prompt variation and model voting can reduce manual review time for systematic reviews.
+
 ## 2026-12-30 01:01
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models: Gemini Titanium for high‑performance tasks, Nano Banana 3 for low‑latency edge use, and Lyria 4 for creative generation. Developers can pick the model that matches their latency, cost, and quality needs without building their own infrastructure.
