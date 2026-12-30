@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 04:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced new AI models called Gemini Titanium, Nano Banana 3, and Lyria 4 in its December 2026 blog post. These models are the latest generation and can be accessed through Google’s API, giving developers more powerful options for building AI features.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - A guide called CPUTalks shows how to run speech and language models on a regular CPU without needing a GPU. This helps developers deploy voice features on low‑cost hardware or edge devices.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 8/10) - DeepMind announced dedicated cryptanalysis safeguards built into its Gemini model to detect and block attempts at extracting secrets. This security layer is useful for developers who plan to expose Gemini via APIs and need extra protection against attacks.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - Researchers released ReBound, a method that speeds up the first stage of Mamba language‑model inference by skipping unnecessary work. This can cut costs and latency for apps that use Mamba models without changing the model itself.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 6/10) - The authors released a GPU‑accelerated benchmark suite that simulates large combinatorial optimization tasks for reinforcement‑learning agents. Developers can use it to test the speed and quality of their own RL‑based solvers on realistic workloads.
+
 ## 2026-12-30 04:02
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - A practitioner's guide outlined techniques for running complete speech recognition, voice detection, and small language model pipelines on standard central processing units (CPUs). This helps software engineers build local, low-latency voice applications without requiring expensive graphics processing units (GPUs).
