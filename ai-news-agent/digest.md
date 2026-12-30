@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 08:31
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers analyzed the performance, latency, and cost trade-offs of using LLMs to route queries across large sets of tools and sub-agents. It provides empirical guidance for developers designing router architectures in large-scale multi-agent systems.
+- **[T3 Code Nightly 0.1.19-nightly.20261230.7019 (1f9a4589f41f)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261230.7019)** (T3 Code releases, 7/10) - The latest T3 Code nightly build now lets users view PowerPoint, Word, and Excel files directly in the viewer and starts background Antigravity threads faster with less memory. This speeds up documentation review for developers working in the IDE.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 6/10) - This paper evaluates how effectively LLM-based evaluators assess enterprise agent outputs and workflow compliance beyond simple ground-truth labels. It helps engineers design more reliable automated testing and auditing layers for production AI agents.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 6/10) - The authors released ORPilot 0.2, an open-source agent system combining solution validation with Retrieval-Augmented Generation for operations research models. It offers a practical reference implementation for pairing LLM generation with automated execution validation.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind added built‑in checks that detect and block attempts to use Gemini for breaking encryption. Developers using Gemini can be confident the model won’t be misused for illicit cryptanalysis.
+
 ## 2026-12-30 08:14
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers analyzed how routing performance, latency, and cost degrade as Large Language Models (LLMs) scale across dozens or hundreds of sub-agents. It provides actionable benchmarks to help developers design scalable tool-calling and multi-agent routing architectures.
