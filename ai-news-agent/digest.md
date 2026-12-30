@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 00:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced new AI models Gemini Titanium, Nano Banana 3, and Lyria 4 in December 2026. These models offer higher performance or new capabilities that developers can call via the Google AI API.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - A new guide shows how to run speech and language pipelines entirely on a CPU without a GPU or special accelerator. The step‑by‑step instructions let .NET or Azure developers build on‑device AI features for low‑cost devices.
+- **[Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model](https://arxiv.org/abs/2612.41617)** (arXiv cs.AI, 7/10) - Researchers propose a curriculum‑learning method that trains models on K‑spin Ising representations to solve hard graph optimization problems. This could help engineers build AI solvers that find better solutions faster for scheduling or routing tasks.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 7/10) - Authors release a GPU‑accelerated environment and benchmark suite for large‑scale combinatorial optimization using reinforcement learning. Builders can use it to test and train RL agents on realistic, high‑dimensional problems without building their own simulator.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind added dedicated cryptanalysis safeguards to its Gemini model to detect and block attempts to use the model for breaking encryption. This security layer can reassure developers that the model will not be easily misused for illegal decryption.
+
 ## 2026-12-30 00:01
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google released three new large language models—Gemini Titanium, Nano Banana 3, and Lyria 4. The models give developers a high‑capacity option, a lightweight edge‑friendly model, and a version tuned for creative tasks, expanding affordable and flexible AI deployment.
