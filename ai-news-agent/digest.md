@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 08:14
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers analyzed how routing performance, latency, and cost degrade as Large Language Models (LLMs) scale across dozens or hundreds of sub-agents. It provides actionable benchmarks to help developers design scalable tool-calling and multi-agent routing architectures.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - Google DeepMind announced dedicated cryptanalysis safeguards built into the Gemini model to detect and block attempts to extract private data. This gives developers a safer foundation for using Gemini in applications that handle sensitive information.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 6/10) - This paper evaluates the accuracy and failure modes of using LLMs as automated judges to test enterprise AI agents. It offers practical guidance for developers building continuous integration and audit pipelines for agentic software.
+- **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 6/10) - The RelShield paper presents a way to automatically generate guardrails (shields) that keep tool‑using language agents from violating constraints on relational databases. Builders of AI agents can use these shields to add safety without hand‑coding every rule for each request.
+
 ## 2026-12-30 08:02
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - A research paper analyzes how Large Language Models (LLMs) handle routing requests across varying numbers of sub-agents and external tools in production. It offers practical insights on accuracy, cost, and latency trade-offs when scaling complex multi-agent architectures.
