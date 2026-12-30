@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 12:34
+
+- **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 7/10) - RelShield creates flexible safety checks for agents that read or write relational databases, ensuring they obey business rules without hard‑coding every workflow. This lets developers build tool‑using agents faster while keeping data integrity.
+- **[Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay](https://arxiv.org/abs/2612.45611)** (arXiv cs.AI, 6/10) - Researchers introduced Aevum, a method that records every step of a language model’s inference so the exact same output can be reproduced later. This helps cloud providers verify they are running models with the correct settings, which is useful for engineers who need reliable and auditable LLM services.
+- **[Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents](https://arxiv.org/abs/2612.45789)** (arXiv cs.AI, 6/10) - The authors introduce a test that evaluates agents when they receive outdated information, checking both safety and task success. This helps developers understand how their agents behave in real‑world scenarios where data may be stale.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind added built‑in checks that look for hidden encryption‑related behavior in the Gemini model and block it before the model runs. Developers using Gemini can be more confident the model won’t unintentionally generate or decode secret data.
+
 ## 2026-12-30 12:02
 
 - **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source agentic AI framework that adds solution validation and retrieval‑augmented generation to an operations‑research modeling assistant. It enables developers to create agents that can check their own answers and pull in external information, improving reliability.
