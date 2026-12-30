@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 09:02
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models: Gemini Titanium, Nano Banana 3, and Lyria 4. The models offer higher performance and lower cost, so developers can build more capable applications or run them cheaper.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2, an open‑source system for operations‑research modeling, now includes automatic checking of solutions and a retrieval‑augmented generation step for intermediate results. This makes it easier to build trustworthy AI agents that solve optimization problems.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - A study measured how many sub‑agents (tools or skills) a large language model can handle before routing becomes slow or costly. Knowing these limits helps engineers design multi‑agent pipelines that stay fast and affordable.
+- **[Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601)** (arXiv cs.AI, 7/10) - Cetus studies how to allocate limited, mixed hardware resources when serving multiple large language models using a mixture‑of‑experts architecture. The findings help engineers run many models efficiently and save energy.
+
 ## 2026-12-30 08:31
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers analyzed the performance, latency, and cost trade-offs of using LLMs to route queries across large sets of tools and sub-agents. It provides empirical guidance for developers designing router architectures in large-scale multi-agent systems.
