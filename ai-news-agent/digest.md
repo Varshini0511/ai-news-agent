@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 14:33
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models: Gemini Titanium (a large, high‑performance model), Nano Banana 3 (a tiny model for on‑device use), and Lyria 4 (a model tuned for creative text). This gives developers a choice of size and cost, letting them use a powerful cloud model, a low‑latency edge model, or a model that excels at creative writing.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers measured how many sub‑agents (tools or skills) a large language model can route to before accuracy, speed, or cost becomes a problem. The findings help engineers design multi‑agent systems that stay responsive and affordable when they add many capabilities.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 7/10) - ORPilot 0.2, an open‑source agent system for operations‑research modeling, now includes automatic solution checking and retrieval‑augmented generation for intermediate steps. This lets developers create agents that not only propose optimization solutions but also verify them before use.
+- **[A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)** (Hacker News, 6/10) - A new WebAssembly (Wasm) compiler has been released that is both fast and formally verified, meaning its correctness is mathematically proven. Developers can use it to build secure, high‑speed AI inference runtimes that run in browsers or other sandboxed environments.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 6/10) - The paper shows that using the output label as the truth can mislead evaluations of language‑model judges that check enterprise agents. It proposes better testing methods, which helps teams build more reliable audit components for AI‑driven workflows.
+
 ## 2026-12-30 14:02
 
 - **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 9/10) - Google released a visual overview of its 60 biggest product and AI announcements for 2026, covering new chips, cloud services, and AI models. This shows the latest hardware and model capabilities you could integrate, helping you plan which Google services to adopt.
