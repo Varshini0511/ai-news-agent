@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 02:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models: Gemini Titanium, a high‑capacity model for heavy workloads; Nano Banana 3, a tiny fast model for edge use; and Lyria 4, a model tuned for creative generation. These give developers immediate API access to a powerful, an ultra‑light, and a creativity‑focused model, expanding choices for cost, latency, and task type.
+- **[MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing](https://arxiv.org/abs/2612.41708)** (arXiv cs.AI, 8/10) - MoganOCR‑TR is an open‑source vision‑language model trained to read Turkish documents, and TurkishOCR‑Bench provides a page‑level test set for evaluating accuracy. This gives developers a ready‑to‑use OCR solution for languages that were previously under‑supported.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 7/10) - Researchers present a GPU‑accelerated environment for training reinforcement‑learning agents on large combinatorial‑optimization problems, together with a new benchmark suite. Builders can use it to test and scale their own RL solvers without writing low‑level GPU code.
+- **[Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent](https://arxiv.org/abs/2612.41673)** (arXiv cs.AI, 7/10) - The authors release S2SHazardAgent, an autonomous system that continuously improves its forecasts for seasonal hazards and triggers sector‑specific alerts. Developers can adopt its service‑orchestration pattern to create similar self‑updating agents for other domains.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind added dedicated cryptanalysis safeguards to Gemini, their large language model, to detect and block attempts to extract secret keys via prompts. This extra protection is important for anyone integrating Gemini into security‑sensitive applications.
+
 ## 2026-12-30 02:02
 
 - **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 8/10) - DeepMind added dedicated cryptanalysis protections to its Gemini model, preventing the model from helping generate code that breaks encryption. Developers using Gemini for security‑sensitive applications now have an extra safeguard against misuse.
