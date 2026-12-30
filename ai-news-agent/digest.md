@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 17:31
+
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 7/10) - ORPilot 0.2 is an open‑source system that adds solution validation and retrieval‑augmented generation to an operations‑research AI agent. It lets developers automatically check that generated plans are feasible before execution.
+- **[Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay](https://arxiv.org/abs/2612.45611)** (arXiv cs.AI, 7/10) - Aevum provides a deterministic replay system that can verify that LLM inference follows the exact settings requested by the client. This gives developers a way to audit model outputs for compliance.
+- **[A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)** (Hacker News, 6/10) - A new WebAssembly (Wasm) compiler has been released that is formally verified, meaning its correctness is mathematically proven. This lets developers embed AI models in Wasm runtimes with confidence that the compiled code will behave as expected.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 6/10) - The paper measures how many sub‑agents an LLM can route to before speed or cost becomes a problem, and suggests ways to keep routing efficient. This helps engineers design multi‑tool AI assistants that stay responsive at scale.
+
 ## 2026-12-30 17:01
 
 - **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 adds automatic solution checking and retrieval‑augmented generation for intermediate steps in operations‑research modeling. This makes it easier to build trustworthy agent pipelines that can verify and improve their own calculations.
