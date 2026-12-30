@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 09:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models: Gemini Titanium, Nano Banana 3, and Lyria 4. These models claim higher accuracy, lower latency, or better multimodal capabilities, giving developers fresh options for building smarter apps.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 9/10) - ORPilot 0.2 is an open‑source agentic AI system that adds automatic solution validation and retrieval‑augmented generation for intermediate results. This makes it easier to build trustworthy operations‑research assistants that can check their own answers before returning them.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - Researchers measured how many sub‑agents (tools or skills) a large language model can route to before latency or cost becomes a problem. The findings help engineers design multi‑agent systems that stay responsive and affordable at scale.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 7/10) - The paper studies how well large language model judges can detect when an enterprise agent follows correct procedures versus when it makes mistakes. Knowing the limits of LLM judges lets developers build safer audit layers for automated business workflows.
+
 ## 2026-12-30 09:02
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models: Gemini Titanium, Nano Banana 3, and Lyria 4. The models offer higher performance and lower cost, so developers can build more capable applications or run them cheaper.
