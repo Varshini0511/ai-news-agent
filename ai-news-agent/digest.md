@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 10:32
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - A research paper analyzed how Large Language Model (LLM) performance, latency, and API costs scale when routing user queries across large numbers of sub-agents. It provides practical benchmarks and system design trade-offs for software engineers building production multi-agent systems.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 6/10) - A paper evaluated the accuracy of using Large Language Models (LLMs) as automated judges to audit enterprise agent execution steps. It is useful for developers building evaluation pipelines, demonstrating where LLM judges fail to distinguish real task success from rigid protocol compliance.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 6/10) - Researchers published ORPilot 0.2, an open-source agentic framework that uses Retrieval-Augmented Generation (RAG) and execution-based validation to solve operations research problems. It gives builders concrete architectural examples for validating AI code outputs using real execution feedback loops.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind detailed new targeted safety filters for Gemini models to prevent them from assisting in malicious cryptanalysis and exploit generation. This clarifies the operational guardrails developers will encounter when using Gemini for cybersecurity and code auditing tasks.
+
 ## 2026-12-30 10:03
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google released three new AI models: Gemini Titanium, a large multimodal model; Nano Banana 3, a compact model for low‑cost inference; and Lyria 4, tuned for creative generation. These models give developers higher quality reasoning, cheaper on‑device options, and better creative text or image output for new apps.
