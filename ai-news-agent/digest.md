@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 20:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced new models in December 2026, including Gemini Titanium (a large, high‑capacity LLM), Nano Banana 3 (a tiny model for edge devices), and Lyria 4 (a creative‑generation model). These give developers more choices for powerful cloud AI and lightweight on‑device inference, expanding what can be built cost‑effectively.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source agentic AI framework that adds executable solution validation and retrieval‑augmented generation for intermediate modeling steps. Developers can plug it into their pipelines to automatically check and improve generated solutions, reducing errors in operations‑research applications.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - The study measures how many sub‑agents (tools or skills) an LLM can route to, reporting latency and cost trade‑offs and proposing a scalable routing architecture. This helps developers of multi‑agent assistants design systems that handle many tools without slowing down.
+- **[Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601)** (arXiv cs.AI, 7/10) - The paper presents Cetus, a tool for deciding energy‑efficient placement of mixture‑of‑experts (MoE) models on heterogeneous, multi‑tenant hardware. Engineers deploying many LLMs can use it to lower energy use while keeping latency within required bounds.
+
 ## 2026-12-30 20:02
 
 - **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source agentic AI system that adds solution validation and retrieval‑augmented generation (RAG) for intermediate steps in operations‑research modeling. Builders can use it as a ready‑made framework for creating reliable decision‑support agents.
