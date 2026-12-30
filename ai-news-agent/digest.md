@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 04:02
+
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - A practitioner's guide outlined techniques for running complete speech recognition, voice detection, and small language model pipelines on standard central processing units (CPUs). This helps software engineers build local, low-latency voice applications without requiring expensive graphics processing units (GPUs).
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 6/10) - Researchers introduced ReBound, a training-free method to prune unnecessary calculation boundaries during prompt processing in Mamba state-space models. This allows developers to cut prefill latency and memory usage when deploying open-source Mamba architectures without requiring model retraining.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 6/10) - A new paper provides a GPU‑accelerated reinforcement‑learning environment for solving large combinatorial‑optimization problems like scheduling or routing. Developers can reuse the open‑source code to train RL agents much faster on similar hard‑search tasks.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind announced new cryptanalysis safeguards built into the Gemini model to detect and block attempts at extracting secret information. This gives product teams extra confidence when integrating Gemini into applications that handle sensitive data.
+
 ## 2026-12-30 03:33
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new foundation models: Gemini Titanium for high‑throughput tasks, Nano Banana 3 for edge devices, and Lyria 4 for creative generation. These models give developers access to faster, smaller, or more creative AI capabilities through the Google AI API.
