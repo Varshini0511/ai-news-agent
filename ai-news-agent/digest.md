@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 13:32
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers benchmarked Large Language Model (LLM) performance, latency, and API costs when routing queries across hundreds of sub-agents and specialized tools. This provides practical evaluation data for engineers designing function-calling pipelines in large multi-agent architectures.
+- **[Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601)** (arXiv cs.AI, 7/10) - Researchers introduced Cetus, a method for deciding how to share mixture‑of‑experts language models across multiple users on a workstation with varied hardware. It helps engineers keep energy use low while still serving several requests at once.
+- **[Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay](https://arxiv.org/abs/2612.45611)** (arXiv cs.AI, 7/10) - Aevum presents a deterministic replay system that records LLM inference steps so they can be rerun exactly. This lets cloud providers and users verify that the model behaved as promised, useful for debugging and compliance.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind added cryptanalysis safeguards to Gemini, a safety layer that detects when the model tries to generate code that could break encryption. Developers handling sensitive data can rely on the model being less likely to expose crypto weaknesses.
+
 ## 2026-12-30 13:03
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers benchmarked how Large Language Model (LLM) routing performance scales when selecting across hundreds of sub-agents and tools in production systems. This provides useful empirical data on latency, accuracy, and cost trade-offs when designing large-scale multi-agent architectures.
