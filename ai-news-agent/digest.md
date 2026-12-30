@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 21:31
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - The paper measures how many sub‑agents (tools or skills) a large language model can route to before latency or cost becomes a problem. It gives practical limits and design tips for anyone building scalable multi‑agent systems.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 extends an open‑source operations‑research agent with solution validation and retrieval‑augmented generation for intermediate steps. Developers can reuse the code to build agents that verify their own calculations before returning results.
+- **[From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation](https://arxiv.org/abs/2612.45560)** (arXiv cs.AI, 7/10) - A multi‑agent framework is described that performs causal analysis while gating each estimate by a credibility score. It offers a blueprint for building trustworthy data‑analysis pipelines that combine several AI tools.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 6/10) - OpenAI released Codex version 0.181.0‑alpha.34, an incremental update to their code‑generation model. The new build includes bug fixes and minor performance tweaks that can improve the reliability of Codex‑powered IDE extensions.
+- **[T3 Code Nightly 0.1.19-nightly.20261230.7045 (f32ac987e9b5)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261230.7045)** (T3 Code releases, 6/10) - T3 Code shipped a nightly build (0.1.19) that adds bulk thread‑group actions and a persistent sign‑in feature. These enhancements make the editor more efficient for developers handling large codebases.
+
 ## 2026-12-30 21:02
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new large language models – Gemini Titanium for high‑performance tasks, Nano Banana 3 for low‑resource devices, and Lyria 4 aimed at creative generation. These models give developers fresh options with different size‑performance trade‑offs and new APIs to plug into their applications.
