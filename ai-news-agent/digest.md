@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 12:02
+
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source agentic AI framework that adds solution validation and retrieval‑augmented generation to an operations‑research modeling assistant. It enables developers to create agents that can check their own answers and pull in external information, improving reliability.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - The study measures how many sub‑agents (tools or skills) a large language model can route, reporting trade‑offs in accuracy, latency, and cost. Builders of multi‑agent systems can use these results to design scalable routing architectures.
+- **[Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601)** (arXiv cs.AI, 7/10) - Cetus investigates how to allocate GPU resources for mixture‑of‑experts models when many users share heterogeneous hardware, focusing on energy‑efficient scheduling. The findings guide engineers building cost‑effective, green serving platforms for large models.
+- **[A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)** (Hacker News, 6/10) - A new WebAssembly (Wasm) compiler has been released that is formally verified, meaning its correctness is mathematically proven. Developers can run AI inference code in browsers or edge devices with higher confidence in safety and reliability.
+
 ## 2026-12-30 11:32
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers benchmarked how accuracy, latency, and API costs scale when a Large Language Model (LLM) routes queries across scaling numbers of sub-agents. The paper offers practical data to help developers choose between flat tool routing and hierarchical multi-agent architectures.
