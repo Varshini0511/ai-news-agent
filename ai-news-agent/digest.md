@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 07:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models: Gemini Titanium, Nano Banana 3, and Lyria 4. These models expand the range of capabilities and can be accessed via Google AI APIs, giving developers more options for building applications.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 8/10) - DeepMind announced dedicated cryptanalysis safeguards built into the Gemini model to detect and block attempts to extract hidden data or manipulate the model. This adds a security layer for anyone using Gemini via APIs, making it safer for production applications.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers measured how many sub‑agents a language model can route to before speed or cost becomes a problem. The findings help engineers design multi‑agent systems that stay fast and cheap when they add many tools.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 7/10) - The open‑source project ORPilot 0.2 adds automatic solution checking and retrieval‑augmented generation for intermediate steps in operations‑research models. This makes it easier to build AI agents that solve optimization problems and verify their answers before returning results.
+- **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 7/10) - Researchers introduced RelShield, a method that adds flexible safety checks for agents that read and write relational (table‑based) data. It helps developers protect databases from accidental or malicious changes while still letting agents perform useful work.
+
 ## 2026-12-30 07:01
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google released three new language models: Gemini Titanium, Nano Banana 3, and Lyria 4. Developers can call these models through Google Cloud to get stronger text generation and reasoning for their apps.
