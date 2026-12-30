@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-30 13:03
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers benchmarked how Large Language Model (LLM) routing performance scales when selecting across hundreds of sub-agents and tools in production systems. This provides useful empirical data on latency, accuracy, and cost trade-offs when designing large-scale multi-agent architectures.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 6/10) - A new paper analyzes the accuracy and reliability of using LLMs as automated judges to evaluate enterprise agents against standard operating procedures. It helps developers design better automated evaluation pipelines for complex, process-driven AI agents.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 6/10) - ORPilot 0.2, an open-source agentic system for operations research, was released with added support for solution validation and Retrieval-Augmented Generation (RAG). It offers a practical reference implementation for combining executable code verification with RAG to ground AI logic.
+
 ## 2026-12-30 12:34
 
 - **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 7/10) - RelShield creates flexible safety checks for agents that read or write relational databases, ensuring they obey business rules without hard‑coding every workflow. This lets developers build tool‑using agents faster while keeping data integrity.
