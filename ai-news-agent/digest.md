@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 06:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced three new AI models – Gemini Titanium, Nano Banana 3, and Lyria 4 – with brief specifications. These models give developers access to higher‑performance or specialized capabilities for building new applications.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - Researchers measured how accuracy, latency, and cost change as a language model routes requests to increasing numbers of sub‑agents. The results help builders design scalable multi‑agent systems and set realistic limits on tool counts.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is released as an open‑source agentic AI system that adds automatic solution validation and a retrieval‑augmented generation step for operations‑research problems. It gives developers a ready‑made framework for building agents that solve optimization tasks reliably.
+- **[Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468)** (arXiv cs.AI, 7/10) - The paper proposes a neural network that learns how to combine multiple decision criteria from a few user answers, removing the need to pre‑choose a method. Developers can use this to build recommendation or optimization tools that adapt to users without hard‑coded weighting schemes.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind announced dedicated cryptanalysis safeguards built into the Gemini model to detect and block adversarial prompts that aim to extract secrets. Users of Gemini can rely on this extra layer of protection when integrating the model into products.
+
 ## 2026-12-30 06:02
 
 - **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - The open‑source project ORPilot 0.2 adds automatic solution checking and retrieval‑augmented generation (RAG) to its operations‑research modeling agents. Developers can use it to build agents that verify results and pull relevant data without writing extra code.
