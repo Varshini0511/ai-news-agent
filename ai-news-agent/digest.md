@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 23:01
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models—Gemini Titanium, Nano Banana 3, and Lyria 4. These models give developers faster or cheaper options for building applications.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - The paper measures how many sub‑agents a large language model can route before speed or cost degrades. Knowing these limits lets engineers design multi‑agent systems that stay responsive and affordable.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source tool that lets AI solve operations‑research problems, validates solutions, and uses retrieval‑augmented generation for intermediate steps. It provides developers a ready framework for building trustworthy, data‑driven agents.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 7/10) - The study shows common ways of judging AI agent outputs can be misleading and proposes a more reliable evaluation approach. Using better judges improves safety and compliance checks in enterprise agents.
+
 ## 2026-12-30 22:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models—Gemini Titanium, Nano Banana 3, and Lyria 4—in December 2026. These larger, faster models give developers more options for handling complex tasks or reducing inference costs.
