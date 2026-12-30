@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 16:31
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - The paper measures how many sub‑agents a large language model can manage before latency or cost becomes an issue and proposes scaling tricks. Engineers can use these findings to design multi‑agent applications that remain fast and affordable.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source agentic AI system that adds solution validation and retrieval‑augmented generation (RAG) to operations‑research modeling. Developers can use it to build agents that generate and verify mathematical models, reducing bugs in optimization pipelines.
+- **[A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)** (Hacker News, 7/10) - A new WebAssembly (Wasm) compiler has been released that is formally verified, meaning its correctness is mathematically proved. This gives developers a safer way to run untrusted AI plugins or sandboxed code.
+- **[From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation](https://arxiv.org/abs/2612.45560)** (arXiv cs.AI, 7/10) - A multi‑agent workflow is presented that performs causal analysis and gates results by credibility, turning natural‑language prompts into statistically sound conclusions. This framework can be adapted to create AI assistants that safely suggest cause‑effect insights.
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 6/10) - Google announced three new AI models—Gemini Titanium, Nano Banana 3, and Lyria 4—highlighting their capabilities. These models may become new options for generation or reasoning when they are added to Google’s API suite.
+
 ## 2026-12-30 16:21
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new large language models: Gemini Titanium, Nano Banana 3, and Lyria 4. These models offer higher performance and new capabilities, so developers can use the latest generation of AI for tasks like generation, reasoning, and multimodal processing.
