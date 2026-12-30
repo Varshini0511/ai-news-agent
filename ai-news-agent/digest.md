@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 16:21
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new large language models: Gemini Titanium, Nano Banana 3, and Lyria 4. These models offer higher performance and new capabilities, so developers can use the latest generation of AI for tasks like generation, reasoning, and multimodal processing.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source extension that adds solution validation and retrieval‑augmented generation to the ORPilot agent framework for operations‑research modeling. It lets developers build agents that verify their own calculations and pull in external data, improving correctness.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - The authors measured how many sub‑agents a language model can route to and propose techniques that keep latency and cost low when scaling to many tools. This helps engineers design multi‑agent applications that stay fast and cheap as they add capabilities.
+- **[Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601)** (arXiv cs.AI, 7/10) - The Cetus paper provides a decision model for deploying mixture‑of‑expert LLMs on heterogeneous hardware while minimizing energy use and meeting latency targets. Engineers can use these guidelines to reduce cost and power when serving many tenants on shared GPUs.
+
 ## 2026-12-30 16:01
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new language models—Gemini Titanium, Nano Banana 3, and Lyria 4—in December 2026. These models promise higher quality output and lower cost per token, giving developers more powerful options for building AI products.
