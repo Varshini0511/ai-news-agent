@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-30 11:32
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers benchmarked how accuracy, latency, and API costs scale when a Large Language Model (LLM) routes queries across scaling numbers of sub-agents. The paper offers practical data to help developers choose between flat tool routing and hierarchical multi-agent architectures.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 6/10) - A paper analyzed how using Large Language Models (LLMs) as automated judges can fail when evaluating enterprise agents by mistaking procedural compliance for actual task success. This provides design guidance for developers building reliable automated evaluation and audit pipelines for agents.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - Google DeepMind added specialized safety safeguards to the Gemini model family to mitigate risks related to automated cryptanalysis and code exploitation. This built-in layer helps developers build secure applications by preventing the model from generating malicious cryptographic attacks.
+
 ## 2026-12-30 11:02
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models: Gemini Titanium, Nano Banana 3, and Lyria 4. These models expand the range of size and capability options, letting developers pick a version that matches their performance needs and cost constraints.
