@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 19:31
+
+- **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 8/10) - The paper presents a system called RelShield that automatically builds safety checks for AI agents that work with database tables. Developers can protect their data without writing custom guard code for every possible request.
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 7/10) - In December 2026 Google announced four new AI models: Gemini Titanium (a large language model), Nano Banana 3 (a tiny model for phones), Frontier (a multimodal model) and Lyria 4 (a coding assistant). Knowing which model fits your hardware helps you pick the right API for your projects.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - A new study measures how many sub‑agents (tools or skills) a large language model can route to while keeping accuracy, speed, and cost acceptable. The findings help engineers design scalable multi‑agent systems.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 7/10) - The open‑source project ORPilot 0.2 adds solution‑validation and retrieval‑augmented generation to its operations‑research modeling agent. This gives developers a ready‑made framework for building trustworthy AI planners.
+
 ## 2026-12-30 19:02
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google unveiled three new models: Gemini Titanium for high‑performance tasks, Nano Banana 3 for fast, low‑cost inference, and Lyria 4 for creative generation. Developers can pick the model that fits their speed, cost, or creativity needs and access them through Google AI Studio.
