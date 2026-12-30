@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-30 15:03
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - This research paper analyzes how Large Language Models (LLMs) perform when routing user requests across varying numbers of sub-agents and tools in production. It offers practical latency, cost, and accuracy tradeoffs to help developers structure scalable multi-agent architectures.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 6/10) - This paper evaluates the reliability of using Large Language Models (LLMs) as automated judges to audit enterprise AI agents. It highlights common failure modes in standard evaluation benchmarks, helping developers design better testing pipelines for production workflows.
+- **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 6/10) - Researchers introduced RelShield, a framework designed to enforce strict safety guardrails on tool-using AI agents operating on relational database data. This helps developers build safer database-connected agents without having to manually code complex control flow rules.
+
 ## 2026-12-30 14:33
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models: Gemini Titanium (a large, high‑performance model), Nano Banana 3 (a tiny model for on‑device use), and Lyria 4 (a model tuned for creative text). This gives developers a choice of size and cost, letting them use a powerful cloud model, a low‑latency edge model, or a model that excels at creative writing.
