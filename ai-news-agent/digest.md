@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 06:02
+
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - The open‑source project ORPilot 0.2 adds automatic solution checking and retrieval‑augmented generation (RAG) to its operations‑research modeling agents. Developers can use it to build agents that verify results and pull relevant data without writing extra code.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - A study measured how many sub‑agents (tools or skills) a large language model can route to before speed or cost becomes a problem. The findings help engineers design multi‑agent systems that stay fast and cheap at scale.
+- **[Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](https://arxiv.org/abs/2612.45601)** (arXiv cs.AI, 7/10) - The Cetus study describes how to place multiple language‑model instances on mixed hardware while keeping energy use low. The guidelines help engineers who run several AI services on shared servers to save power and keep response times acceptable.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind added a dedicated cryptanalysis guard to its Gemini model that scans generated code for security weaknesses. This built‑in check can reduce the need for separate static‑analysis tools when using Gemini for coding assistance.
+
 ## 2026-12-30 05:31
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - A new study measures how many sub‑agents (tools or skills) a large language model can route to before latency and cost become problems, and proposes scaling tricks to keep response times low. This is directly useful for engineers building multi‑tool agents who need to handle many options efficiently.
