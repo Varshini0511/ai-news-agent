@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-30 01:01
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models: Gemini Titanium for high‑performance tasks, Nano Banana 3 for low‑latency edge use, and Lyria 4 for creative generation. Developers can pick the model that matches their latency, cost, and quality needs without building their own infrastructure.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - The ReBound method lets Mamba‑style language models skip unnecessary layers during the prompt‑prefill stage, cutting compute without retraining. This speeds up inference for any app that uses Mamba or similar models, lowering cloud costs and response time.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - A new practitioner guide shows how to run speech‑to‑text, speaker verification, and small language models entirely on a CPU, removing the need for a GPU or special accelerator. This enables developers to embed voice features in laptops, IoT devices, or low‑cost servers.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 7/10) - DeepMind announced dedicated cryptanalysis safeguards built into the Gemini model to detect and block attempts at breaking encryption. The safety layer gives developers more confidence when using Gemini for security‑sensitive applications.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 6/10) - A new paper introduces a GPU‑accelerated reinforcement‑learning environment for solving very large combinatorial problems and provides a benchmark suite. Builders can use the code to train and test their own optimization agents on realistic, high‑speed workloads.
+
 ## 2026-12-30 00:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced new AI models Gemini Titanium, Nano Banana 3, and Lyria 4 in December 2026. These models offer higher performance or new capabilities that developers can call via the Google AI API.
