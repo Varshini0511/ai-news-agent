@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-30 01:31
+
+- **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 9/10) - Google posted a blog that lists 60 product, hardware, and AI announcements for 2026, including new services and models. Engineers can scan the list to find fresh APIs or platforms to start experimenting with right away.
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google introduced three new AI models – Gemini Titanium, Nano Banana 3, and Lyria 4 – each targeting different use‑cases such as heavy reasoning, edge inference, and creative generation. The models are accessible via Google Cloud, so developers can quickly test which one matches their performance, cost, or quality requirements.
+- **[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)** (Simon Willison, 7/10) - Simon Willison demonstrated using OpenAI’s Skydive API to turn spoken descriptions into 3‑D printable objects in Bambu Studio on a Mac. The example shows a low‑effort way to add voice‑driven design capabilities to existing tools without building a custom model.
+- **[ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)** (arXiv cs.AI, 7/10) - A new paper presents ReBound, a training‑free method that prunes unnecessary layers when a Mamba‑style language model processes the prompt pre‑fill, cutting latency and compute. Developers can apply the technique to make long‑prompt inference with Mamba models cheaper and faster.
+- **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 7/10) - A new guide called CPUTalks shows how to run speech detection, transcription, speaker verification and tiny language models on regular CPUs without a GPU. This helps engineers build voice features for phones, wearables or IoT devices where no graphics hardware is available.
+- **[Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark](https://arxiv.org/abs/2612.41642)** (arXiv cs.AI, 6/10) - A new open‑source benchmark suite creates massive parallel environments on GPUs for training reinforcement‑learning agents on large combinatorial optimization tasks. Engineers can use it to test and compare RL‑based solvers at scale without building the infrastructure themselves.
+
 ## 2026-12-30 01:06
 
 - **[CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU](https://arxiv.org/abs/2612.41603)** (arXiv cs.AI, 8/10) - It includes code snippets, performance tips, and hardware‑selection advice that can be applied directly in production pipelines.
