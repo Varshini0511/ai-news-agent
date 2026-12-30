@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-30 05:31
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - A new study measures how many sub‑agents (tools or skills) a large language model can route to before latency and cost become problems, and proposes scaling tricks to keep response times low. This is directly useful for engineers building multi‑tool agents who need to handle many options efficiently.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2, an open‑source agentic AI system for operations‑research modeling, now includes executable solution validation and retrieval‑augmented generation for intermediate steps. Developers can build agents that not only propose optimization solutions but also automatically verify their correctness.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 7/10) - The paper shows that common ways of using large language models as judges for enterprise agents can be misleading and suggests better evaluation practices. Builders who want LLMs to audit or verify agent actions can avoid pitfalls and choose more reliable judgment methods.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** (Google DeepMind, 6/10) - DeepMind announced new cryptanalysis safeguards built into the Gemini model to detect and block malicious code generation. The protection can give developers extra confidence when using Gemini for code‑related tasks.
+
 ## 2026-12-30 05:02
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced several new models in December 2026, including Gemini Titanium, Nano Banana 3, and Lyria 4. These models provide higher speed, larger context windows, or creative generation capabilities that can be accessed via Google’s AI APIs for building smarter applications.
