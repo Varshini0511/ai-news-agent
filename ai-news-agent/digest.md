@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-31 23:21
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced several new models in December 2026, including Gemini Titanium, Nano Banana 3, and Lyria 4, plus Frontier and creative model updates. These models give developers higher performance or new capabilities for text, code, and multimodal tasks, so you can choose a faster or more specialized model for your applications.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets large language model agents create, edit, and align ontologies using a structured workflow. It provides ready‑to‑use tools for building knowledge‑graph assistants, saving you time implementing ontology‑management logic.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - A new arXiv paper shows how AI agents can run end‑to‑end materials‑simulation workflows, automatically setting up calculations, running them, and interpreting results. The approach demonstrates a template for building agents that coordinate complex scientific software, which you can adapt for other domains.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 7/10) - The Gemini command‑line interface (CLI) was updated with fixes for IDE trust synchronization and more robust sub‑agent execution. The CLI lets developers run Gemini models locally and integrate them into scripts more reliably.
+- **[T3 Code Nightly 0.1.19-nightly.20261231.7098 (48bdf8192613)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261231.7098)** (T3 Code releases, 7/10) - T3 Code’s nightly build adds a full list of agent options, support for all Goose providers, and a way to create QR‑code pairing links for remote environments. These features make it easier to test and collaborate on AI agents across different machines.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - The paper introduces ‘Machine Studying’, where an AI agent learns a new domain only from raw text before being tested on open‑book questions. It highlights techniques for rapid domain adaptation that can help you build agents that pick up new knowledge without large labeled datasets.
+
 ## 2026-12-31 23:01
 
 - **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets LLMs perform ontology engineering tasks like exploration, editing and alignment. It provides ready‑to‑use code for building knowledge‑graph agents.
