@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-31 06:02
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - In December 2026 Google announced three new AI models: Gemini Titanium, Nano Banana 3 and Lyria 4. These models give developers fresh options for higher performance or specialized tasks.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - Researchers released a benchmark that measures how well AI agents can run materials‑science simulations on their own. Builders can use this benchmark to test the autonomy and reliability of their own agents.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - The authors introduce “Machine Studying,” where an AI learns a new field only from raw text before being tested open‑book. This setup provides a way to evaluate how quickly agents can acquire useful knowledge without extra training.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 6/10) - The authors released Semantic-Agent, an open‑source framework that lets large language models help build and edit ontologies (structured knowledge bases). It gives developers a ready‑made way to use language models for organizing domain knowledge, which can speed up building knowledge‑driven AI applications.
+
 ## 2026-12-31 05:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new foundation models: Gemini Titanium, a trillion‑parameter language model; Nano Banana 3, a tiny on‑device model for phones; and Lyria 4, a multimodal model that handles images and video. Developers can use Gemini for the most demanding language tasks, Nano Banana 3 for fast local inference, and Lyria 4 for applications that need both text and visual understanding.
