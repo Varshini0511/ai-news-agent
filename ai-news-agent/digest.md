@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-31 05:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new foundation models: Gemini Titanium, a trillion‑parameter language model; Nano Banana 3, a tiny on‑device model for phones; and Lyria 4, a multimodal model that handles images and video. Developers can use Gemini for the most demanding language tasks, Nano Banana 3 for fast local inference, and Lyria 4 for applications that need both text and visual understanding.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - A research team built AI agents that can independently set up, run, and interpret materials‑science simulations, choosing methods and processing results without human input. The work shows a practical way to structure autonomous agents for complex scientific workflows, which can be adapted to other engineering or data‑processing pipelines.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 7/10) - TraceVista provides a way to compress and visualise the step‑by‑step reasoning of LLM agents, turning long logs into hierarchical summaries. Builders can use it to debug, audit, and guide complex agents more efficiently.
+- **[Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560)** (arXiv cs.AI, 7/10) - The Summary‑Witness technique compresses long agent interaction histories while keeping the key actions needed for supervised fine‑tuning. This reduces the cost of training agents that perform extended tasks and makes long‑trajectory data more usable.
+
 ## 2026-12-31 05:01
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - The paper measures how many sub‑agents a large language model can route to before speed or cost drops, and proposes techniques to keep routing fast and cheap. This helps developers of multi‑agent systems design their tool‑calling architecture and avoid performance bottlenecks.
