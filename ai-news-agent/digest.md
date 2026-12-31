@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-31 00:01
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - A new study measured how accuracy, response time, and cost change when a language model has to choose among many sub‑agents (tools or skills) and introduced a hierarchical routing technique that keeps performance steady. Builders of multi‑agent systems can use these findings to scale tool‑calling without slowing down or raising expenses.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 7/10) - ORPilot 0.2, an open‑source agentic AI platform for operations‑research modeling, now includes automatic solution validation and retrieval‑augmented generation for intermediate results. This helps engineers build agents that double‑check their calculations before delivering answers, improving reliability.
+- **[Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468)** (arXiv cs.AI, 6/10) - Researchers released a neural network that can figure out which multi‑criteria decision method to use and its settings from only a few user answers. This lets developers add flexible preference handling to AI tools without having to choose a fixed method in advance.
+
 ## 2026-12-30 23:32
 
 - **[Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay](https://arxiv.org/abs/2612.45611)** (arXiv cs.AI, 6/10) - The paper introduces a method to replay LLM inference step‑by‑step to verify that the model followed the exact settings a user asked for. It gives developers a way to audit AI services and catch hidden changes that could affect results or compliance.
