@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-31 12:02
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google’s December 2026 AI blog announced three new models: Gemini Titanium, Nano Banana 3, and Lyria 4. These are major releases that developers can use via Google Cloud for faster, higher‑quality language and vision tasks.
+- **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 8/10) - Google posted a visual recap of its 60 biggest product, hardware, and AI announcements made in 2026. It gives developers a quick reference to new services and models they can start experimenting with.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 8/10) - TraceVista provides a way to compress and visualize the step‑by‑step reasoning of language agents using hierarchical cognitive compression. This makes it easier for engineers to audit, debug, and improve complex agent pipelines.
+- **[Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560)** (arXiv cs.AI, 8/10) - The paper introduces Summary‑Witness, a method that compresses long agent histories while keeping key supervision signals for fine‑tuning. It reduces the cost of training agents on extensive interaction logs.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - An open‑source framework called Semantic‑Agent lets developers use large language models to explore, edit, and align ontologies. It simplifies building knowledge‑graph agents without writing custom LLM prompts.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 6/10) - OpenAI’s Codex model received a minor alpha update that fixes several bugs and improves code generation stability. Developers using Codex for autocomplete or code suggestion can expect slightly more reliable results.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - The Gemini command‑line tool was updated to sync IDE trust settings before evaluating workspace trust and to harden sandbox execution. These changes make it safer and smoother for developers integrating Gemini into their pipelines.
+
 ## 2026-12-31 11:31
 
 - **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.181.0‑alpha.34, which includes bug fixes and modest accuracy improvements for code generation. Developers can upgrade to get more reliable suggestions when writing software with the Codex API.
