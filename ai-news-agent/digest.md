@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-31 21:32
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models in December 2026: Gemini Titanium, Nano Banana 3, and Lyria 4, each aimed at different size and capability trade‑offs. These models give developers fresh options for building chat, coding, or multimodal applications with the latest performance.
+- **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 7/10) - Google published a visual recap of 60 announcements made in 2026, covering new hardware, cloud services, and AI models. It helps engineers quickly see what new Google tools they might be able to use in their projects.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - Semantic‑Agent is an open‑source framework that lets large language models create, edit, and align ontologies (formal knowledge structures). It gives engineers a ready‑made way to build knowledge‑graph agents without writing low‑level code.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 6/10) - Researchers released a benchmark suite that measures how well AI agents can run materials‑science simulations end‑to‑end. Builders can use the benchmark to evaluate and improve their own agent pipelines for scientific tasks.
+- **[CausalMix: Benchmarking Hybrid Causal Discovery with Language Models](https://arxiv.org/abs/2612.47348)** (arXiv cs.AI, 6/10) - CausalMix introduces a benchmark that combines data‑driven causal discovery with knowledge from language models. Developers building causal inference tools can use it to test hybrid approaches and improve accuracy.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google updated the Gemini Command Line Interface (CLI) nightly build with fixes for subagent execution and workspace security checks. This gives developers building or using CLI-based AI tools more reliable local subagent runs and clearer error feedback.
+
 ## 2026-12-31 21:01
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models: Gemini Titanium, Nano Banana 3, and Lyria 4. These models promise higher performance or new capabilities, so developers can try them for more powerful or specialized AI applications.
