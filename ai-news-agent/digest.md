@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-31 22:01
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced three new models in December 2026: Gemini Titanium for high‑performance tasks, Nano Banana 3 for low‑latency edge use, and Lyria 4 for creative generation. Developers can start experimenting with the corresponding APIs to get better speed, cost or creativity for their apps.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets large language models edit and align ontologies via a simple API. Builders can use it to add knowledge‑graph capabilities or automate metadata management in their apps.
+- **[CausalMix: Benchmarking Hybrid Causal Discovery with Language Models](https://arxiv.org/abs/2612.47348)** (arXiv cs.AI, 7/10) - CausalMix introduces a benchmark that combines numerical causal discovery with prior knowledge from large language models. The benchmark and accompanying code can help developers evaluate hybrid causal‑inference pipelines for their data.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 6/10) - The paper “Agentic AI for Materials Simulations” describes how AI agents can autonomously run complex scientific workflows. The design patterns (task planning, feedback loops) can be reused to build similar agents for engineering or data‑processing pipelines.
+
 ## 2026-12-31 21:32
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models in December 2026: Gemini Titanium, Nano Banana 3, and Lyria 4, each aimed at different size and capability trade‑offs. These models give developers fresh options for building chat, coding, or multimodal applications with the latest performance.
