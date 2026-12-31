@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 23:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models in December 2026: Gemini Titanium (a large, high‑performance model), Nano Banana 3 (a tiny edge model), and Lyria 4 (a model tuned for creative tasks). Developers can start testing the models via the updated Gemini API and pick the size that matches their workload.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - The open‑source Semantic‑Agent framework lets large language models create, edit, and align ontologies (structured knowledge bases). Developers can plug it into their applications to automate knowledge‑graph building.
+- **[An engine that derives its own scientific questions](https://arxiv.org/abs/2612.47516)** (arXiv cs.AI, 7/10) - Researchers released an engine that can generate its own scientific questions from the equations it studies, without using a language model or prior data. This could let developers build agents that discover new problems to solve automatically, reducing the need for human prompt engineering.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 7/10) - The TraceVista paper introduces a method for compressing an agent's step‑by‑step log into a hierarchical representation that is easier to inspect. Builders can use this to debug and guide complex language agents by quickly seeing the high‑level reasoning path.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini command‑line interface was updated to version 0.76.0‑nightly, fixing workspace trust handling and improving error feedback for local sub‑agents. The smoother CLI makes it easier for engineers to run Gemini models and integrate them into scripts or CI pipelines.
+
 ## 2026-12-31 23:21
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced several new models in December 2026, including Gemini Titanium, Nano Banana 3, and Lyria 4, plus Frontier and creative model updates. These models give developers higher performance or new capabilities for text, code, and multimodal tasks, so you can choose a faster or more specialized model for your applications.
