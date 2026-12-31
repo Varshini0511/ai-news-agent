@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-31 10:33
+
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - TraceVista introduces a method to compress complex AI agent execution logs into structured, hierarchical summaries. It helps developers audit, debug, and understand long reasoning and tool-call histories without manually scanning raw logs.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google released a nightly update to the Gemini command-line tool, fixing local subagent execution and strengthening workspace folder trust settings. It improves reliability for developers using Gemini to run local multi-agent coding workflows.
+- **[T3 Code Nightly 0.1.19-nightly.20261231.7071 (d2e648704559)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261231.7071)** (T3 Code releases, 6/10) - The T3 Code nightly update adds cross-machine access requests for AI agents and enhances thread management. It helps developers safely run AI coding agents that operate across multiple connected devices.
+
 ## 2026-12-31 10:04
 
 - **[Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)** (Hacker News, 7/10) - Picgrep is an open‑source command‑line tool that searches images using OCR (optical character recognition) and CLIP (Contrastive Language‑Image Pre‑training) embeddings, similar to ripgrep for text. Developers can quickly find pictures containing specific objects or text without writing custom code.
