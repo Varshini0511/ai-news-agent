@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 23:01
+
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets LLMs perform ontology engineering tasks like exploration, editing and alignment. It provides ready‑to‑use code for building knowledge‑graph agents.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 8/10) - TraceVista is a visual tool that compresses an agent’s step‑by‑step reasoning, tool calls and outputs into a hierarchical view. It lets developers quickly spot where an agent went off‑track, speeding up debugging of complex agent pipelines.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 8/10) - The Gemini command‑line interface (CLI) version 0.76.0 adds tighter integration with IDE trust settings and stronger handling of local sub‑agents, making it more reliable for developers. These fixes lower friction when using Gemini models from scripts or terminals.
+- **[QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software](https://arxiv.org/abs/2612.47351)** (arXiv cs.AI, 7/10) - QuRepair presents an LLM‑based system for automatically fixing quantum software across multiple frameworks. It offers a practical way to get AI assistance when debugging quantum code.
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 6/10) - Google’s December 2026 blog highlighted new models like Gemini Titanium, Nano Banana 3 and Lyria 4. Knowing the capabilities of these fresh models helps you decide if they fit your next project.
+
 ## 2026-12-31 22:32
 
 - **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 7/10) - Gemini CLI v0.76.0‑nightly adds hardened sub‑agent execution, better failure feedback, and synchronizes IDE trust settings for sandboxed projects. These fixes improve the stability and security of local development with Google’s Gemini models, helping .NET and Azure developers test integrations more reliably.
