@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-31 15:03
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced several new AI models in December 2026, including Gemini Titanium, Nano Banana 3, and Lyria 4. Knowing these models helps developers decide which new service to try for better performance or cost.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - Researchers released a benchmark showing how AI agents can autonomously run materials‑simulation workflows, combining coding, data handling, and decision steps. The paper offers patterns you can reuse when building agents that manage complex scientific pipelines.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - The authors released Semantic-Agent, an open‑source framework that lets large language models help build and edit ontologies. It gives developers a ready‑made way to use LLMs for knowledge‑graph tasks without writing custom prompting code.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - A new study introduced “Machine Studying,” where an AI agent learns a new domain only from raw text before being tested open‑book, demonstrating a scalable way to prepare agents for unfamiliar tasks. The approach can guide building agents that quickly adapt to new documentation or APIs.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 6/10) - OpenAI released Codex version 0.181.0‑alpha.34, a minor update that fixes bugs and improves stability for the code‑generation model. Existing Codex users get a smoother experience, and new users gain a more reliable API for code assistance.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini CLI was updated to version 0.76.0‑nightly, adding fixes for IDE trust handling and sandbox execution errors. The command‑line interface becomes more dependable for developers who run Gemini models locally or in CI pipelines.
+
 ## 2026-12-31 14:31
 
 - **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - Researchers released a paper that shows AI agents can independently run materials‑science simulations and outlines the benchmarks needed to measure that ability. This gives developers a concrete reference for building and testing scientific‑oriented agents, showing what capabilities and evaluation methods are required.
