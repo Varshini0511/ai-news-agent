@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-31 22:32
+
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 7/10) - Gemini CLI v0.76.0‑nightly adds hardened sub‑agent execution, better failure feedback, and synchronizes IDE trust settings for sandboxed projects. These fixes improve the stability and security of local development with Google’s Gemini models, helping .NET and Azure developers test integrations more reliably.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - TraceVista proposes a way to compress the step‑by‑step reasoning and tool calls of language agents into a hierarchical summary. This makes it easier for developers to review, debug, and guide complex agent behavior without wading through massive logs.
+- **[Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560)** (arXiv cs.AI, 6/10) - The Summary‑Witness method compresses long agent interaction histories while preserving the supervision signals needed for fine‑tuning. It lets engineers train or refine agents on much longer tasks without the data‑size explosion that normally makes such training expensive.
+
 ## 2026-12-31 22:01
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced three new models in December 2026: Gemini Titanium for high‑performance tasks, Nano Banana 3 for low‑latency edge use, and Lyria 4 for creative generation. Developers can start experimenting with the corresponding APIs to get better speed, cost or creativity for their apps.
