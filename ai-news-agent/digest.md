@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-31 20:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced three new models: Gemini Titanium, Nano Banana 3, and Lyria 4, each targeting different performance and cost points. Developers can choose the model that best fits their workload, from cheap batch inference to high‑quality chat.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - Semantic‑Agent is an open‑source framework that lets large language models (LLMs) create, edit, and align ontologies, which are formal knowledge structures. Developers can plug the framework into their applications to let LLMs maintain domain vocabularies automatically.
+- **[QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software](https://arxiv.org/abs/2612.47351)** (arXiv cs.AI, 7/10) - QuRepair presents a method for automatically fixing quantum‑program bugs by having a language model diagnose the error and suggest a patch. This tool can speed up development of quantum software by handling routine mistakes without manual debugging.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 6/10) - The study demonstrates a practical agent architecture that plans, executes, and evaluates simulation steps. Builders can reuse the workflow patterns to automate complex, multi‑step tasks in their own domains.
+
 ## 2026-12-31 20:02
 
 - **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 9/10) - Google announced several new models, including Gemini Titanium, Nano Banana 3, and Lyria 4, in a 2026 roundup blog post. These larger and faster models give developers the ability to create more capable AI applications with lower response times.
