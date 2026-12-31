@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 10:04
+
+- **[Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)** (Hacker News, 7/10) - Picgrep is an open‑source command‑line tool that searches images using OCR (optical character recognition) and CLIP (Contrastive Language‑Image Pre‑training) embeddings, similar to ripgrep for text. Developers can quickly find pictures containing specific objects or text without writing custom code.
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 6/10) - Google announced three new AI models: Gemini Titanium for high‑performance tasks, Nano Banana 3 designed for edge devices, and Lyria 4 focused on creative generation. Builders can evaluate these models for speed, size, or creative capabilities when choosing an API.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 6/10) - Researchers released a benchmark suite for testing AI agents on materials‑simulation tasks, along with suggested workflows. Builders of autonomous agents can use the benchmark to compare and improve their own systems.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 6/10) - Semantic-Agent is a new open-source framework that enables language model agents to construct, edit, and align domain ontologies. It gives builders a structured tool for automating knowledge graph creation and managing complex domain schemas with AI.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - TraceVista is a framework that compresses long AI agent execution histories into simplified hierarchical summaries for human inspection. It helps developers quickly review, debug, and audit complex agent reasoning trajectories and tool usage.
+
 ## 2026-12-31 09:32
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new foundation models – Gemini Titanium, Nano Banana 3, and Lyria 4 – in December 2026. These models offer higher performance or lower cost, giving developers new options for building chat, reasoning, or multimodal applications.
