@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 14:04
+
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version 0.181.0‑alpha.34, a fresh update to its code‑generation model with bug fixes and better handling of complex prompts. Developers can upgrade their coding assistants to get more accurate code suggestions.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - The authors released Semantic-Agent, an open‑source framework that lets large language models work on ontology tasks such as building and aligning knowledge graphs. It gives engineers a ready‑made way to add semantic reasoning to their AI applications.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 7/10) - TraceVista is a new tool that compresses an agent’s step‑by‑step log into a hierarchical summary, making it easier to understand complex agent behavior. Developers can use it to debug and improve long‑running AI agents.
+- **[Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560)** (arXiv cs.AI, 7/10) - The Summary‑Witness compression technique reduces long agent trajectories into a concise causal history while keeping action supervision intact. This helps lower the cost of fine‑tuning agents that generate very long logs.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini command‑line interface was updated to version 0.76.0‑nightly, adding tighter IDE trust synchronization and more robust sandbox execution. The changes make it safer to run Gemini‑powered tools from a terminal.
+
 ## 2026-12-31 13:32
 
 - **[2027 inflation comes early: Gemini Flash API prices double Jan 1](https://news.ycombinator.com/item?id=51130664)** (Hacker News, 9/10) - Google announced that the Gemini Flash API pricing will double starting January 1st. This major price adjustment requires developers using Gemini Flash in high-throughput applications to adjust cost estimates and architecture planning.
