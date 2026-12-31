@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 09:32
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new foundation models – Gemini Titanium, Nano Banana 3, and Lyria 4 – in December 2026. These models offer higher performance or lower cost, giving developers new options for building chat, reasoning, or multimodal applications.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets large language model agents create, edit, and align ontologies. Developers can plug it into existing pipelines to automate knowledge‑graph construction without writing custom LLM prompts.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 6/10) - Researchers released a benchmark and workflow showing how AI agents can autonomously run materials‑simulation pipelines. The paper includes code and prompts that developers can adapt to build their own scientific or engineering agents.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - The paper defines the "Machine Studying" task where an agent learns a new domain only from raw text before being tested open‑book. It provides a dataset and baseline agents, useful for anyone building systems that need to quickly adapt to unfamiliar topics.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google released a nightly update for the Gemini Command Line Interface (CLI) tool that hardens local subagent execution and fixes workspace trust settings. This improves security and error handling for developers running local AI coding agents.
+
 ## 2026-12-31 09:03
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models – Gemini Titanium, Nano Banana 3, and Lyria 4 – each targeting different performance and cost points. Developers can pick the model that best matches their application's speed, accuracy, and budget requirements.
