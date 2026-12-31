@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-31 08:03
+
+- **[0security](https://www.producthunt.com/products/0security)** (Product Hunt, 7/10) - 0security is an open-source platform that uses autonomous AI agents to scan code for security vulnerabilities and apply code fixes. It offers developers a practical tool for automating security auditing within software development pipelines.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - TraceVista is a framework that compresses long AI agent execution trajectories into structured, hierarchical summaries. It makes it significantly easier for engineers to debug complex agent tool calls, reasoning steps, and context histories.
+- **[Unsloth Creative Studio](https://www.producthunt.com/products/unsloth)** (Product Hunt, 6/10) - Unsloth released Creative Studio, a local interface for generating images, videos, and audio using open-weights models offline. It provides developers a lightweight environment to test multimodal generation on local hardware without API costs.
+- **[Firecrawl People Search](https://www.producthunt.com/products/extract-by-firecrawl)** (Product Hunt, 6/10) - Firecrawl launched People Search, enabling structured Web extraction of professional profiles directly within ChatGPT and Claude custom tools. It provides builders a practical example of augmenting Large Language Models with specialized live web data scraping.
+
 ## 2026-12-31 07:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new foundation models: Gemini Titanium, Nano Banana 3 and Lyria 4. These models promise higher quality outputs and lower latency, giving developers new options for building chat, coding and creative AI applications.
