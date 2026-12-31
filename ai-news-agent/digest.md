@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 11:31
+
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.181.0‑alpha.34, which includes bug fixes and modest accuracy improvements for code generation. Developers can upgrade to get more reliable suggestions when writing software with the Codex API.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 6/10) - Semantic-Agent is an open-source framework that uses LLM agents to automate ontology engineering tasks like editing, alignment, and knowledge graph construction. It is useful for software engineers building structured domain knowledge bases or retrieval-augmented generation pipelines.
+- **[QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software](https://arxiv.org/abs/2612.47351)** (arXiv cs.AI, 6/10) - QuRepair is a new tool that uses large language models to find and fix bugs in quantum‑program code across different quantum frameworks. Quantum developers can use it to speed up debugging without writing manual patches.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - TraceVista is a new visualization technique that compresses an agent’s step‑by‑step reasoning into a hierarchical summary. It makes it easier for engineers to review and guide complex language‑agent workflows.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini CLI was updated to v0.76.0‑nightly, adding better handling of IDE trust settings and more robust sandbox execution. The changes help engineers integrate Gemini models into local development tools safely.
+
 ## 2026-12-31 11:03
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 10/10) - Google announced three new AI models: Gemini Titanium, a large multimodal model; Nano Banana 3, a lightweight model designed for fast inference on edge devices; and Lyria 4, a model tuned for creative generation. These models give developers more choices for building applications that need high capability, low latency, or creative output, and they are all available through Google’s AI API.
