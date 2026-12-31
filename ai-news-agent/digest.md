@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 16:32
+
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.181.0‑alpha.34, an update to their code‑generation model with bug‑fixes and performance tweaks. The newer version can generate more reliable code snippets for developers integrating AI‑assisted coding tools.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 6/10) - Researchers released Semantic-Agent, an open-source framework using LLM agents to perform ontology engineering, editing, and alignment. This gives engineers useful tooling for automating knowledge graph creation and maintaining structured data for RAG (Retrieval-Augmented Generation) applications.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - TraceVista presents a method to compress an agent's step‑by‑step log into a hierarchical summary that preserves key reasoning and actions. Builders of complex AI agents can use it to more easily review and debug long‑running tasks.
+- **[Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560)** (arXiv cs.AI, 6/10) - The authors propose Summary‑Witness, a compression algorithm that keeps important supervision signals while shortening long agent trajectories for fine‑tuning. This reduces the cost of training agents that need to learn from very long histories.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google's Gemini CLI was updated to v0.76.0‑nightly, adding fixes for IDE trust handling and more robust sandbox execution. The command‑line tool lets developers experiment with Gemini models locally, making it easier to prototype AI‑driven features.
+
 ## 2026-12-31 16:03
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google unveiled four new models: Gemini Titanium for high‑capacity language tasks, Nano Banana 3 optimized for edge devices, Frontier for advanced research, and Lyria 4 for creative generation. These models give developers fresh options with updated APIs, allowing better performance on servers or lower compute on devices.
