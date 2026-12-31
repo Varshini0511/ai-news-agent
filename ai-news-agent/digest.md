@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-31 16:03
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google unveiled four new models: Gemini Titanium for high‑capacity language tasks, Nano Banana 3 optimized for edge devices, Frontier for advanced research, and Lyria 4 for creative generation. These models give developers fresh options with updated APIs, allowing better performance on servers or lower compute on devices.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets large language models build, edit, and align ontologies through reusable agent actions. It helps developers create knowledge‑graph‑driven applications quickly, without writing low‑level prompts or custom code.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.181.0‑alpha.34, a small update that adds bug fixes and minor performance tweaks to the code‑generation model. Users of Codex can benefit from a more stable tool when building code‑assist features.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 6/10) - A new benchmark demonstrates how AI agents can autonomously run materials‑simulation pipelines, from planning experiments to interpreting results. Builders can use the benchmark to evaluate their own agent frameworks or adopt the workflow patterns for scientific and engineering automation.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - The paper defines “Machine Studying,” where an AI agent learns a new domain solely from raw text before answering open‑book questions. This provides a clear test for measuring how well agents can acquire knowledge without hand‑crafted prompts, useful for improving learning capabilities.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini CLI was updated to version 0.76.0‑nightly with fixes for workspace trust handling and more robust sandbox execution. The changes make it safer and smoother for developers who script interactions with Gemini models.
+
 ## 2026-12-31 15:33
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced several new AI models in December 2026, including Gemini Titanium, Nano Banana 3, Lyria 4 and a Frontier series. These fresh models give developers new options for high‑performance language and multimodal tasks.
