@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 14:31
+
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - Researchers released a paper that shows AI agents can independently run materials‑science simulations and outlines the benchmarks needed to measure that ability. This gives developers a concrete reference for building and testing scientific‑oriented agents, showing what capabilities and evaluation methods are required.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 7/10) - The authors introduced “Machine Studying,” a task where an AI agent learns a new field from only raw text and then answers open‑book questions, and they report that larger compute improves performance. This suggests a practical training recipe for builders who need agents that can quickly acquire and apply new knowledge without extensive fine‑tuning.
+- **[Executable guideline graphs improve large language model decision making in acute myeloid leukaemia](https://arxiv.org/abs/2612.47207)** (arXiv cs.AI, 6/10) - A new study shows that attaching executable clinical‑guideline graphs to large language model prompts improves the models’ treatment recommendations for acute myeloid leukaemia. The approach demonstrates how structured decision‑trees can be combined with LLMs to produce more reliable, rule‑based advice in any domain.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google released a nightly update for the Gemini Command Line Interface (CLI) tool featuring improved local subagent execution and workspace sandbox trust checks. This helps developers building with Gemini CLI safely run and debug multi-agent coding workflows locally.
+- **[Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨](https://tldr.tech/ai/2026-12-31)** (TLDR AI, 6/10) - The latest TLDR AI newsletter covers headlines including the Grok 5 beta release, Qwen-Image-3.5, and Anthropic's security priorities. It gives AI engineers a quick aggregate summary of major model updates and news across top AI providers.
+
 ## 2026-12-31 14:04
 
 - **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version 0.181.0‑alpha.34, a fresh update to its code‑generation model with bug fixes and better handling of complex prompts. Developers can upgrade their coding assistants to get more accurate code suggestions.
