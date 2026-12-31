@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-31 13:32
+
+- **[2027 inflation comes early: Gemini Flash API prices double Jan 1](https://news.ycombinator.com/item?id=51130664)** (Hacker News, 9/10) - Google announced that the Gemini Flash API pricing will double starting January 1st. This major price adjustment requires developers using Gemini Flash in high-throughput applications to adjust cost estimates and architecture planning.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version 0.181.0‑alpha.34, which includes stability fixes and a few new language‑generation options. Users of Codex get a more reliable code‑completion tool for building AI‑assisted development environments.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 7/10) - TraceVista proposes a hierarchical compression method that turns long agent execution logs into concise, visual summaries. Developers can more quickly understand and debug complex multi‑step agents.
+- **[Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560)** (arXiv cs.AI, 7/10) - Summary–Witness compression removes redundant parts of long agent histories while keeping the key actions needed for supervised fine‑tuning. This reduces the data size and cost when training or updating large agents.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 7/10) - Google’s Gemini CLI was updated to version v0.76.0‑nightly, adding workspace‑trust synchronization and stricter sandbox handling. The changes make it safer and easier for developers to run Gemini commands locally.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 6/10) - Researchers released Semantic-Agent, an open-source framework designed to automate ontology engineering tasks like knowledge graph editing and alignment. It provides software engineers with tailored agentic tools for building and managing structured semantic databases.
+
 ## 2026-12-31 13:03
 
 - **[Executable guideline graphs improve large language model decision making in acute myeloid leukaemia](https://arxiv.org/abs/2612.47207)** (arXiv cs.AI, 6/10) - This study demonstrates that converting complex procedures into executable structured graphs improves Large Language Model (LLM) decision accuracy. Engineers building autonomous agents can use this workflow-graph pattern to enforce strict domain logic reliably.
