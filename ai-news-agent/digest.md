@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-31 03:01
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced new models called Gemini Titanium, Nano Banana 3, and Lyria 4 in December 2026. These models give developers more powerful and efficient options for generation, vision, and code tasks, so you can build faster‑running apps with better quality output.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2, an open‑source agentic AI system for operations‑research modeling, now adds solution‑validation and retrieval‑augmented generation for intermediate steps. This lets developers automatically check and improve the correctness of generated mathematical solutions.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - A new arXiv paper studies how to route requests to thousands of sub‑agents (tools or skills) without hurting latency or cost. Knowing the scaling limits helps you design multi‑agent systems that stay responsive when you add many specialized tools.
+- **[The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)** (arXiv cs.AI, 6/10) - Researchers released a study on how to evaluate large‑language‑model (LLM) judges that grade the actions of enterprise agents. The findings let you pick or train more reliable judging models, improving safety and compliance checks in your own agents.
+
 ## 2026-12-31 02:53
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced three new AI models – Gemini Titanium, Nano Banana 3 and Lyria 4 – in its December 2026 update. These models can be accessed through Google’s Vertex AI service, giving developers newer, more capable options for chat, coding or vision tasks.
