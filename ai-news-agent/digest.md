@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 02:53
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced three new AI models – Gemini Titanium, Nano Banana 3 and Lyria 4 – in its December 2026 update. These models can be accessed through Google’s Vertex AI service, giving developers newer, more capable options for chat, coding or vision tasks.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source agent framework that adds automatic solution checking and retrieval‑augmented generation for intermediate steps in operations‑research problems. It gives developers a ready‑made stack for building reliable, data‑driven planning agents.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers measured how many sub‑agents a large language model can route to before speed or cost becomes a problem, and they suggest a new routing architecture. This helps engineers design scalable multi‑agent systems that stay responsive and cheap.
+- **[Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468)** (arXiv cs.AI, 6/10) - The paper proposes a neural network that can learn a decision‑making method from a few user answers, without fixing the method in advance. Builders of AI‑assisted decision tools can use this idea to let users shape the criteria the system follows.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini command‑line tool got a nightly build (v0.76.0) that tightens trust handling for IDE extensions and improves error messages for sub‑agents. This makes the tool safer and easier to use for developers building Gemini‑based plugins.
+
 ## 2026-12-31 02:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 7/10) - Google announced three new AI models – Gemini Titanium, Nano Banana 3, and Lyria 4 – in a December 2026 blog post. These models are available through Google’s Vertex AI platform, giving engineers more options for high‑performance language and vision tasks.
