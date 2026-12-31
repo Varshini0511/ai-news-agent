@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-31 19:01
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models: Gemini Titanium, Nano Banana 3, and Lyria 4. These models promise higher speed, lower cost, or specialized reasoning, so developers can pick a version that fits their performance or budget needs.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - Semantic‑Agent is an open‑source framework that lets large language models edit and align ontologies (structured knowledge graphs). It gives developers a ready‑made tool for building knowledge‑aware assistants or data‑curation bots.
+- **[Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)** (Hacker News, 6/10) - A developer released Raxis, a re‑implementation of PyTorch’s core written to be easier to read. It can help engineers who want to debug or extend PyTorch without diving into the original C++ codebase.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - The “Machine Studying” paper describes how an AI agent can learn a new domain only from raw text before being tested on open‑book questions. Builders can use the ideas to create agents that adapt to unfamiliar data without hand‑crafted prompts.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - TraceVista compresses long agent execution logs into hierarchical summaries that preserve the key reasoning steps. Builders of complex AI agents can use it to debug and audit agent behavior more efficiently.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI v0.76.0‑nightly adds fixes for IDE trust synchronization and hardens local sub‑agent execution. Developers who use the Gemini command‑line tool will see more stable runs and clearer error messages.
+
 ## 2026-12-31 18:31
 
 - **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 9/10) - Google announced three new foundation models: Gemini Titanium, a high‑capacity chat model; Nano Banana 3, a lightweight model optimized for on‑device use; and Lyria 4, a multimodal model for creative image‑text generation. These models give developers fresh options for building chat assistants, mobile AI features, and generative media without needing to fine‑tune massive existing models.
