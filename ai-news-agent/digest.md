@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 17:59
+
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - Software teams can adopt this framework to automate knowledge‑graph maintenance or to build domain‑specific assistants without writing low‑level code.
+- **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 6/10) - Google posted a visual roundup of 60 product, hardware, and AI announcements made in 2026. It gives engineers a quick reference to new services and models they might want to explore.
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 6/10) - Google’s December 2026 AI news page highlights new models such as Gemini Titanium, Nano Banana 3, and Lyria 4. Knowing which models are now available helps developers decide which one fits their app’s speed and cost needs.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 6/10) - The work provides concrete prompts and evaluation metrics that can be reused to build agents that manage complex simulation software.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - TraceVista proposes a way to compress an agent’s step‑by‑step log into a hierarchical representation that is easier for humans to read. This helps engineers debug or audit complex AI agents by turning long execution traces into concise, understandable summaries.
+
 ## 2026-12-31 17:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 10/10) - Google announced three new large language models—Gemini Titanium, Nano Banana 3, and Lyria 4. They deliver higher accuracy, faster response times, and new multimodal abilities, giving developers immediate access to state‑of‑the‑art generation and reasoning tools.
