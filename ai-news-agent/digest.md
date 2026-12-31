@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2026-12-31 04:31
+
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source agentic AI system that adds executable solution validation and retrieval‑augmented generation for operations‑research models. Developers can adopt it to build trustworthy, data‑driven agents with ready‑made code.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - The paper measures how many sub‑agents (tools or skills) an LLM can route to, reporting accuracy, latency, and cost at production scale. It gives practical guidelines for scaling tool‑calling in multi‑agent applications.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 7/10) - Google’s Gemini CLI was updated to version 0.76.0-nightly, adding better IDE trust handling and stronger sandbox security. The fixes make it safer and smoother to run Gemini models from the command line in development environments.
+- **[Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468)** (arXiv cs.AI, 6/10) - Researchers propose a method that learns a multi‑criteria decision model directly from a few user answers, using a prior‑data fitted neural network. Builders can use this to let AI systems adapt to individual preferences without hard‑coding the decision logic.
+
 ## 2026-12-31 04:02
 
 - **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 8/10) - The study measures how many sub‑agents an LLM can efficiently select when using function‑calling versus a separate routing service, reporting trade‑offs in speed and cost. Knowing these limits helps engineers design multi‑agent applications that stay fast and cheap at scale.
