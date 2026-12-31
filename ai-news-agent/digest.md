@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-31 09:03
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models – Gemini Titanium, Nano Banana 3, and Lyria 4 – each targeting different performance and cost points. Developers can pick the model that best matches their application's speed, accuracy, and budget requirements.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 8/10) - OpenAI released Codex version 0.181.0‑alpha.34, which includes performance tweaks and bug fixes for code generation. Developers can upgrade to get more reliable autocomplete and code‑completion in their editors.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - A new benchmark evaluates how AI agents can run end‑to‑end materials‑simulation workflows without human help. Builders can use this benchmark to measure and improve their own agents for scientific automation tasks.
+- **[Executable guideline graphs improve large language model decision making in acute myeloid leukaemia](https://arxiv.org/abs/2612.47207)** (arXiv cs.AI, 6/10) - Researchers showed that attaching executable clinical guidelines to a large language model makes its leukemia treatment suggestions more accurate. The technique shows how to embed structured decision rules into any LLM for safer, domain‑specific assistants.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - The paper defines "Machine Studying", where an AI agent learns a new domain only from raw text before being tested open‑book. This creates a new way to evaluate and train agents that need to pick up knowledge quickly for new tasks.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI 0.76.0‑nightly adds fixes for IDE trust synchronization and improves sandbox execution feedback. The updates help developers integrate Gemini tools into their development environments more safely.
+
 ## 2026-12-31 08:03
 
 - **[0security](https://www.producthunt.com/products/0security)** (Product Hunt, 7/10) - 0security is an open-source platform that uses autonomous AI agents to scan code for security vulnerabilities and apply code fixes. It offers developers a practical tool for automating security auditing within software development pipelines.
