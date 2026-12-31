@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-31 13:03
+
+- **[Executable guideline graphs improve large language model decision making in acute myeloid leukaemia](https://arxiv.org/abs/2612.47207)** (arXiv cs.AI, 6/10) - This study demonstrates that converting complex procedures into executable structured graphs improves Large Language Model (LLM) decision accuracy. Engineers building autonomous agents can use this workflow-graph pattern to enforce strict domain logic reliably.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - This research introduces a framework where AI agents synthesize raw context corpora into structured memory before executing open-book tasks. It provides useful strategies for improving Retrieval-Augmented Generation (RAG) pipelines prior to agent execution.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - TraceVista is a framework that compresses long AI agent execution logs into hierarchical, human-readable visual trajectories. It helps developers inspect, debug, and audit complex multi-step agent tool calls and reasoning paths.
+
 ## 2026-12-31 12:32
 
 - **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - A paper introduces "Machine Studying," a paradigm where an AI agent autonomously ingests a raw text corpus to prepare for open-book tasks in a new domain. This offers developers a novel strategy for building agents that pre-process context before running retrieval-augmented generation (RAG) pipelines.
