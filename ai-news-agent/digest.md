@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2026-12-31 17:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 10/10) - Google announced three new large language models—Gemini Titanium, Nano Banana 3, and Lyria 4. They deliver higher accuracy, faster response times, and new multimodal abilities, giving developers immediate access to state‑of‑the‑art generation and reasoning tools.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets LLM‑based agents build, edit, and align ontologies through a graph‑based interface. Builders can automate knowledge‑base creation and keep AI‑driven data pipelines consistent without hand‑coding schemas.
+- **[Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)** (Hacker News, 7/10) - Raxis is a Rust re‑implementation of PyTorch’s core that makes the tensor engine’s internals readable and extensible. Developers can explore low‑level operations, prototype custom kernels, or learn how the popular deep‑learning library works under the hood.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 7/10) - OpenAI released Codex version 0.181.0‑alpha.34, adding bug fixes and better handling of multi‑file projects. Developers can upgrade to get a more stable code‑completion assistant for their IDEs.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 6/10) - The paper shows how AI agents can autonomously run materials‑simulation workflows, choosing tools, submitting jobs, and interpreting results without human intervention. The workflow‑orchestration pattern is reusable for building generic research or engineering agents.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - “Machine Studying” defines a benchmark where an agent learns a new domain only from raw documents and is later tested open‑book. It provides a concrete testbed for developers who want agents that quickly acquire domain knowledge from text.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini CLI was updated to version v0.76.0‑nightly with fixes for IDE trust synchronization and more robust sandbox execution. The command‑line tool makes it easier for programmers to run Gemini models locally and integrate them into scripts.
+
 ## 2026-12-31 17:01
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models in December 2026: Gemini Titanium, Nano Banana 3, and Lyria 4. These models bring higher performance or specialized capabilities that developers can start calling via Google’s AI APIs.
