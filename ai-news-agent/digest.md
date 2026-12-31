@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2026-12-31 12:32
+
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - A paper introduces "Machine Studying," a paradigm where an AI agent autonomously ingests a raw text corpus to prepare for open-book tasks in a new domain. This offers developers a novel strategy for building agents that pre-process context before running retrieval-augmented generation (RAG) pipelines.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - Researchers introduced TraceVista, a system that compresses long execution logs and tool call histories from AI agents into hierarchical summaries. It helps developers debug, visualize, and monitor complex multi-step agent trajectories more efficiently.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google released a nightly update for the Gemini Command Line Interface (CLI), improving local subagent execution reliability, error feedback, and workspace folder trust handling. It provides a more stable development experience when executing local code generation and subagent tasks.
+
 ## 2026-12-31 12:02
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google’s December 2026 AI blog announced three new models: Gemini Titanium, Nano Banana 3, and Lyria 4. These are major releases that developers can use via Google Cloud for faster, higher‑quality language and vision tasks.
