@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-31 07:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new foundation models: Gemini Titanium, Nano Banana 3 and Lyria 4. These models promise higher quality outputs and lower latency, giving developers new options for building chat, coding and creative AI applications.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 8/10) - OpenAI released version 0.181.0‑alpha.34 of Codex, its code‑generation model, which adds support for newer programming languages and improves the handling of long code snippets. Developers can integrate the updated model to get more accurate suggestions in IDE extensions.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - The team released Semantic‑Agent, an open‑source framework that lets large language model agents create, edit and align ontologies. Builders can use it to add structured knowledge‑management capabilities to AI applications without writing low‑level code.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 7/10) - The authors released TraceVista, a tool that compresses the step‑by‑step logs of language agents into hierarchical summaries, making it easier to see what the agent did and why. This helps developers who need to debug or audit complex agent workflows.
+- **[Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560)** (arXiv cs.AI, 7/10) - A new compression method called Summary‑Witness reduces long agent histories while keeping the parts that matter for supervised fine‑tuning, lowering the cost of training on large trajectories. Teams building agentic systems can keep training efficient even as tasks become longer.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 7/10) - Google’s Gemini command‑line interface was updated to v0.76.0‑nightly, fixing trust‑related bugs and making local sub‑agent execution more reliable. The CLI lets engineers run Gemini models locally or in scripts, simplifying experimentation with the latest model features.
+
 ## 2026-12-31 07:02
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models—Gemini Titanium, Nano Banana 3, and Lyria 4—in its December 2026 blog post. Developers can access the larger or specialized capabilities of these models through Google’s AI APIs.
