@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 01:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models: Gemini Titanium for high‑performance tasks, Nano Banana 3 for fast on‑device use, and Lyria 4 for creative generation. Developers can now choose a model that fits their speed, size, and creativity needs without building their own infrastructure.
+- **[ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)** (arXiv cs.AI, 8/10) - ORPilot 0.2 is an open‑source system that adds solution validation and retrieval‑augmented generation (RAG) to a previous operations‑research agent framework. It gives builders a ready‑made way to check that generated solutions are correct before they are used in production.
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers measured how many sub‑agents (tools or skills) a large language model can route to before latency and cost become problems, and they propose a more efficient routing design. The findings help engineers build larger, faster multi‑agent assistants without blowing up their cloud bills.
+- **[Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468)** (arXiv cs.AI, 6/10) - A new arXiv paper shows how to learn the weighting method for multi‑criteria decisions directly from a few user answers, instead of fixing the method beforehand. This lets developers embed adaptable decision logic in apps that need to balance several objectives, like cost versus performance.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini command‑line interface was released as v0.76.0‑nightly, fixing IDE trust handling, sub‑agent execution safety, and sandbox folder permissions. The updates make the CLI more reliable for developers integrating Gemini models into their workflows.
+
 ## 2026-12-31 01:01
 
 - **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 8/10) - Google published a visual recap of its 60 biggest product, hardware, and AI launches in 2026. It gives engineers a quick look at new services and models they might want to try on Google Cloud.
