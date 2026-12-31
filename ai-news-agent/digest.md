@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 02:02
+
+- **[How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)** (arXiv cs.AI, 7/10) - Researchers published a practical study evaluating how increasing the number of sub-agents impacts LLM routing accuracy, latency, and API costs. This helps developers design efficient routing layers for large-scale multi-agent systems.
+- **[RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data](https://arxiv.org/abs/2612.45692)** (arXiv cs.AI, 7/10) - RelShield presents an automatic way to add safety checks for agents that read or write relational databases, letting agents act freely while still obeying data constraints. Builders can use it to avoid writing custom guard code for each new agent.
+- **[Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents](https://arxiv.org/abs/2612.45789)** (arXiv cs.AI, 7/10) - The study introduces a testing method that checks whether an agent correctly handles outdated information handed over from another agent. It helps developers catch subtle bugs when agents share state.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 6/10) - OpenAI released version 0.181.0‑alpha.34 of Codex, its code‑generation API, with minor bug fixes and stability improvements. The update makes automated code suggestions more reliable for integration into development tools.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini command‑line tool was updated to version v0.76.0‑nightly, fixing trust handling and hardening sandbox execution. The fixes make the tool safer to run locally and improve the developer experience.
+
 ## 2026-12-31 01:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models: Gemini Titanium for high‑performance tasks, Nano Banana 3 for fast on‑device use, and Lyria 4 for creative generation. Developers can now choose a model that fits their speed, size, and creativity needs without building their own infrastructure.
