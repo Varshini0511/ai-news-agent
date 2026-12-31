@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2026-12-31 07:02
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models—Gemini Titanium, Nano Banana 3, and Lyria 4—in its December 2026 blog post. Developers can access the larger or specialized capabilities of these models through Google’s AI APIs.
+- **[[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open](https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/)** (Latent Space, 8/10) - Alibaba launched Qwen Image 3.5, an image‑generation model, and Qwen Audio 4, a text‑to‑speech model. Both are offered as paid APIs on Alibaba’s cloud platform, though they are no longer open‑source.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 6/10) - Researchers published a paper showing how autonomous AI agents can run materials‑science simulations without human input. The approach and benchmarks can help developers design similar self‑acting agents for other tasks.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - A new benchmark called “Machine Studying” asks an AI to learn a new domain only from raw text and then answer open‑book questions. It provides a way for developers to evaluate how well their agents can acquire knowledge autonomously.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 6/10) - TraceVista is a visualization framework that compresses long, multi-step agent execution traces into structured visual hierarchies. It simplifies debugging for developers by making complex tool calls and reasoning chains easier to review and audit.
+
 ## 2026-12-31 06:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google released three new AI models: Gemini Titanium for heavyweight reasoning, Nano Banana 3 as a tiny on‑device model, and Lyria 4 for creative generation. Developers can choose the model that matches their workload and access them through Google Cloud’s Vertex AI service.
