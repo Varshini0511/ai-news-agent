@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2026-12-31 18:04
+
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets large language models work with ontologies, providing tools to create, edit, and align knowledge graphs automatically. It gives developers a ready‑made way to add structured domain knowledge to their AI agents without hand‑crafting prompts.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - A new benchmark suite demonstrates how AI agents can autonomously run materials‑simulation workflows, from setting up calculations to interpreting results. Builders can use it as a reference for designing end‑to‑end scientific agents and measuring their performance.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 7/10) - TraceVista offers a way to compress the long, detailed logs of autonomous agents into a hierarchical summary that is easier for humans to read. This helps developers who need to audit or guide complex agents without wading through raw step‑by‑step output.
+- **[Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis)** (Hacker News, 6/10) - Raxis is a community project that rewrites PyTorch's core components in plain Python so you can read and modify the inner workings of the library. It helps developers who need to debug, experiment with, or extend automatic‑differentiation without diving into C++ code.
+- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)** (OpenAI Codex releases, 6/10) - OpenAI released version 0.181.0‑alpha.34 of the Codex code‑generation model, adding minor bug fixes and stability improvements. Codex users get a slightly more reliable tool for generating code snippets in any language.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini CLI was updated to version 0.76.0‑nightly, fixing IDE trust handling and improving local sub‑agent execution feedback. The changes make the command‑line interface more reliable for developers testing Gemini models locally.
+
 ## 2026-12-31 17:59
 
 - **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - Software teams can adopt this framework to automate knowledge‑graph maintenance or to build domain‑specific assistants without writing low‑level code.
