@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2027-01-01 20:31
+
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a benchmark that runs AI agents against modern web pages that change dynamically and use asynchronous requests. It provides a realistic testbed for measuring how well your browser‑based agent handles real‑world sites.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a technique that caches parts of a small language model’s output layer to reuse work across turns. This reduces memory moves and speeds up inference on edge devices, which helps developers who need fast, low‑cost models on phones or IoT hardware.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer describes a compilation strategy that aggressively reduces the size of tool‑using language‑model agents while conservatively preserving safety checks for edge deployment. Developers looking to run autonomous agents on constrained hardware can follow the paper’s guidelines to shrink models without sacrificing important safeguards.
+
 ## 2027-01-01 20:14
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 8/10) - SLMCoach adds a caching layer that re‑uses parts of a small language model’s output across conversation turns, reducing memory traffic and speeding inference on edge devices. This lets developers run private, low‑latency models locally with far less RAM.
