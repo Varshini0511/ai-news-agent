@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 01:01
+
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source toolkit that lets large‑language‑model agents create, edit, and align ontologies (formal knowledge structures). Builders can use it to give agents a shared vocabulary, making multi‑agent systems coordinate more reliably.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - Researchers show AI agents can run materials‑simulation workflows, handling everything from setting up calculations to analysing results. This proves agents can automate complex scientific pipelines, giving builders a model for end‑to‑end automation in other domains.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 7/10) - TraceVista was released as a tool that compresses and visualises the step‑by‑step reasoning of autonomous agents using a hierarchical representation. It lets developers quickly see where an agent’s plan succeeded or went off track, speeding up debugging and refinement.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI version 0.76.0-nightly was published, fixing IDE trust synchronization, hardening sub‑agent execution, and improving sandbox folder‑trust handling. The fixes make the command‑line interface more reliable for developers integrating Gemini models into their pipelines.
+
 ## 2027-01-01 00:31
 
 - **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - The open‑source Semantic‑Agent framework lets developers use large language models to create, edit, and align ontologies (structured knowledge bases). It provides ready‑to‑run code for building knowledge‑driven AI agents.
