@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2027-01-01 11:33
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - SLMCoach introduces a caching technique that reuses model output layers across turns in multi-turn chat interactions. It reduces memory bandwidth usage and speeds up local small language model (SLM) inference on mobile and edge devices.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 6/10) - Assayer is an optimization framework designed to compress tool-using AI agents for low-power edge hardware. It helps developers safely run function-calling models on resource-constrained devices without triggering unrequested tool actions.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 6/10) - Researchers introduced AlignKG, an ontology-guided framework that uses LLMs (Large Language Models) to construct unified knowledge graphs across different domain vocabularies. This is useful for developers building GraphRAG (Retrieval-Augmented Generation) systems that need to map technical concepts across distinct data sources.
+
 ## 2027-01-01 11:02
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 8/10) - The paper "SLMCoach" introduces a caching technique that lets small language models reuse parts of previous computations, cutting memory use and latency. This makes it cheaper and faster to run private AI models on phones or edge devices.
