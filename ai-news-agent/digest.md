@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-01 13:04
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced three new models—Gemini Titanium, Nano Banana 3, and Lyria 4—in its December 2026 update. The models provide higher performance or specialized features that developers can use to improve the quality and speed of their AI applications.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a method that caches parts of a small language model’s computation across conversation turns to reduce memory use and speed up inference. This lets engineers run private or low‑latency models on edge devices with less hardware.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - The AlignKG framework uses an ontology to guide LLMs in building knowledge graphs from text, linking research terminology to industry vocabularies. Builders can use it to automate the creation of structured data that connects disparate sources.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 7/10) - FullStackArena is a new benchmark that evaluates browser agents in dynamic, time‑varying web environments rather than static pages. It gives developers a realistic test suite to measure how well their agents handle modern web apps.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI released nightly version 0.76.0‑nightly.20270101, adding the latest bug fixes and performance tweaks. Developers using the Gemini command‑line can now sync IDE trust settings earlier, improving security when evaluating code.
+
 ## 2027-01-01 12:32
 
 - **[T3 Code Nightly 0.1.19-nightly.20270101.7124 (890b3d083543)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20270101.7124)** (T3 Code releases, 8/10) - T3 Code nightly 0.1.19 adds cross‑project delegation, allowing one agent to hand off tasks to another project while staying linked to the original thread. This feature helps complex workflows stay organized and reduces code duplication.
