@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2027-01-01 03:53
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new foundation models: Gemini Titanium for high‑performance reasoning, Nano Banana 3 for low‑cost edge inference, and Lyria 4 for creative generation. These models give developers more choices for speed, cost, and capability when building AI features on Google Cloud.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - Semantic‑Agent is an open‑source framework that lets large language models create, edit, and align ontologies (formal knowledge maps) through natural‑language prompts. It gives developers a ready‑made way to build knowledge‑rich AI assistants without writing low‑level code.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 7/10) - Gemini CLI v0.76.0‑nightly adds fixes for IDE trust synchronization, hardens local sub‑agent execution, and improves sandbox folder trust handling. These stability improvements make it safer to run Gemini tools locally during development.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 7/10) - The same Gemini CLI release notes include additional bug fixes and performance tweaks for the core and sandbox components. Updated CLI versions help developers avoid crashes when integrating Gemini models into pipelines.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 6/10) - The paper introduces an agent‑based workflow that lets AI systems design and run materials‑simulation experiments without human guidance. Builders can adapt the same workflow to automate any multi‑step scientific or engineering task in their own pipelines.
+- **[Machine Studying](https://arxiv.org/abs/2612.47254)** (arXiv cs.AI, 6/10) - ‘Machine Studying’ defines a benchmark where an AI agent must learn a new domain from raw text before answering questions about it. The benchmark helps developers test how well their agents can acquire knowledge on‑the‑fly, which is key for adaptable assistants.
+
 ## 2027-01-01 03:31
 
 - **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets large language models create, edit, and align ontologies through reusable components. Engineers can plug it into their pipelines to automate knowledge‑base construction and keep data schemas up to date.
