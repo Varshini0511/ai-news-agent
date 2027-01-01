@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-01 16:01
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - SLMCoach adds a caching layer that lets tiny language models reuse computation across conversation turns, reducing memory moves and speeding up inference on edge devices. Developers can now run responsive AI features locally on phones or IoT hardware without needing large cloud resources.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 7/10) - Google released Gemini CLI version 0.76.0‑nightly, adding the latest command‑line features for interacting with Gemini models. The update lets developers experiment with the newest model capabilities from their terminals.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - The authors introduce a compliance‑focused database that automatically logs AI agent actions, protects the logs from tampering, and supports deletion of personal data to meet EU AI Act, DORA and GDPR requirements. This gives builders a ready‑made way to add legally‑required audit trails to autonomous agents.
+- **[Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs](https://arxiv.org/abs/2612.49306)** (arXiv cs.AI, 6/10) - Researchers introduced a human‑in‑the‑loop process that uses multimodal large language models to create metadata schemas for tables, charts, maps, and dashboards in institutional documents. This approach can help developers automate the extraction of descriptive information from complex data visualizations.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - The Gemini CLI update includes fixes that sync IDE trust settings before evaluating workspace trust and harden local sub‑agent execution. These improvements make the tool more reliable and safer for developers.
+
 ## 2027-01-01 15:32
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - The paper introduces Assayer, a system that compiles large‑language‑model agents to run safely on edge devices. This helps developers deploy tool‑using agents on phones or IoT hardware without relying on cloud services.
