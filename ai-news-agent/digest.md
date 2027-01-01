@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 16:31
+
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a new benchmark that evaluates browser‑based AI agents in realistic, dynamically changing web pages. It gives developers a way to test how robust their agents are before deploying them to real users.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a method that caches parts of a small language model’s output so the model can reuse them across conversation turns, cutting memory use and data movement. This helps developers run low‑size models on phones or other edge devices with less latency and lower power consumption.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a compilation framework that aggressively optimizes tool‑using language model agents for edge devices while keeping a conservative release path to ensure safety. It lets developers pack sophisticated agent capabilities into tiny hardware without losing critical behavior guarantees.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini command‑line tool was updated to version v0.76.0‑nightly, adding fixes for IDE trust synchronization and more reliable sub‑agent execution. The improvements reduce friction when developers integrate Gemini models into their local workflows.
+
 ## 2027-01-01 16:01
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - SLMCoach adds a caching layer that lets tiny language models reuse computation across conversation turns, reducing memory moves and speeding up inference on edge devices. Developers can now run responsive AI features locally on phones or IoT hardware without needing large cloud resources.
