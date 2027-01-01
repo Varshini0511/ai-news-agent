@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 13:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google unveiled three new models—Gemini Titanium, Nano Banana 3, and Lyria 4—in a December 2026 blog post. The models give developers fresh options for high‑performance generation, vision‑language tasks, and low‑latency edge use cases.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper “SLMCoach” introduces a caching method that reuses language‑model head outputs across conversation turns, cutting memory use and data movement for small models. This lets engineers run private or real‑time LLMs on phones, IoT devices, or other edge hardware.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 7/10) - Researchers released an Agent‑Native Compliance Database that automatically logs agent actions, protects logs from tampering, and supports GDPR‑style data erasure. Builders of autonomous agents can plug this in to satisfy EU AI Act, DORA, and privacy regulations without writing custom audit code.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - The paper introduces Assayer, a method for compiling large‑language‑model agents so they can run on low‑power edge devices. This helps engineers build smarter on‑device assistants without relying on cloud calls.
+
 ## 2027-01-01 13:04
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - Google announced three new models—Gemini Titanium, Nano Banana 3, and Lyria 4—in its December 2026 update. The models provide higher performance or specialized features that developers can use to improve the quality and speed of their AI applications.
