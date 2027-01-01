@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-01 20:01
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers released a new caching technique called SLMCoach that lets small language models reuse parts of their computation across conversation turns. This cuts memory use and speeds up inference, making it easier to run models on phones or other edge devices.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - The paper describes Assayer, a system that compiles tool‑using language model agents for edge devices while preserving safety by limiting what the compiled code can do. It enables developers to deploy capable agents on low‑power hardware without sacrificing security.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - Researchers released AlignKG, a framework that uses large language models to automatically build knowledge graphs guided by an existing ontology. This helps developers combine data from different vocabularies, making it easier to feed consistent information into AI systems.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini CLI released nightly version 0.76.0 with updated command‑line tools for interacting with Gemini models. The new version streamlines scripting and automation of Gemini calls, which helps developers integrate the model into pipelines.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - The same Gemini CLI update adds fixes for IDE trust synchronization, hardens local sub‑agent execution, and improves sandbox folder‑trust handling. These stability improvements reduce errors when developers run Gemini locally or in secure environments.
+
 ## 2027-01-01 19:31
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that caches parts of a small language model’s output to reuse across turns. This cuts memory use and speeds up inference on edge devices, helping developers run private models locally.
