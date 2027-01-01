@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2027-01-01 23:31
+
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a compilation framework that aggressively optimizes tool‑using LLM agents for deployment on edge devices while conservatively preserving safety‑critical behavior. It lets developers bring sophisticated agent capabilities to low‑power hardware without extensive manual tuning.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - MCP (Model Context Protocol) servers version 2.11.0 added new packages for filesystem, memory, and sequential‑thinking back‑ends. This expands the toolbox for building agents that need persistent or step‑by‑step context.
+- **[T3 Code Nightly 0.1.19-nightly.20270101.7146 (afed833cbc84)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20270101.7146)** (T3 Code releases, 7/10) - T3 Code’s nightly 0.1.19 adds parallel execution for Claude, a language model, so a sub‑agent can run while Claude continues working, plus fast pull‑request watch notifications. This speeds up AI‑assisted coding pipelines.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - The paper introduces SLMCoach, a method that caches parts of a small language model’s output across turns to reduce memory and data movement during inference. This can make running private, low‑latency models on phones or other edge devices faster and cheaper.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 6/10) - FullStackArena is a benchmark that evaluates browser‑based agents in web pages that change state over time and use asynchronous requests. It gives developers a realistic way to test and compare their web‑automation bots.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini command‑line tool released a new nightly build (v0.76.0) that includes stability and security fixes. Developers using Gemini for code generation or chat will see fewer crashes and more reliable results.
+
 ## 2027-01-01 23:01
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers released SLMCoach, a method that caches the language‑model head across turns to cut memory use and data movement for small models. This lets developers run privacy‑focused LLMs on phones or micro‑controllers with lower latency.
