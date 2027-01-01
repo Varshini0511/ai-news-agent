@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-01 15:02
+
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 7/10) - FullStackArena is an open benchmark that evaluates browser‑based agents in fully dynamic, stateful web environments rather than static pages. Builders of web‑automation agents can use it to test how well their bots handle real‑world asynchronous interactions.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - Researchers introduced SLMCoach, a system that caches and reuses language model head computations across multi-turn chats in Small Language Models (SLMs). This optimization helps developers reduce memory usage and response latency when serving local AI agents on edge hardware.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 6/10) - Assayer is a compilation framework designed to safely shrink and optimize tool-using AI agents for low-power edge devices. It allows developers to compress agent prompts and models while preventing critical tool-execution errors.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google released Gemini CLI version 0.76.0‑nightly (2027‑01‑01), adding new commands and improving model interaction from the command line. Developers can now prototype Gemini model calls locally without writing full API code, speeding up experimentation.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - An earlier Gemini CLI nightly (2026‑12‑30) was updated with fixes for IDE trust synchronization, hardened sub‑agent execution, and sandbox folder trust handling. These stability and security patches make the tool safer for integrating Gemini into automated pipelines.
+
 ## 2027-01-01 14:32
 
 - **[Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)** (Hacker News, 6/10) - A privacy issue was discovered in Codex Desktop where raw Git diffs were transmitted to analytics servers even when telemetry was turned off. Developers using AI coding assistants should be aware of data telemetry risks when working on private codebases.
