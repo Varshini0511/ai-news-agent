@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2027-01-01 18:33
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 8/10) - The paper introduces SLMCoach, a method that lets small language models reuse cached parts of their computation across conversation turns, cutting memory use and data movement. This makes it cheaper and faster to run privacy‑preserving models on phones or other edge devices.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer proposes a compilation pipeline that aggressively reduces the size of tool‑using language‑model agents for edge devices while keeping safety checks conservative. Engineers can now ship capable AI assistants to low‑power hardware with predictable behavior.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 7/10) - Researchers present an “Agent‑Native Compliance Database” that automatically records what AI agents do, protects the logs from tampering, and can delete personal data on request. Builders of regulated AI systems can use it to meet EU AI Act, DORA, and GDPR requirements without writing their own audit layer.
+
 ## 2027-01-01 18:04
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer is a toolchain that aggressively compiles language‑model agents for edge devices while keeping a safe fallback version for testing before release. It lets developers ship tool‑using agents to low‑power hardware with confidence that they behave correctly.
