@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 17:03
+
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer describes a compilation pipeline that aggressively optimizes tool‑using LLM agents for edge devices while conservatively validating behavior before release. It provides a practical path for deploying autonomous agents on constrained hardware.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a caching method that reuses language‑model head computations across conversation turns, cutting memory use and latency for small models. This lets developers run chat‑style apps on phones or micro‑controllers without cloud calls.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - The authors released AlignKG, a framework that uses a language model to build knowledge graphs from text while following a given ontology. Builders can use it to quickly connect disparate vocabularies and create structured data for search or recommendation systems.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google released Gemini CLI version 0.76.0‑nightly, adding updated commands and bug fixes for the command‑line interface to the Gemini model suite. Developers can now interact with Gemini models more reliably from scripts and CI pipelines.
+
 ## 2027-01-01 16:31
 
 - **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a new benchmark that evaluates browser‑based AI agents in realistic, dynamically changing web pages. It gives developers a way to test how robust their agents are before deploying them to real users.
