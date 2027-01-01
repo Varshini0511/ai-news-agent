@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2027-01-01 17:31
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 8/10) - SLMCoach introduces a caching system that reuses language‑model head outputs across conversation turns, cutting memory use and data movement for small models on edge devices. This lets developers build chat‑style AI apps that run fast and cheaply on phones, routers, or other low‑power hardware.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer describes a compilation pipeline that aggressively trims tool‑using LLM agents for edge deployment while conservatively preserving core behavior. This enables developers to run sophisticated agents with external tool access on devices with tight memory and compute limits.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - A new benchmark called FullStackArena lets you test AI agents that interact with modern, dynamic web pages, including asynchronous calls and state changes. It gives developers a realistic way to measure how well their browser automation agents handle real‑world sites.
+
 ## 2027-01-01 17:03
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer describes a compilation pipeline that aggressively optimizes tool‑using LLM agents for edge devices while conservatively validating behavior before release. It provides a practical path for deploying autonomous agents on constrained hardware.
