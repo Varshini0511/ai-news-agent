@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-01 11:02
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 8/10) - The paper "SLMCoach" introduces a caching technique that lets small language models reuse parts of previous computations, cutting memory use and latency. This makes it cheaper and faster to run private AI models on phones or edge devices.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - The "Assayer" paper presents a way to compile tool‑using language model agents for edge devices while preserving safety by limiting risky actions. This approach can enable fast, on‑device AI assistants without sending data to the cloud.
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 7/10) - Google’s AI blog listed the newest models announced in December 2026, including Gemini Titanium, Nano Banana 3, and Lyria 4. Developers can start experimenting with these models once they are released on Google’s AI platform.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 7/10) - Researchers released an "Agent‑Native Compliance Database" that automatically records what AI agents do and can delete personal data on request. It helps companies meet EU AI Act, DORA, and GDPR requirements when deploying autonomous agents.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI nightly build v0.76.0 was released, adding updated command‑line access to Gemini models. Developers can quickly try the latest model features directly from their terminals.
+
 ## 2027-01-01 10:32
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google released three new models—Gemini Titanium, Nano Banana 3, and Lyria 4—in its December 2026 announcement. These models give developers fresh options that are tuned for higher performance, lower cost, or specific creative tasks.
