@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 19:31
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that caches parts of a small language model’s output to reuse across turns. This cuts memory use and speeds up inference on edge devices, helping developers run private models locally.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a compilation system that aggressively reduces the size of tool‑using language model agents for edge deployment while keeping behavior safe. Developers can ship compact, reliable agents to phones or IoT devices without heavy cloud calls.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 7/10) - FullStackArena is a new benchmark that tests browser‑based agents in dynamic, stateful web pages with asynchronous requests. Builders can use it to measure how well their agents handle real‑world web navigation and timing challenges.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI nightly v0.76.0 was released, adding updated command‑line features for interacting with Gemini AI models. The new version lets developers script model calls more reliably from terminals or CI pipelines.
+
 ## 2027-01-01 19:02
 
 - **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - The AlignKG framework uses large language models together with a domain ontology to automatically build knowledge graphs from text. Builders can reuse this pipeline to connect disparate vocabularies and create structured data for search or recommendation systems.
