@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2027-01-01 01:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 8/10) - In December 2026 Google revealed three new models: Gemini Titanium, a high‑capacity multimodal model; Nano Banana 3, a small fast model for edge use; and Lyria 4, a model focused on creative generation. These give engineers fresh options for building apps that need either top‑level quality, low latency, or strong creative output.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 7/10) - Semantic‑Agent is an open‑source Python framework that lets you attach large language models to ontology‑engineering tasks such as concept discovery, alignment and editing. It lets developers build LLM‑driven knowledge‑graph tools without writing low‑level prompting code.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 7/10) - TraceVista presents a way to compress and visualize the step‑by‑step reasoning of language agents using a hierarchical representation. It makes it easier for engineers to audit, debug, and improve complex agent workflows.
+- **[Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560)** (arXiv cs.AI, 7/10) - The paper introduces Summary‑Witness, a compression technique that keeps essential supervision signals while trimming long agent logs for fine‑tuning. This reduces the cost of training agents on lengthy tasks without losing important guidance.
+- **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 6/10) - Google published a visual roundup of its 60 biggest announcements for 2026, showing new products, hardware and AI launches. The page helps developers quickly see what new services and models might become available later this year.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI v0.76.0‑nightly adds fixes for IDE trust synchronization, hardens local sub‑agent execution, and improves sandbox folder‑trust handling. These changes make the command‑line tool more reliable for developers integrating Gemini models into their pipelines.
+
 ## 2027-01-01 01:01
 
 - **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source toolkit that lets large‑language‑model agents create, edit, and align ontologies (formal knowledge structures). Builders can use it to give agents a shared vocabulary, making multi‑agent systems coordinate more reliably.
