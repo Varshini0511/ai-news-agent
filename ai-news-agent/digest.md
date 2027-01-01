@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 00:31
+
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - The open‑source Semantic‑Agent framework lets developers use large language models to create, edit, and align ontologies (structured knowledge bases). It provides ready‑to‑run code for building knowledge‑driven AI agents.
+- **[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression](https://arxiv.org/abs/2612.47526)** (arXiv cs.AI, 7/10) - TraceVista was released as a tool that compresses and visualizes the step‑by‑step reasoning of AI agents into a hierarchical view. Engineers can use it to debug complex agents more quickly by seeing the high‑level flow instead of long raw logs.
+- **[Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression](https://arxiv.org/abs/2612.47560)** (arXiv cs.AI, 7/10) - The authors announced Summary‑Witness, a technique that shortens long agent interaction histories while keeping the important supervision signals for fine‑tuning. This reduces the cost of training or improving agents that operate over many steps.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI version 0.76.0‑nightly was released, fixing IDE trust synchronization, hardening local sub‑agent execution, and improving sandbox folder trust handling. Developers using the Gemini command‑line tools get a more stable and secure experience when running code locally.
+
 ## 2027-01-01 00:02
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced new AI models Gemini Titanium, Nano Banana 3, and Lyria 4 in its December 2026 update. These models provide larger context windows and faster inference, letting developers build more capable chatbots and code assistants.
