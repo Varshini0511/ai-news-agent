@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 22:01
+
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - The Assayer framework aggressively compiles tool‑using language‑model agents for edge deployment while conservatively releasing only behaviorally verified components. It enables developers to run sophisticated agents on devices with tight resource limits.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that caches the language‑model head across conversation turns to reduce memory and data movement during inference on small models. This lets developers run privacy‑preserving language models faster on edge devices with limited RAM.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 7/10) - FullStackArena is a new benchmark that evaluates browser agents in fully dynamic, stateful web environments, matching modern web‑app complexity. It gives developers a realistic testbed for measuring agent performance on real‑world sites.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - MCP server v2.11.0 releases updated packages, including a new filesystem server and memory server, expanding context handling for LLM‑driven apps. The enhancements let developers build richer, more modular AI agents.
+
 ## 2027-01-01 21:31
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper SLMCoach proposes a caching method that re‑uses parts of a language‑model’s hidden state across conversation turns, cutting memory use and speed‑up for small models. Builders of on‑device or low‑latency AI can run larger workloads with the same hardware.
