@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 14:32
+
+- **[Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)** (Hacker News, 6/10) - A privacy issue was discovered in Codex Desktop where raw Git diffs were transmitted to analytics servers even when telemetry was turned off. Developers using AI coding assistants should be aware of data telemetry risks when working on private codebases.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - Researchers introduced SLMCoach, a technique that caches and reuses model projection heads across multi-turn user conversations. This optimization helps developers run Small Language Models (SLMs) locally on edge devices with reduced latency and memory overhead.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - This paper proposes a specialized compliance database architecture for recording, auditing, and deleting actions performed by autonomous AI agents. It offers software engineers building production agents a blueprint to satisfy regulatory requirements like GDPR and the EU AI Act.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 6/10) - Assayer is a framework designed to deploy tool-calling LLM agents on low-power edge devices using aggressive model compilation and conservative execution rules. This is useful for engineers building local function-calling agents on constrained hardware without risking accidental or malformed tool execution.
+
 ## 2027-01-01 14:03
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - A new technique called SLMCoach lets small language models reuse parts of their internal calculations across conversation turns, cutting memory use and speeding up inference. This helps developers run privacy‑focused models on phones or edge devices without needing large servers.
