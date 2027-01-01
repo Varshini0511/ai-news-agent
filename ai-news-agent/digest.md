@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2027-01-01 19:02
+
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - The AlignKG framework uses large language models together with a domain ontology to automatically build knowledge graphs from text. Builders can reuse this pipeline to connect disparate vocabularies and create structured data for search or recommendation systems.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 7/10) - FullStackArena is a benchmark that evaluates browser‑based agents in fully dynamic, stateful web pages rather than static sites. It gives developers a realistic testbed for building agents that must handle real‑world web interactions.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - Researchers introduced SLMCoach, a technique that speeds up Small Language Model (SLM) inference on edge devices by caching output layer calculations across chat turns. This helps developers reduce latency and memory overhead when running local conversational models on user hardware.
+
 ## 2027-01-01 18:33
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 8/10) - The paper introduces SLMCoach, a method that lets small language models reuse cached parts of their computation across conversation turns, cutting memory use and data movement. This makes it cheaper and faster to run privacy‑preserving models on phones or other edge devices.
