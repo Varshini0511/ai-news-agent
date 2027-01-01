@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-01 21:31
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper SLMCoach proposes a caching method that re‑uses parts of a language‑model’s hidden state across conversation turns, cutting memory use and speed‑up for small models. Builders of on‑device or low‑latency AI can run larger workloads with the same hardware.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 7/10) - Researchers introduced a compliance database that automatically records what AI agents do, protects the logs from tampering, and can delete personal data on request to meet EU AI Act, DORA and GDPR rules. This gives developers a ready‑made way to stay legal when deploying agents in regulated environments.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - MCP servers version 2.11.0 adds new packages for file‑system access, in‑memory storage, and sequential thinking for language model agents. The additions let developers build richer, stateful agents without writing low‑level code.
+- **[Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)** (Hacker News, 6/10) - A 18‑kilobyte C program can detect spoken words without using any machine‑learning library. This ultra‑lightweight solution is handy for edge devices that cannot run full‑scale AI models.
+- **[Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs](https://arxiv.org/abs/2612.49306)** (arXiv cs.AI, 6/10) - Researchers describe a method that uses multimodal language models (which understand text, tables, and images) to help humans create metadata schemas for complex data artifacts. This technique can speed up building searchable data catalogs that AI systems rely on.
+
 ## 2027-01-01 21:01
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers released SLMCoach, a technique that caches parts of the language model’s output head and reuses it across conversation turns. This cuts memory use and data movement, making small models run faster on phones or other edge devices.
