@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2027-01-01 03:31
+
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets large language models create, edit, and align ontologies through reusable components. Engineers can plug it into their pipelines to automate knowledge‑base construction and keep data schemas up to date.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - The authors released a new benchmark suite called Agentic AI for Materials Simulations, testing AI agents on tasks from simple software steps to complex scientific calculations. Builders can use it to measure how well their agents handle real‑world, multi‑step workflows and to improve automation in scientific domains.
+- **[CausalMix: Benchmarking Hybrid Causal Discovery with Language Models](https://arxiv.org/abs/2612.47348)** (arXiv cs.AI, 7/10) - CausalMix combines traditional causal‑discovery algorithms with knowledge from large language models and releases a benchmark for evaluating the hybrid approach. Teams building causal‑reasoning tools can see how LLMs improve graph recovery and use the code as a starting point.
+
 ## 2027-01-01 03:02
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google released three new models – Gemini Titanium, Nano Banana 3, and Lyria 4 – each targeting higher performance, lower latency, or specialized creative tasks. Developers can access stronger or more efficient models for chat, code, or multimodal applications without waiting for a separate API rollout.
