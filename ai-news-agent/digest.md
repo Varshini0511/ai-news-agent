@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 15:32
+
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - The paper introduces Assayer, a system that compiles large‑language‑model agents to run safely on edge devices. This helps developers deploy tool‑using agents on phones or IoT hardware without relying on cloud services.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - AlignKG is an open‑source framework that uses LLMs to automatically build knowledge graphs from text, guided by a domain ontology. Builders can connect disparate data sources without writing custom extraction code.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 6/10) - FullStackArena is a benchmark that tests browser‑based AI agents in web pages that change over time and use asynchronous calls. Developers can use it to compare how well their agents handle real‑world web interactions.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google released version 0.76.0‑nightly of the Gemini command‑line interface, adding bug fixes and improved handling of local sub‑agents. The updated CLI makes it easier to run Gemini models from a terminal for experimentation.
+
 ## 2027-01-01 15:02
 
 - **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 7/10) - FullStackArena is an open benchmark that evaluates browser‑based agents in fully dynamic, stateful web environments rather than static pages. Builders of web‑automation agents can use it to test how well their bots handle real‑world asynchronous interactions.
