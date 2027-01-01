@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-01 07:01
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a technique that caches parts of a small language model’s output across conversation turns to cut memory use and speed up inference. This lets developers run privacy‑focused or low‑latency models on devices with limited RAM.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a compilation framework that reduces the size of tool‑using LLM agents so they can run on edge hardware while keeping a safe release that avoids unintended actions. Developers can more easily ship intelligent agents that interact with local tools without sending data to the cloud.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 7/10) - FullStackArena is a benchmark that evaluates browser‑based agents in web pages that change dynamically and rely on asynchronous requests. It gives developers a realistic way to test and improve their web‑automation agents.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI released a new nightly build (v0.76.0) that improves sub‑agent execution and provides clearer error messages. Developers using the CLI will see more reliable runs and easier debugging.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Another Gemini CLI nightly update (v0.76.0) adds a fix to synchronize IDE trust settings before evaluating workspace trust. This change reduces unexpected permission prompts for users working in integrated development environments.
+
 ## 2027-01-01 06:31
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models in December 2026: Gemini Titanium, Nano Banana 3, and Lyria 4. These models promise higher performance or specialized capabilities that developers can access through Google AI APIs.
