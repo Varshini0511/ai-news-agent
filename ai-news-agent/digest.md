@@ -1,5 +1,10 @@
 # AI Digest
 
+## 2027-01-01 05:31
+
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 7/10) - Google released Gemini CLI version v0.76.0‑nightly.20270101, which adds harder‑ening for local sub‑agent execution and clearer failure messages. The updates make the command‑line interface for Gemini models more reliable and safer for developers building agents.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - An earlier Gemini CLI nightly, v0.76.0‑nightly.20261230, was published with fixes that synchronize IDE trust before evaluating workspace trust and apply folder trust to sandbox files. These changes reduce permission errors when using the CLI inside development environments.
+
 ## 2027-01-01 05:02
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - In December 2026 Google announced three new models—Gemini Titanium, Nano Banana 3, and Lyria 4—targeting frontier language tasks, edge‑device inference, and creative generation. These models give developers fresh APIs with higher performance, lower latency, or novel capabilities for building AI products.
