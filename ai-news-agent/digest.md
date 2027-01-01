@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 09:02
+
+- **[Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)** (Hacker News, 6/10) - A security finding indicated that Codex Desktop transmits raw Git diffs to telemetry servers even when analytics are turned off. Developers using AI coding assistants should review this behavior to prevent accidental leakage of sensitive code bases.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - Researchers introduced SLMCoach, a method that caches language model prediction heads across multi-turn sessions to speed up local model execution. This is useful for engineers looking to reduce latency and memory usage when running Small Language Models (SLMs) on edge devices.
+- **[Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs](https://arxiv.org/abs/2612.49306)** (arXiv cs.AI, 6/10) - This study details a human-in-the-loop workflow using multimodal LLMs to automatically generate metadata schemas from charts, tables, and visual documents. It helps developers building document extraction and Retrieval-Augmented Generation (RAG) pipelines convert unstructured visual data into structured schemas.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 6/10) - Researchers introduced Assayer, a framework that compiles tool-using LLM agent workflows to optimize them for edge deployment while preventing unintended tool execution. This helps engineers deploy reliable, low-resource agent tools on resource-constrained devices safely.
+
 ## 2027-01-01 08:32
 
 - **[Graphify](https://www.producthunt.com/products/graphify-4)** (Product Hunt, 7/10) - Graphify launched as an open-source tool that builds a visual graph map of a software codebase specifically for coding agents. It helps developers provide better architectural context to AI coding assistants, improving how agents navigate and modify large repositories.
