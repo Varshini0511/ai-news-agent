@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2027-01-01 06:01
+
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer describes a compilation approach that aggressively reduces model size while conservatively preserving tool‑using agent behavior for edge deployment. It offers a practical path to run sophisticated agents on devices with limited compute, useful for IoT or mobile apps.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a technique that caches parts of a small language model’s output to cut memory use and data movement during inference. This is useful for building low‑latency AI on edge devices where resources are limited.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - A new framework called AlignKG uses an ontology to guide large language models in building knowledge graphs from text. It lets developers create structured data quickly, which is handy for search, recommendation, or RAG pipelines.
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 6/10) - Google AI Blog highlighted December 2026 news, featuring new models Gemini Titanium, Nano Banana 3, and Lyria 4. Knowing these model releases helps developers plan which APIs to try for higher performance or new capabilities.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - The Gemini command‑line interface was updated to version v0.76.0‑nightly with new stability and security patches. Developers who script Gemini models can now run them more reliably from terminals.
+- **[T3 Code Nightly 0.1.19-nightly.20270101.7111 (fbe592ace0a7)](https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20270101.7111)** (T3 Code releases, 6/10) - T3 Code released a nightly build that adds phone‑alert handling and smoother side‑chat continuation for its code‑assistant. .NET and other developers get a smoother experience when using the tool for coding help.
+
 ## 2027-01-01 05:31
 
 - **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 7/10) - Google released Gemini CLI version v0.76.0‑nightly.20270101, which adds harder‑ening for local sub‑agent execution and clearer failure messages. The updates make the command‑line interface for Gemini models more reliable and safer for developers building agents.
