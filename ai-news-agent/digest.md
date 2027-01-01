@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2027-01-01 22:31
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that caches the language‑model head across turns so that small models run faster and use less memory. This helps developers who want to run private LLMs on phones or micro‑controllers because it cuts latency and RAM needs.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer shows how to compile and prune large language model agents so they run efficiently on edge devices like phones or IoT boards. This lets engineers deploy tool‑using agents locally without heavy cloud costs.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 7/10) - The Gemini CLI nightly build v0.76.0 adds updated commands and bug fixes for the command‑line interface to Google’s Gemini model. Developers can now interact with the model more reliably from their terminals.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 7/10) - This Gemini CLI update improves IDE trust handling and hardens local sub‑agent execution, providing clearer error messages. It makes it safer to run Gemini‑powered scripts inside development environments.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - MCP server version 2.11.0 releases new packages for file‑system, memory and sequential‑thinking back‑ends. The updates let builders assemble more modular and scalable language‑model agents.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - A new specification for an Agent‑Native Compliance Database lets AI agents automatically log actions, protect logs from tampering, and delete personal data on request. Builders of regulated AI services can use it to meet EU AI Act, DORA, and GDPR requirements without writing their own audit system.
+
 ## 2027-01-01 22:01
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - The Assayer framework aggressively compiles tool‑using language‑model agents for edge deployment while conservatively releasing only behaviorally verified components. It enables developers to run sophisticated agents on devices with tight resource limits.
