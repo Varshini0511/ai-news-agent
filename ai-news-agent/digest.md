@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 02:31
+
+- **[[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research](https://latent.space/p/ainews-grok-5/)** (Latent Space, 8/10) - xAI released Grok 5, a new large language model that ranked first on the Frontier benchmark, especially excelling at knowledge‑work and AI‑research tasks. This gives developers a high‑performing, publicly accessible model to try for building advanced assistants or research tools.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - The open‑source Semantic‑Agent framework lets developers use large language models to create, edit, and align ontologies—structured knowledge bases—through agentic workflows. It simplifies building AI systems that need to maintain or reason over domain knowledge without hand‑crafting schemas.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - Researchers published a benchmark showing how AI agents can autonomously run materials‑science simulations, handling code generation, experiment design, and data analysis. Builders can use this as a template for creating agents that manage complex, multi‑step scientific or engineering workflows.
+- **[CausalMix: Benchmarking Hybrid Causal Discovery with Language Models](https://arxiv.org/abs/2612.47348)** (arXiv cs.AI, 7/10) - CausalMix is a new benchmark that evaluates how well language models combined with traditional causal‑discovery methods can infer cause‑effect graphs from data and textual knowledge. This helps developers building AI tools that require causal reasoning, such as decision support or debugging systems.
+
 ## 2027-01-01 02:01
 
 - **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 7/10) - Google’s December 2026 AI blog announced three new models: Gemini Titanium, Nano Banana 3 and Lyria 4, aimed at frontier research and creative tasks. Developers can try these models through Google Cloud to add more capable text or image generation to their apps.
