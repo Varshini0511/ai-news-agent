@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 23:01
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers released SLMCoach, a method that caches the language‑model head across turns to cut memory use and data movement for small models. This lets developers run privacy‑focused LLMs on phones or micro‑controllers with lower latency.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer introduces a compilation approach that aggressively optimizes tool‑using LLM agents while conservatively preserving their behavior for edge devices. Developers can deploy compact, safe agents on low‑power hardware with fewer runtime errors.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - The AlignKG framework was introduced to build knowledge graphs from text using large language models guided by domain ontologies. Builders can use it to automatically connect disparate vocabularies, speeding up data integration and retrieval for AI‑powered products.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 6/10) - Model Context Protocol (MCP) server version 2.11.0 launched, publishing updated packages for filesystem, memory, and sequential‑thinking servers. The release gives AI engineers ready‑to‑use server components for building context‑aware agents and tool‑use pipelines.
+
 ## 2027-01-01 22:31
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that caches the language‑model head across turns so that small models run faster and use less memory. This helps developers who want to run private LLMs on phones or micro‑controllers because it cuts latency and RAM needs.
