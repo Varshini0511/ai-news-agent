@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 10:32
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google released three new models—Gemini Titanium, Nano Banana 3, and Lyria 4—in its December 2026 announcement. These models give developers fresh options that are tuned for higher performance, lower cost, or specific creative tasks.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - A new research paper, SLMCoach, shows how to cache and reuse the small‑language‑model head across conversation turns, cutting memory use and latency on edge devices. Builders can run private LLMs on phones or micro‑controllers more cheaply and responsively.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - Researchers introduced an Agent‑Native Compliance Database that automatically logs every action an AI agent takes, protects those logs from tampering, and supports data‑erasure requests. This helps engineers meet EU AI Act, DORA, and GDPR requirements when deploying autonomous agents.
+- **[Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs](https://arxiv.org/abs/2612.49306)** (arXiv cs.AI, 6/10) - A new methodology uses multimodal large language models together with human feedback to create metadata schemas for complex artifacts such as charts, maps, and dashboards. It makes it easier for developers to auto‑generate useful metadata, improving data discovery and downstream AI workflows.
+
 ## 2027-01-01 10:02
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers released SLMCoach, a method that saves parts of a small model’s output layer between conversation turns to cut memory use and data movement. This makes it easier to run fast, low‑power language models on phones or other edge devices.
