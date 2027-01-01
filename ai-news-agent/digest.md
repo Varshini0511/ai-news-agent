@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-01 20:14
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 8/10) - SLMCoach adds a caching layer that re‑uses parts of a small language model’s output across conversation turns, reducing memory traffic and speeding inference on edge devices. This lets developers run private, low‑latency models locally with far less RAM.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer proposes a compilation pipeline that aggressively trims code and model size while conservatively testing behavior, enabling tool‑using LLM agents to run on constrained edge hardware. Developers now have a repeatable way to deploy sophisticated agents on phones, IoT devices, or other low‑resource platforms.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 7/10) - The authors introduce a compliance‑focused database that automatically records every action an AI agent takes, protects the logs from tampering, and supports erasing personal data on request to meet EU AI Act, DORA and GDPR rules. Builders can plug it in to satisfy regulatory audits without building their own audit trail system.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 7/10) - Google released Gemini CLI version 0.76.0‑nightly, adding fixes that synchronize IDE trust settings before code runs. This makes it safer and smoother for developers who run Gemini models from the command line.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - An earlier nightly update of Gemini CLI (0.76.0‑nightly) improves local sub‑agent execution and gives clearer error messages. The changes help developers debug and integrate Gemini components more reliably.
+
 ## 2027-01-01 20:01
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers released a new caching technique called SLMCoach that lets small language models reuse parts of their computation across conversation turns. This cuts memory use and speeds up inference, making it easier to run models on phones or other edge devices.
