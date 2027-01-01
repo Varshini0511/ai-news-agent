@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-01 04:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new models—Gemini Titanium, Nano Banana 3, and Lyria 4—in December 2026. These models push the limits of size, speed, or multimodal ability, giving developers more powerful and efficient APIs for building generative and reasoning applications.
+- **[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)** (arXiv cs.AI, 8/10) - Semantic‑Agent is an open‑source framework that lets large language model agents create, edit, and align ontologies using a graph‑based interface. It gives developers a ready‑made tool to build knowledge‑rich agents without writing low‑level code.
+- **[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)** (arXiv cs.AI, 7/10) - Researchers released a benchmark showing how AI agents can autonomously run materials‑simulation workflows from start to finish. The benchmark provides concrete tasks and metrics that developers can use to evaluate and improve their own agent pipelines.
+- **[Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making](https://arxiv.org/abs/2612.47203)** (arXiv cs.AI, 6/10) - A new paper defines “contextual probability” based on the principle of semantic minimality, offering a formal way to measure information cost in decisions. Understanding this can help developers design prompts or reward models that better align LLM output with the most relevant context.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google’s Gemini CLI was updated to version 0.76.0‑nightly with fixes for IDE trust handling, harder local sub‑agent execution, and better sandbox error messages. These improvements make it safer and smoother to run Gemini models from the command line in development pipelines.
+
 ## 2027-01-01 04:02
 
 - **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)** (Google AI Blog, 10/10) - Google announced three new language models: Gemini Titanium, Nano Banana 3, and Lyria 4. These models give developers access to more powerful text generators that can handle larger prompts and produce higher‑quality code or content.
