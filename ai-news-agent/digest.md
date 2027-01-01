@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-01 21:01
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers released SLMCoach, a technique that caches parts of the language model’s output head and reuses it across conversation turns. This cuts memory use and data movement, making small models run faster on phones or other edge devices.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer introduces a compilation pipeline that aggressively optimizes tool‑using LLM agents for edge devices while keeping a safe release process. This enables developers to ship compact, high‑performance agents that can run without cloud access.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - A new paper presents an Agent‑Native Compliance Database that automatically logs what AI agents do, protects logs from tampering, and can delete personal data on request. Developers building agents for regulated industries can use it to meet EU AI Act, DORA and GDPR requirements.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI version 0.76.0‑nightly was released with updated dependencies and minor improvements. The command‑line tool lets developers experiment with Gemini models locally, making quick prototyping easier.
+
 ## 2027-01-01 20:31
 
 - **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a benchmark that runs AI agents against modern web pages that change dynamically and use asynchronous requests. It provides a realistic testbed for measuring how well your browser‑based agent handles real‑world sites.
