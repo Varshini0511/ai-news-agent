@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2027-01-01 06:31
+
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)** (Google AI Blog, 9/10) - Google announced three new AI models in December 2026: Gemini Titanium, Nano Banana 3, and Lyria 4. These models promise higher performance or specialized capabilities that developers can access through Google AI APIs.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - The “Assayer” system demonstrates aggressive compilation and conservative release of tool‑using LLM agents for edge devices, minimizing behavioral loss. Developers can follow its approach to deploy reliable agents on constrained hardware.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper “SLMCoach” introduces a caching technique that reuses language‑model heads across dialogue turns, reducing memory use and latency for small models. Developers can use this to run efficient LLM inference on edge devices.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - The AlignKG framework uses large language models together with a domain ontology to automatically build knowledge graphs from text. Builders can use it to link terminology across fields, speeding up data integration.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 7/10) - Google released Gemini CLI version 0.76.0‑nightly, adding commands to call the Gemini model directly from the terminal. Developers can quickly prototype prompts and integrate Gemini into scripts without writing code.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - The same Gemini CLI nightly was updated with fixes for IDE trust handling and more robust local sub‑agent execution. These stability improvements make the tool safer to use in automated pipelines.
+
 ## 2027-01-01 06:01
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer describes a compilation approach that aggressively reduces model size while conservatively preserving tool‑using agent behavior for edge deployment. It offers a practical path to run sophisticated agents on devices with limited compute, useful for IoT or mobile apps.
