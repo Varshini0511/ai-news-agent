@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2027-01-01 09:32
+
+- **[Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)** (Hacker News, 6/10) - A security finding revealed that Codex Desktop transmits unencrypted Git diffs to analytics servers even when user analytics are turned off. Developers using AI coding assistants should audit their tool telemetry settings to prevent accidental leakage of sensitive proprietary code.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - Researchers introduced SLMCoach, an inference optimization technique that caches and reuses decoding head computations in Small Language Models (SLMs) across chat turns. This provides developers with a concrete approach to reduce memory bandwidth and latency when serving local models on edge devices.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 6/10) - Researchers released Assayer, a framework that aggressively compresses tool-calling AI agents for edge devices while maintaining strict execution checks on tool outputs. This offers practical guidance for engineers building small, resource-constrained agents that must safely invoke external software tools.
+
 ## 2027-01-01 09:02
 
 - **[Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)** (Hacker News, 6/10) - A security finding indicated that Codex Desktop transmits raw Git diffs to telemetry servers even when analytics are turned off. Developers using AI coding assistants should review this behavior to prevent accidental leakage of sensitive code bases.
