@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2027-01-02 12:33
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - Researchers introduced SLMCoach, an inference optimization technique that caches predictions across multi-turn chats for Small Language Models (SLMs). This helps engineers reduce memory overhead and latency when deploying local AI models on edge devices.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - This paper presents a database architecture designed specifically to record verifiable audit logs and handle automated data deletion for autonomous AI agents. It provides a useful blueprint for developers building agents that must comply with strict legal regulations like the EU AI Act and GDPR.
+- **[Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs](https://arxiv.org/abs/2612.49306)** (arXiv cs.AI, 6/10) - This paper introduces a human-in-the-loop methodology using multimodal Large Language Models (LLMs) to automatically generate structured metadata schemas from visual document artifacts like charts and tables. It helps developers improve data ingestion and indexing for Retrieval-Augmented Generation (RAG) pipelines.
+
 ## 2027-01-02 12:01
 
 - **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 8/10) - Model Context Protocol (MCP) server 2.11.0 releases new packages for filesystem storage and sequential‑thinking capabilities, plus updates to existing modules. These components let AI developers build agents that can remember past steps and interact with files more naturally.
