@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 07:01
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a technique that caches the language‑model head across turns to cut memory use and data movement for small models. This helps developers run privacy‑preserving LMs on phones or micro‑controllers with lower latency.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer proposes aggressive compilation and conservative release strategies for tool‑using LLM agents on edge devices, minimizing size while preserving safety. This gives engineers a roadmap for deploying capable agents on low‑power hardware.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - MCP servers version 2.11.0 was released, adding new packages for filesystem access, memory storage, and sequential thinking. This expands the Model Context Protocol toolkit, letting developers build richer AI agents that can read files, remember state, and plan step‑by‑step.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - Researchers propose an Agent‑Native Compliance Database that automatically logs agent actions, protects logs from tampering, and supports GDPR‑style deletion. Builders of regulated AI agents can use it to meet EU AI Act and data‑privacy requirements.
+
 ## 2027-01-02 06:31
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a compilation framework that aggressively shrinks tool‑using language‑model agents for edge devices while keeping safety checks for released code. It enables developers to ship compact, reliable AI assistants to low‑power hardware.
