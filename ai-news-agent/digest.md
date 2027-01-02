@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 06:31
+
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a compilation framework that aggressively shrinks tool‑using language‑model agents for edge devices while keeping safety checks for released code. It enables developers to ship compact, reliable AI assistants to low‑power hardware.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 7/10) - FullStackArena is a new benchmark that measures how well browser agents handle dynamic, stateful web pages with asynchronous requests. It gives engineers a realistic way to evaluate and improve their agent frameworks before deployment.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server v2.11.0 adds new packages for filesystem access, in‑memory storage, and sequential‑thinking agents. These components let developers quickly add persistent memory and tool use to their LLM‑powered agents.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - SLMCoach adds a caching layer that reuses parts of a small language model’s output to cut memory traffic during inference. This makes running small models faster on edge devices with limited RAM.
+
 ## 2027-01-02 06:01
 
 - **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a new benchmark that tests browser‑based agents in web pages with dynamic, asynchronous content and state changes. It gives developers a realistic way to evaluate and improve their web‑automation agents.
