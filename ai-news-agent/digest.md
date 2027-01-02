@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2027-01-02 08:31
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 8/10) - The SLMCoach paper introduces a method that caches parts of a small language model’s calculations across turns to reduce memory use and data movement. This makes running privacy‑focused models on edge devices faster and cheaper for developers.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - The Assayer system aggressively compiles tool‑using language‑model agents for edge devices while conservatively limiting risky behaviors. It provides a practical way for developers to run sophisticated agents on phones or IoT hardware with reduced bugs and latency.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - MCP server suite v2.11.0 adds filesystem and memory back‑ends plus a sequential‑thinking module. Developers can store context and run chain‑of‑thought reasoning more easily in LLM‑based agents.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 6/10) - The AlignKG framework lets an LLM build a knowledge graph by following a given ontology. Developers can quickly turn unstructured text into structured data for search or recommendation systems.
+- **[Repertoire](https://www.producthunt.com/products/repertoire-2)** (Product Hunt, 6/10) - Repertoire is a web app that lets you save, organize, and reuse prompts you write for Anthropic’s Claude, OpenAI’s Codex, and the Cursor code editor. It helps developers keep their prompt library tidy so they can quickly apply proven prompts to new coding tasks.
+- **[Memo](https://www.producthunt.com/products/memo-20)** (Product Hunt, 6/10) - Memo provides a simple way to add persistent memory to each AI agent you create, storing context that the agent can recall across interactions. This makes it easier to build agents that remember past actions or user preferences without writing custom storage code.
+
 ## 2027-01-02 08:01
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The SLMCoach paper proposes a caching technique that reuses language‑model head calculations across turns, reducing memory use and data movement for small models. This can make private or edge‑deployed LLMs run faster and cheaper.
