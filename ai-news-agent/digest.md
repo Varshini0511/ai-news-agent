@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 05:01
+
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer describes a compilation pipeline that aggressively reduces the size of tool‑using LLM agents while conservatively preserving functionality for edge devices. Developers can deploy sophisticated agents on limited hardware with predictable behavior.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a technique that caches parts of a small language model’s output across conversation turns to cut memory use and data movement. This lets developers run small LMs on phones or embedded devices with lower latency and power.
+- **[Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control](https://arxiv.org/abs/2612.49391)** (arXiv cs.AI, 7/10) - Researchers used diffusion models to mimic human mouse movements, re‑implementing the approach on the SapiMouse dataset. This demonstrates a method for generating realistic UI interaction data that can train or evaluate automation agents.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 6/10) - MCP server 2.11.0 releases updated packages for filesystem, memory, and sequential‑thinking services in the Model Context Protocol. The new modules simplify building stateful, memory‑aware AI agents with fewer custom components.
+
 ## 2027-01-02 04:31
 
 - **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a new benchmark that evaluates browser agents on dynamic, stateful web pages that evolve over time. It gives developers a realistic test suite to measure and improve their web‑automation agents under real‑world conditions.
