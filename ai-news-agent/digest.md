@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 01:01
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a technique that caches the language‑model head across turns and adapts it to the current context, cutting memory use and data movement for small models. This lets developers run privacy‑focused LLMs on edge devices with lower latency and cheaper hardware.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a compilation system that aggressively optimizes tool‑using LLM agents for edge devices while conservatively preserving their behavior, enabling safe deployment with minimal performance loss. It gives developers a path to run sophisticated agents on phones or IoT hardware.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - MCP servers version 2.11.0 adds new npm packages for filesystem access, in‑memory storage, and sequential thinking for agents. This gives .NET and JavaScript developers ready‑made components to build stateful AI agents without writing low‑level code.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - Researchers propose an agent‑native compliance database that automatically records every action an AI agent takes, protects the logs from tampering, and can delete personal data on request. Builders of regulated AI services can use it to meet EU AI Act, DORA, and GDPR requirements without building the audit system from scratch.
+
 ## 2027-01-02 00:31
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer proposes a compilation pipeline that aggressively optimizes tool‑using language‑model agents for edge devices while conservatively checking safety before release. This framework gives developers a way to ship compact, reliable agents that can run on phones or IoT hardware.
