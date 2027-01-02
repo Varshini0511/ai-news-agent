@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 02:01
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 8/10) - The paper introduces SLMCoach, a method that caches parts of a small language model’s output layer and reuses it across turns to cut memory use and speed up inference. This helps developers run small models on devices with limited RAM, such as phones or IoT boards.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer is a system that aggressively compiles tool‑using language model agents for edge devices while conservatively releasing only safe behaviours. It gives developers a way to run powerful agents locally with reduced risk of unexpected actions.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 7/10) - Researchers propose a compliance database that automatically records what AI agents do, protects those records from tampering, and allows data to be erased on request. Builders of regulated agents can use this design to meet EU AI Act, DORA, and GDPR requirements without building the system from scratch.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - Model Context Protocol (MCP) server version 2.11.0 releases new packages for filesystem access, in‑memory storage, and sequential thinking, all published to npm. These modules let JavaScript developers build more capable AI agents that can read files, retain state, and plan step‑by‑step.
+
 ## 2027-01-02 01:31
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer provides a compilation pipeline that aggressively shrinks tool‑using LLM agents for edge devices while conservatively checking safety, reducing size and latency without breaking behavior. Developers can ship smarter assistants to phones or IoT hardware without relying on cloud APIs.
