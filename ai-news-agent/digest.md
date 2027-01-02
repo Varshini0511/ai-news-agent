@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 00:31
+
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer proposes a compilation pipeline that aggressively optimizes tool‑using language‑model agents for edge devices while conservatively checking safety before release. This framework gives developers a way to ship compact, reliable agents that can run on phones or IoT hardware.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a new benchmark that tests browser‑based agents in sites that change dynamically and rely on asynchronous calls. Builders can use it to evaluate how well their agents handle real‑world web apps before deployment.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 8/10) - MCP (Model Context Protocol) server version 2.11.0 adds new npm packages for filesystem, memory, and sequential‑thinking services. The update lets AI developers run more modular, stateful agents locally or in the cloud.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that reuses cached parts of a small language model’s output across conversation turns to cut memory use and data movement. This can make on‑device inference faster and cheaper for developers building edge AI apps.
+
 ## 2027-01-02 00:02
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer describes an aggressive compilation pipeline that optimizes tool‑using LLM agents for edge devices while conservatively testing behavior before release. This enables developers to deploy capable agents on constrained hardware with confidence in correctness.
