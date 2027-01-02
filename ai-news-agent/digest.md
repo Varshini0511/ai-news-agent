@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-02 09:32
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper “SLMCoach” introduces a caching technique that lets small language models reuse parts of their computation across conversation turns. This reduces memory use and speeds up inference on edge hardware.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - The “Assayer” system shows how to compile tool‑using language‑model agents aggressively while keeping the runtime safe for edge devices. This approach lets developers run powerful agents on phones or IoT boards with minimal risk.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - MCP server version 2.11.0 adds new package versions, including a filesystem server and updates to memory and sequential‑thinking modules. These components simplify building context‑aware agents in production.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - Researchers released a compliance database designed for AI agents that need to meet EU AI Act, DORA, and GDPR rules. Builders of regulated AI systems can store immutable logs and handle data‑deletion requests automatically.
+- **[Release v0.76.0-nightly.20270102.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270102.g4b0312ccb)** (Gemini CLI releases, 6/10) - The Gemini command‑line interface released a nightly build with updated binaries and minor improvements. Developers can now interact with Gemini models from the terminal more reliably.
+
 ## 2027-01-02 09:02
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - SLMCoach introduces a caching technique that lets small language models reuse parts of their previous computation across conversation turns, cutting memory use and latency. This helps developers run private or real‑time models on edge devices with less hardware.
