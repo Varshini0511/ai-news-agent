@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 04:01
+
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a new benchmark that tests browser‑based agents in fully dynamic, stateful web pages with asynchronous requests. It gives engineers a realistic testbed for evaluating and improving agents that need to navigate modern web applications.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - SLMCoach introduces a caching technique that re‑uses parts of a small language model’s output across conversation turns, cutting memory use and speeding up inference. Developers can run small models faster on edge devices or cheap cloud instances.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer provides a compilation pipeline that aggressively optimizes tool‑using language model agents for edge hardware while keeping the released model safe and stable. It enables developers to ship efficient, on‑device AI assistants.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - The MCP (Model Context Protocol) server package version 2.11.0 adds updated components for filesystem access and sequential thinking in AI agents. These modules let developers store and retrieve context data and manage step‑by‑step reasoning more reliably in their applications.
+
 ## 2027-01-02 03:31
 
 - **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - MCP server version 2.11.0 adds new packages for file system access, memory storage, and sequential thinking. These modules help you build more capable AI agents that can read files, remember data, and plan step‑by‑step.
