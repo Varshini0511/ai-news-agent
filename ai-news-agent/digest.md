@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2027-01-02 01:25
+
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 8/10) - MCP servers version 2.11.0 adds new packages for filesystem, memory, and sequential thinking servers, and updates the model‑context‑protocol core. The release expands the building blocks for constructing modular AI agents that maintain context across steps.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers released SLMCoach, a method that caches parts of a small language model’s output across turns to cut memory traffic on edge devices. Developers can run LLMs locally with lower latency and smaller RAM footprints.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a compilation pipeline that aggressively trims tool‑using LLM agents for edge deployment while preserving safe behavior. It gives developers a way to ship lightweight, tool‑enabled AI agents on resource‑constrained hardware.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - The paper introduces AlignKG, a framework that uses an LLM together with a domain ontology to automatically build a knowledge graph from text. Builders can use it to turn unstructured data into structured links without hand‑crafting rules.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 7/10) - Gemini CLI nightly v0.76.0 was released, updating the command‑line interface for interacting with Google’s Gemini models. The new version smooths IDE trust handling and improves local sub‑agent execution, making experimentation faster.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Another Gemini CLI nightly update (v0.76.0‑nightly.20261230) adds fixes for sandbox folder trust and core execution reliability. These stability patches reduce friction when using Gemini in automated scripts.
+
 ## 2027-01-02 01:01
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a technique that caches the language‑model head across turns and adapts it to the current context, cutting memory use and data movement for small models. This lets developers run privacy‑focused LLMs on edge devices with lower latency and cheaper hardware.
