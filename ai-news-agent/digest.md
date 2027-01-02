@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 08:01
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The SLMCoach paper proposes a caching technique that reuses language‑model head calculations across turns, reducing memory use and data movement for small models. This can make private or edge‑deployed LLMs run faster and cheaper.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer introduces a compilation strategy that aggressively optimizes tool‑using LLM agents for edge devices while conservatively releasing behavior. It enables developers to run capable agents on highly constrained hardware.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server packages were updated to version 2.11.0, adding a new filesystem server, a memory server, and a sequential‑thinking server. These components let developers store data, keep short‑term state, and run step‑by‑step reasoning in their AI applications.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 6/10) - The authors released AlignKG, a framework that uses large language models to build knowledge graphs guided by an ontology. This helps developers automatically connect different vocabularies, making it easier to reuse data across projects.
+
 ## 2027-01-02 07:31
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a method that reuses cached model outputs across conversation turns to speed up small language model inference. Faster inference reduces latency and memory use on edge devices, helping developers run private models locally.
