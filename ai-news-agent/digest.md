@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-02 12:01
+
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 8/10) - Model Context Protocol (MCP) server 2.11.0 releases new packages for filesystem storage and sequential‑thinking capabilities, plus updates to existing modules. These components let AI developers build agents that can remember past steps and interact with files more naturally.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a method that caches parts of a small language model’s computation and reuses them across conversation turns. This reduces memory use and speeds up inference on edge devices, making low‑latency AI apps easier to build.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer proposes a compilation pipeline that trims tool‑using language model agents so they run efficiently on edge hardware while preserving safety checks. This enables developers to deploy capable agents on low‑power devices without heavy cloud dependence.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - The paper introduces AlignKG, a system that uses an ontology to guide language models in building a knowledge graph from text. Builders can use it to automatically organize information for search, recommendation, or reasoning features.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI nightly 0.76.0 hardens local sub‑agent execution, improves error feedback, and applies folder trust to sandbox files. Developers get safer and clearer behavior when running custom code with Gemini.
+
 ## 2027-01-02 11:32
 
 - **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 8/10) - Model Context Protocol (MCP) servers version 2.11.0 adds new packages for file‑system access, in‑memory storage, and sequential thinking. These modules let AI agents manage data and plan steps more reliably.
