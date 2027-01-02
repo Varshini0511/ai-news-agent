@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2027-01-02 03:31
+
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - MCP server version 2.11.0 adds new packages for file system access, memory storage, and sequential thinking. These modules help you build more capable AI agents that can read files, remember data, and plan step‑by‑step.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 6/10) - Researchers introduced Assayer, a framework that aggressively compiles and optimizes tool-calling LLM agents so they can execute safely on low-power edge hardware. It provides useful techniques for developers deploying reliable autonomous agents to edge environments without crashing local resources.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 6/10) - A new benchmark called FullStackArena tests browser agents in websites that change over time. It gives engineers a way to measure how well their agents handle real‑world dynamic pages.
+
 ## 2027-01-02 03:01
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that caches parts of a small language model’s output across turns to reduce memory and data movement. This lets developers run privacy‑focused, low‑latency models on phones or other edge devices with less RAM and faster inference.
