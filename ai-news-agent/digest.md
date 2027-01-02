@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 10:03
+
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server repository updated to version 2.11.0, bringing major updates to the official reference filesystem package alongside memory server fixes. Developers building agentic applications with MCP can update these standard server tools for better local filesystem and context handling.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - Researchers introduced SLMCoach, an inference optimization framework that caches and reuses the language model output layer across multi-turn conversation turns. This significantly reduces memory overhead and latency when running Small Language Models (SLMs) locally on edge devices.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - This paper presents a architecture design for an agent-native database that creates tamper-proof execution logs while allowing GDPR-compliant data erasure. It offers practical design patterns for software engineers building enterprise AI agents that must comply with strict regulatory auditing rules.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 6/10) - Assayer is a compilation framework designed to compress tool-using LLM agent components for edge devices while preserving safety guardrails. It helps developers deploy lightweight agent workflows without risking unintended API calls or destructive tool execution.
+
 ## 2027-01-02 09:32
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper “SLMCoach” introduces a caching technique that lets small language models reuse parts of their computation across conversation turns. This reduces memory use and speeds up inference on edge hardware.
