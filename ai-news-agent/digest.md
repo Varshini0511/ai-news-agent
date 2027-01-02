@@ -1,5 +1,11 @@
 # AI Digest
 
+## 2027-01-02 10:33
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that caches language‑model outputs and reuses them across conversation turns to speed up inference on small models. This can cut latency and memory use for edge AI applications.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a system that aggressively compiles tool‑using language‑model agents for edge devices while conservatively releasing functionality to keep behavior safe. It gives developers a path to run powerful agents on constrained hardware.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - The official Model Context Protocol (MCP) server library published major updates, including version 3.0.0 of the filesystem server package and updates to the memory server. Developers building MCP tools can upgrade their reference implementations for more robust local file access and context management.
+
 ## 2027-01-02 10:03
 
 - **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server repository updated to version 2.11.0, bringing major updates to the official reference filesystem package alongside memory server fixes. Developers building agentic applications with MCP can update these standard server tools for better local filesystem and context handling.
