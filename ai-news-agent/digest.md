@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 04:31
+
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a new benchmark that evaluates browser agents on dynamic, stateful web pages that evolve over time. It gives developers a realistic test suite to measure and improve their web‑automation agents under real‑world conditions.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The authors released SLMCoach, a technique that lets small language models reuse parts of their computation across dialogue turns, cutting memory use and data movement. This makes it easier to run fast, low‑cost models on phones or other edge devices.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a system that compiles tool‑using language‑model agents for edge devices, aggressively optimizing code while keeping safety checks in place before release. It gives developers a pathway to run sophisticated agents on low‑power hardware without sacrificing correctness.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - Model Context Protocol server v2.11.0 introduces new services for filesystem access, memory storage, and sequential‑thinking, enabling agents to persist data, recall past steps, and reason over sequences. These building blocks simplify creating stateful AI agents without custom infrastructure.
+
 ## 2027-01-02 04:01
 
 - **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a new benchmark that tests browser‑based agents in fully dynamic, stateful web pages with asynchronous requests. It gives engineers a realistic testbed for evaluating and improving agents that need to navigate modern web applications.
