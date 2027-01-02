@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 09:02
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - SLMCoach introduces a caching technique that lets small language models reuse parts of their previous computation across conversation turns, cutting memory use and latency. This helps developers run private or real‑time models on edge devices with less hardware.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer describes a compilation pipeline that aggressively reduces a tool‑using LLM agent for edge deployment while preserving safety checks. It gives developers a recipe to shrink agent binaries and still keep critical guardrails when running on microcontrollers.
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 7/10) - FullStackArena is a benchmark that tests browser‑based agents in web pages that change over time and use asynchronous calls. It gives engineers a realistic way to evaluate how well their agents handle modern, dynamic websites.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server library was updated to version 2.11.0, adding new packages for filesystem and memory access and improving sequential‑thinking capabilities. This gives developers more building blocks for creating AI agents that can remember and reason over data streams.
+
 ## 2027-01-02 08:31
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 8/10) - The SLMCoach paper introduces a method that caches parts of a small language model’s calculations across turns to reduce memory use and data movement. This makes running privacy‑focused models on edge devices faster and cheaper for developers.
