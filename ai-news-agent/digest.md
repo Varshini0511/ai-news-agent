@@ -1,5 +1,14 @@
 # AI Digest
 
+## 2027-01-02 06:01
+
+- **[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments](https://arxiv.org/abs/2612.49404)** (arXiv cs.AI, 8/10) - FullStackArena is a new benchmark that tests browser‑based agents in web pages with dynamic, asynchronous content and state changes. It gives developers a realistic way to evaluate and improve their web‑automation agents.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 8/10) - MCP servers v2.11.0 release publishes new npm packages for file‑system and memory‑based model contexts and improves sequential thinking support. The updates let developers build richer context‑aware agents with easier package management.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a method that re‑uses cached parts of a small language model’s computation across dialogue turns to cut memory use and speed up inference. Developers building edge AI can run smaller models faster and cheaper with this technique.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a compilation system that aggressively optimizes tool‑using language‑model agents for edge devices while keeping the core model unchanged. It lets developers run sophisticated agents on phones or micro‑controllers with minimal performance loss.
+- **[Release v0.76.0-nightly.20270102.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270102.g4b0312ccb)** (Gemini CLI releases, 6/10) - Gemini CLI nightly v0.76.0 adds updated command‑line options for interacting with Gemini models and improves error handling. Developers can use it to script calls to the latest Gemini features without writing code.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 6/10) - The Gemini CLI nightly includes fixes for local sub‑agent execution and sandbox folder trust, making custom extensions more stable. These changes reduce crashes when building agent pipelines with Gemini.
+
 ## 2027-01-02 05:31
 
 - **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - Model Context Protocol (MCP) servers version 2.11.0 introduces three new packages for file‑system access, in‑memory storage, and sequential thinking. These modules let AI developers build more capable and modular agent back‑ends faster.
