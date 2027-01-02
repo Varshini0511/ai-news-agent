@@ -1,5 +1,13 @@
 # AI Digest
 
+## 2027-01-02 00:02
+
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer describes an aggressive compilation pipeline that optimizes tool‑using LLM agents for edge devices while conservatively testing behavior before release. This enables developers to deploy capable agents on constrained hardware with confidence in correctness.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - The paper introduces SLMCoach, a caching technique that re‑uses language‑model head outputs across dialogue turns to cut memory use and latency on small models. This lets developers run private or low‑latency AI on phones and other edge devices more efficiently.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - AlignKG is an ontology‑guided framework that leverages LLMs to build knowledge graphs from text, bridging vocabulary gaps between research and industry. Builders can use it to enrich their data with structured, interoperable relationships.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - The Model Context Protocol (MCP) server library was updated to version 2.11.0, adding new packages for filesystem access, in‑memory storage, and sequential‑thinking agents. These modules let developers compose modular AI agents with persistent storage, short‑term memory, and step‑by‑step reasoning capabilities.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Google published a nightly build of the Gemini command‑line interface (v0.76.0) with updated binaries and minor bug fixes. The CLI lets developers query Gemini models directly from a terminal, speeding up prototyping and script‑based experiments.
+
 ## 2027-01-01 23:31
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer is a compilation framework that aggressively optimizes tool‑using LLM agents for deployment on edge devices while conservatively preserving safety‑critical behavior. It lets developers bring sophisticated agent capabilities to low‑power hardware without extensive manual tuning.
