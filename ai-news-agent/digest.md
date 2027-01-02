@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 05:31
+
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - Model Context Protocol (MCP) servers version 2.11.0 introduces three new packages for file‑system access, in‑memory storage, and sequential thinking. These modules let AI developers build more capable and modular agent back‑ends faster.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - Researchers introduced SLMCoach, a technique that caches and reuses language model prediction heads across chat turns to optimize edge device inference. This helps software engineers run Small Language Models (SLMs) on local devices with significantly lower memory usage and faster response times.
+- **[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)** (arXiv cs.AI, 6/10) - A research paper proposes an agent-native compliance database tailored for logging, auditability, and data erasure in autonomous AI system workflows. This provides a clear architectural blueprint for developers needing to build audit trails and legal compliance features into enterprise AI agents.
+- **[Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs](https://arxiv.org/abs/2612.49306)** (arXiv cs.AI, 6/10) - A new human-in-the-loop methodology uses Multimodal Large Language Models (MLLMs) to automatically construct metadata schemas from visual documents like charts, maps, and tables. This gives developers a structured approach for building document processing pipelines when extracting metadata from visual artifacts.
+
 ## 2027-01-02 05:01
 
 - **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 8/10) - Assayer describes a compilation pipeline that aggressively reduces the size of tool‑using LLM agents while conservatively preserving functionality for edge devices. Developers can deploy sophisticated agents on limited hardware with predictable behavior.
