@@ -1,5 +1,12 @@
 # AI Digest
 
+## 2027-01-02 11:02
+
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that caches parts of a small language model’s computation to speed up inference on edge devices. Developers can use this approach to run private AI models locally with lower memory and faster response.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 7/10) - Assayer describes a compilation technique that trims tool‑using LLM agents for deployment on edge hardware while preserving safety. This enables developers to run sophisticated agents on devices like phones or IoT units.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 7/10) - The AlignKG framework was introduced to build knowledge graphs by guiding large language models with domain ontologies. It lets developers merge disparate vocabularies and create structured data that AI systems can query.
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 7/10) - Model Context Protocol (MCP) server version 2.11.0 releases new filesystem and memory server packages and updates sequential‑thinking support. These components let developers build richer, context‑aware AI agents more easily.
+
 ## 2027-01-02 10:33
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that caches language‑model outputs and reuses them across conversation turns to speed up inference on small models. This can cut latency and memory use for edge AI applications.
