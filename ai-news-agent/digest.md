@@ -1,5 +1,15 @@
 # AI Digest
 
+## 2027-01-02 11:32
+
+- **[v2.11.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0)** (MCP servers releases, 8/10) - Model Context Protocol (MCP) servers version 2.11.0 adds new packages for file‑system access, in‑memory storage, and sequential thinking. These modules let AI agents manage data and plan steps more reliably.
+- **[Release v0.76.0-nightly.20270102.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270102.g4b0312ccb)** (Gemini CLI releases, 7/10) - The Gemini command‑line tool got a nightly update with bug fixes and stability improvements. Developers who use Gemini to run model calls will see smoother operation.
+- **[Release v0.76.0-nightly.20261230.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb)** (Gemini CLI releases, 7/10) - The latest Gemini nightly build improves workspace trust handling and makes sandbox failures clearer. This helps developers avoid security surprises when running code in the CLI.
+- **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 6/10) - Researchers introduced SLMCoach, a technique that caches and reuses language model predictions across multi-turn conversations on edge devices. This helps developers reduce memory overhead and latency when running small language models locally.
+- **[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)** (arXiv cs.AI, 6/10) - Assayer is a framework designed to safely compress tool-using language model agents for deployment on edge devices without triggering incorrect tool calls. This is useful for engineers looking to optimize autonomous agent speed and resource footprint on local hardware.
+- **[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction](https://arxiv.org/abs/2612.49363)** (arXiv cs.AI, 6/10) - A new framework called AlignKG lets developers build knowledge graphs by guiding a language model with a formal ontology. This makes it easier to connect research terms to real‑world data.
+- **[Release v0.76.0-nightly.20270101.g4b0312ccb](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb)** (Gemini CLI releases, 6/10) - Another Gemini nightly release added minor updates and fixed earlier issues. It keeps the CLI compatible with the latest Gemini services.
+
 ## 2027-01-02 11:02
 
 - **[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)** (arXiv cs.AI, 7/10) - Researchers introduced SLMCoach, a method that caches parts of a small language model’s computation to speed up inference on edge devices. Developers can use this approach to run private AI models locally with lower memory and faster response.
